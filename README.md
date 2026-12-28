@@ -27,7 +27,7 @@ All limits were learned on practice pages and frozen before the exam pages were 
 | **Public receipt benchmarks**, SROIE (Malaysia) and CORD (Indonesia), all official test pages and 220 sealed ones | 680 | 2,562 | 83% | 22 | 98.96% |
 | **Phone photos**, crumpled Portuguese invoices photographed by hand | 200 | 1,145 | 52% | 24 | 95.97% |
 | **Korean**, 100 receipts in a language Patram's own card does not list | 100 | 500 | 63% | 7 | 97.76% |
-| **Fifteen more languages**, simple shop bills we made, eight per language | 120 | 600 | 82% | 0 | 100.00% |
+| **Twenty-seven more languages**, simple shop bills we made, eight per language | 216 | 1,080 | 81% | 2 | 99.77% |
 | **Thirty-three more kinds of paper**, tickets, letters, certificates, labels, slips: simple papers we made, four per kind | 132 | 772 | 97% | 0 | 100.00% |
 | **Real papers from the USA and Russia**, 100 contracts for TV spots, 80 speckled till receipts | 180 | 972 | 58% | 17 | 96.99% |
 | **Damaged on purpose**, the same 40 receipts, damaged seven ways | 280 | 1,120 | 60% | 9 | 98.66% |
@@ -85,9 +85,9 @@ By kind of paper, all 73 we tested:
 | Restaurant receipts | 199 | 638 | 85% | 5 |
 | Handwriting-style invoices | 29 | 203 | 85% | 0 |
 | Inspection reports | 18 | 108 | 84% | 2 |
-| Shop bills in 15 languages | 120 | 600 | 82% | 0 |
 | Shop receipts | 481 | 1924 | 82% | 17 |
 | Pay-in sheets | 15 | 60 | 82% | 2 |
+| Shop bills in 27 languages | 216 | 1080 | 81% | 2 |
 | Charts | 10 | 26 | 81% | 0 |
 | Pollution certificates | 4 | 20 | 80% | 0 |
 | Delivery notes | 15 | 120 | 79% | 1 |
@@ -115,11 +115,10 @@ By kind of paper, all 73 we tested:
 
 ## Languages
 
-Patram's model card lists English. We tried 21 languages; the questions are asked in English. Outside English it accepted 80% of the numbers, dates and codes, and 98.6% of those were right. Names in other scripts mostly go to a person: Strict never vouches for a script the checker did not practise on.
+Patram's model card lists English. We tried 33 languages, among them all 22 official languages of India; the questions are asked in English. Outside English it accepted 82% of the numbers, dates and codes, and 98.8% of those were right. Names are the weak part: only 17% accepted, 91.8% of those right, and most go to a person. Strict never vouches for a script the checker did not practise on.
 
 | language | pages | values | accepted by itself | wrong among accepted |
 |---|---|---|---|---|
-| English | 1331 | 7,727 | 83% | 45 |
 | Hindi | 20 | 140 | 86% | 1 |
 | Tamil | 8 | 40 | 75% | 0 |
 | Telugu | 8 | 40 | 78% | 0 |
@@ -130,6 +129,19 @@ Patram's model card lists English. We tried 21 languages; the questions are aske
 | Malayalam | 8 | 40 | 78% | 0 |
 | Punjabi | 8 | 40 | 80% | 0 |
 | Urdu | 8 | 40 | 75% | 0 |
+| Odia | 8 | 40 | 80% | 0 |
+| Assamese | 8 | 40 | 80% | 0 |
+| Nepali | 8 | 40 | 82% | 0 |
+| Konkani | 8 | 40 | 88% | 1 |
+| Maithili | 8 | 40 | 88% | 0 |
+| Sanskrit | 8 | 40 | 78% | 1 |
+| Dogri | 8 | 40 | 75% | 0 |
+| Bodo | 8 | 40 | 80% | 0 |
+| Santali | 8 | 40 | 78% | 0 |
+| Manipuri | 8 | 40 | 72% | 0 |
+| Sindhi | 8 | 40 | 80% | 0 |
+| Kashmiri | 8 | 40 | 78% | 0 |
+| English | 1331 | 7,727 | 83% | 45 |
 | Korean | 100 | 500 | 63% | 7 |
 | Japanese | 8 | 40 | 88% | 0 |
 | Chinese | 8 | 40 | 100% | 0 |
@@ -141,7 +153,7 @@ Patram's model card lists English. We tried 21 languages; the questions are aske
 | Portuguese | 200 | 1,145 | 52% | 24 |
 | Indonesian | 199 | 638 | 85% | 5 |
 
-For fifteen of these languages we made simple shop bills ourselves, eight each, and for 33 kinds of paper four each. That is a first look, not proof. **Only the 1,060 real pages** (Malaysia, Indonesia, Portugal, USA, Russia): 70% accepted, 98.1% right. `python scripts/make_pages.py` repeats these tables.
+For 27 of these languages we made simple shop bills ourselves, eight each, and no native speaker has checked our wording. For 33 kinds of paper we made four each. That is a first look, not proof. **Only the 1,060 real pages** (Malaysia, Indonesia, Portugal, USA, Russia): 70% accepted, 98.1% right. `python scripts/make_pages.py` repeats these tables.
 
 ## Repeat every number
 

@@ -20,10 +20,25 @@ T = {
  "arabic": ("إيصال بيع", "رقم الإيصال", "التاريخ", "العميل", "الصنف", "الكمية", "المبلغ", "المجموع الفرعي", "الضريبة", "الإجمالي", "شكرا لزيارتكم", ["متجر النور", "بقالة السلام"], ["خالد حسن", "ليلى أحمد"], ["أرز", "سكر", "زيت", "حليب"], "", 1),
  "russian": ("Товарный чек", "Номер чека", "Дата", "Покупатель", "Товар", "Кол-во", "Сумма", "Подытог", "НДС", "Итого", "Спасибо за покупку", ["Продукты у дома", "Магазин Берёзка"], ["Иван Петров", "Анна Соколова"], ["Рис", "Сахар", "Масло", "Молоко"], "₽", 0),
 }
+# the other twelve of India's 22 official languages. The words on the bills were written by us and not checked by native speakers.
+INDIA = {
+ "assamese": ("বিক্ৰী ৰচিদ", "ৰচিদ নম্বৰ", "তাৰিখ", "গ্ৰাহক", "সামগ্ৰী", "পৰিমাণ", "মূল্য", "উপমুঠ", "কৰ", "মুঠ", "ধন্যবাদ", ["কামাখ্যা ভাণ্ডাৰ", "অসম ভঁৰাল"], ["বিকাশ বৰুৱা", "ৰীতা দাস"], ["চাউল", "চেনি", "তেল", "গাখীৰ"], "₹", 0),
+ "odia": ("ବିକ୍ରୟ ରସିଦ", "ରସିଦ ନମ୍ବର", "ତାରିଖ", "ଗ୍ରାହକ", "ଜିନିଷ", "ପରିମାଣ", "ମୂଲ୍ୟ", "ଉପମୋଟ", "କର", "ମୋଟ", "ଧନ୍ୟବାଦ", ["ଜଗନ୍ନାଥ ଷ୍ଟୋର୍ସ", "ଉତ୍କଳ ଭଣ୍ଡାର"], ["ସୁରେଶ ସାହୁ", "ମିନତି ପଣ୍ଡା"], ["ଚାଉଳ", "ଚିନି", "ତେଲ", "କ୍ଷୀର"], "₹", 0),
+ "nepali": ("बिक्री रसिद", "रसिद नम्बर", "मिति", "ग्राहक", "सामान", "परिमाण", "रकम", "उप जम्मा", "कर", "जम्मा", "धन्यवाद", ["हिमाल स्टोर", "सगरमाथा पसल"], ["राम थापा", "सीता गुरुङ"], ["चामल", "चिनी", "तेल", "दूध"], "₹", 0),
+ "konkani": ("विक्री पावती", "पावती क्रमांक", "तारीख", "गिरायक", "वस्तू", "प्रमाण", "रक्कम", "उप एकूण", "कर", "एकूण", "देव बरें करूं", ["मांडवी स्टोर्स", "गोंय भांडार"], ["रमेश नायक", "सुनीता कामत"], ["तांदूळ", "साखर", "तेल", "दूद"], "₹", 0),
+ "maithili": ("बिक्री रसीद", "रसीद संख्या", "तिथि", "ग्राहक", "वस्तु", "मात्रा", "राशि", "उप योग", "कर", "कुल", "धन्यवाद", ["मिथिला भंडार", "जानकी स्टोर"], ["गंगेश झा", "सुधा मिश्र"], ["चाउर", "चिन्नी", "तेल", "दूध"], "₹", 0),
+ "sanskrit": ("विक्रयपत्रम्", "पत्रसङ्ख्या", "दिनाङ्कः", "ग्राहकः", "वस्तु", "परिमाणम्", "मूल्यम्", "आंशिकयोगः", "करः", "आहत्य", "धन्यवादाः", ["सरस्वती भाण्डारम्", "गणेश आपणः"], ["रामशर्मा", "गीतादेवी"], ["तण्डुलाः", "शर्करा", "तैलम्", "क्षीरम्"], "₹", 0),
+ "dogri": ("बिक्री रसीद", "रसीद नंबर", "तरीक", "गाहक", "चीज", "गिनतरी", "रकम", "उप जोड़", "टैक्स", "कुल", "धन्नवाद", ["डुग्गर स्टोर", "बाहवे करियाना"], ["अजय जम्वाल", "रेखा शर्मा"], ["चौल", "खंड", "तेल", "दुद्ध"], "₹", 0),
+ "bodo": ("फाननाय रसिद", "रसिद नम्बर", "खालार", "बायग्रा", "मुवा", "बिबां", "बेसेन", "उन्दै गासै", "खाजोना", "गासै", "साबायखर", ["बर'लेन्ड स्टोर", "बाथौ भान्डार"], ["रन्जित बसुमतारी", "अनिमा ब्रह्म"], ["माइरं", "सिनि", "थाव", "गाइखेर"], "₹", 0),
+ "santali": ("ᱟᱹᱠᱷᱨᱤᱧ ᱨᱚᱥᱤᱫ", "ᱨᱚᱥᱤᱫ ᱱᱚᱢᱵᱚᱨ", "ᱢᱟᱹᱦᱤᱛ", "ᱠᱤᱨᱤᱧᱤᱡ", "ᱡᱤᱱᱤᱥ", "ᱞᱮᱠᱷᱟ", "ᱫᱟᱢ", "ᱦᱩᱰᱤᱧ ᱢᱚᱴ", "ᱴᱮᱠᱥ", "ᱢᱚᱴ", "ᱥᱟᱨᱦᱟᱣ", ["ᱥᱤᱫᱚ ᱫᱚᱠᱟᱱ", "ᱡᱟᱦᱮᱨ ᱥᱴᱳᱨ"], ["ᱥᱩᱱᱤᱞ ᱢᱩᱨᱢᱩ", "ᱢᱟᱞᱛᱤ ᱦᱟᱸᱥᱫᱟᱜ"], ["ᱪᱟᱣᱞᱮ", "ᱪᱤᱱᱤ", "ᱥᱩᱱᱩᱢ", "ᱛᱳᱣᱟ"], "₹", 0),
+ "manipuri": ("ꯌꯣꯟꯕꯒꯤ ꯔꯁꯤꯗ", "ꯔꯁꯤꯗ ꯅꯝꯕꯔ", "ꯇꯥꯡ", "ꯂꯩꯔꯤꯕ ꯃꯤ", "ꯄꯣꯠ", "ꯃꯁꯤꯡ", "ꯃꯃꯜ", "ꯑꯄꯤꯛꯄ ꯑꯄꯨꯅꯕ", "ꯇꯦꯛꯁ", "ꯑꯄꯨꯅꯕ", "ꯊꯥꯒꯠꯆꯔꯤ", ["ꯂꯣꯛꯇꯥꯛ ꯁ꯭ꯇꯣꯔ", "ꯀꯪꯂꯥ ꯗꯨꯀꯥꯟ"], ["ꯇꯣꯝꯕ ꯁꯤꯡꯍ", "ꯂꯩꯃ ꯗꯦꯕꯤ"], ["ꯆꯦꯡ", "ꯆꯤꯅꯤ", "ꯊꯥꯎ", "ꯁꯡꯒꯣꯝ"], "₹", 0),
+ "sindhi": ("وڪري جي رسيد", "رسيد نمبر", "تاريخ", "گراهڪ", "شيءِ", "مقدار", "رقم", "ذيلي ڪل", "ٽيڪس", "ڪل رقم", "مهرباني", ["سنڌو اسٽور", "مهراڻ دڪان"], ["هريش لالواڻي", "مينا ڪرپالاڻي"], ["چانور", "کنڊ", "تيل", "کير"], "₹", 1),
+ "kashmiri": ("کٔنُن رسید", "رسید نمبر", "تأریٖخ", "خٔریدار", "چیٖز", "تعداد", "رقم", "ذیلی کُل", "ٹیکس", "کُل رقم", "شُکریہ", ["وُلر سٹور", "چِنار دُکان"], ["بشیر احمد", "شاہینہ بٹ"], ["تۄمُل", "کھنڈ", "تیٖل", "دۄد"], "₹", 1),
+}
 F = lambda k, l, t: {"key": k, "label": l, "kind": t}
 FIELDS = [F("shop", "shop name", "text"), F("number", "receipt number", "text"), F("date", "date", "date"), F("tax", "tax amount", "amount"), F("total", "total amount", "amount")]
 def bill(lang, i):
-    R = random.Random(f"{lang}{i}"); w = T[lang]; H = html.escape; m = w[14]; e = lang in ("french", "german", "spanish", "russian")
+    R = random.Random(f"{lang}{i}"); w = (T | INDIA)[lang]; H = html.escape; m = w[14]; e = lang in ("french", "german", "spanish", "russian")
     say = lambda x: (f"{x:,.2f}".replace(",", " ").replace(".", ",") if e else f"{x:,}" if lang in ("japanese", "chinese") else f"{x:,.2f}")
     its = [(n, R.randint(1, 5), R.randint(12, 480) * (10 if lang == "japanese" else 1)) for n in R.sample(w[13], R.randint(2, 4))]; sub = sum(q * p for _, q, p in its); tax = round(sub * R.choice([.05, .1, .12, .18, .2]), 2); tax = int(tax) if lang in ("japanese", "chinese") else tax; tot = round(sub + tax, 2)
     d, mo, y = R.randint(13, 28), R.randint(1, 12), R.choice([2025, 2026]); date = f"{y}/{mo:02}/{d:02}" if lang in ("japanese", "chinese") else f"{d:02}.{mo:02}.{y}" if lang in ("german", "russian") else f"{d:02}/{mo:02}/{y}"; no = f"{R.choice('ABKRS')}{R.choice('ABKRS')}-{R.randint(1000, 98000)}"; shop = R.choice(w[11]); style = R.randint(0, 2)
@@ -36,15 +51,16 @@ def bill(lang, i):
 def shoot(r): f = os.path.abspath(r["img"])[:-4]; subprocess.run([CH, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--window-size=760,1000", "--user-data-dir=/tmp/tongue_" + os.path.basename(f), "--screenshot=" + f + ".png", "file://" + f + ".html"], capture_output=True, timeout=60)
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
-    if sys.argv[1:] != ["damage"]:
-        P = [bill(l, i) for l in T for i in range(8)]
+    W, N = (INDIA, "tongues2") if "india" in sys.argv else (T, "tongues")
+    if "damage" not in sys.argv:
+        P = [bill(l, i) for l in W for i in range(8)]
         with cf.ThreadPoolExecutor(6) as ex: list(ex.map(shoot, P))
         for r in P:
             for _ in range(3): os.path.exists(r["img"]) or shoot(r)
-        json.dump(P, open("data/v6/tongues_fresh.json", "w"), ensure_ascii=False); print(len(P), "bills", sum(os.path.exists(p["img"]) for p in P), "pictures")
+        json.dump(P, open(f"data/v6/{N}_fresh.json", "w"), ensure_ascii=False); print(len(P), "bills", sum(os.path.exists(p["img"]) for p in P), "pictures")
     else:           # of every 8: 3 clean, 3 like a phone photo, 2 like a photocopy
         sys.argv = ["x"]; sys.path.insert(0, "."); import eval.make.damage_fields as D
-        P = json.load(open("data/v6/tongues_fresh.json"))
+        P = json.load(open(f"data/v6/{N}_fresh.json"))
         for n, p in enumerate(P):
             k = n % 8; p["damage"] = "clean" if k < 3 else "phone photo" if k < 6 else "photocopy"
             for t in range(6 if k >= 3 else 0):
@@ -52,4 +68,4 @@ if __name__ == "__main__":
                 except AssertionError: im = None          # the damage tool sometimes draws an impossible fold: draw again
             if k >= 3 and im is None: p["damage"] = "clean"
             elif k >= 3: p["img"] = p["img"][:-4] + "_d.jpg"; D.cv2.imwrite(p["img"], im, [D.cv2.IMWRITE_JPEG_QUALITY, 85])
-        json.dump(P, open("data/v6/tongues_fresh.json", "w"), ensure_ascii=False); import eval.make.make_v6 as V; sys.argv = ["x", "none"]; V.seal("v6/tongues_fresh")
+        json.dump(P, open(f"data/v6/{N}_fresh.json", "w"), ensure_ascii=False); sys.argv = ["x", "none"]; import eval.make.make_v6 as V; V.seal(f"v6/{N}_fresh")

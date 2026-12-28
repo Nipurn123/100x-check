@@ -48,13 +48,13 @@
    "wrong": 7,
    "answer_right": 379
   },
-  "Fifteen more languages": {
+  "Twenty-seven more languages": {
    "about": "simple shop bills we made, eight per language",
-   "pages": 120,
-   "values": 600,
-   "accepted": 495,
-   "wrong": 0,
-   "answer_right": 554
+   "pages": 216,
+   "values": 1080,
+   "accepted": 878,
+   "wrong": 2,
+   "answer_right": 967
   },
   "Thirty-three more kinds of paper": {
    "about": "tickets, letters, certificates, labels, slips: simple papers we made, four per kind",
@@ -475,14 +475,6 @@
    "right": 102
   },
   {
-   "kind": "Shop bills in 15 languages",
-   "pages": 120,
-   "values": 600,
-   "accepted": 495,
-   "wrong": 0,
-   "right": 554
-  },
-  {
    "kind": "Shop receipts",
    "pages": 481,
    "values": 1924,
@@ -497,6 +489,14 @@
    "accepted": 49,
    "wrong": 2,
    "right": 51
+  },
+  {
+   "kind": "Shop bills in 27 languages",
+   "pages": 216,
+   "values": 1080,
+   "accepted": 878,
+   "wrong": 2,
+   "right": 967
   },
   {
    "kind": "Charts",

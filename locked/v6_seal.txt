@@ -11,3 +11,5 @@ v6/korean_fresh 100 pages  drawn 28 Dec 2026  answers c4ed3a803352b43f  pictures
 v6/russia_real  100 pages  drawn 28 Dec 2026  answers 750cd5e5ad675061  pictures ab84040f110a6a21
 v6/usa_real     100 pages  drawn 28 Dec 2026  answers c35dccb64e5e1b0c  pictures 1e754c5d01d5ce05
 v6/kinds_fresh  132 pages  drawn 28 Dec 2026  answers 4df9818019a0fe9d  pictures 98c5638ab922b800
+v6/tongues_fresh120 pages  drawn 28 Dec 2026  answers 2021e1eb392cc7c7  pictures 02a9a0e9503856a9
+v6/tongues2_fresh96 pages  drawn 28 Dec 2026  answers 22542cfcddc46d79  pictures 47673386a6fac26e

@@ -382,12 +382,109 @@
    "note": "From Tamil and Urdu to Japanese and Arabic.",
    "kinds": [
     {
-     "n": "Shop bills in 15 languages",
-     "pages": 120,
-     "values": 600,
-     "accepted": 495,
-     "wrong": 0,
-     "patram_right": 554
+     "n": "Tamil",
+     "own": "தமிழ்",
+     "values": 40,
+     "accepted": 30,
+     "wrong": 0
+    },
+    {
+     "n": "Telugu",
+     "own": "తెలుగు",
+     "values": 40,
+     "accepted": 31,
+     "wrong": 0
+    },
+    {
+     "n": "Bengali",
+     "own": "বাংলা",
+     "values": 40,
+     "accepted": 31,
+     "wrong": 0
+    },
+    {
+     "n": "Marathi",
+     "own": "मराठी",
+     "values": 40,
+     "accepted": 32,
+     "wrong": 0
+    },
+    {
+     "n": "Gujarati",
+     "own": "ગુજરાતી",
+     "values": 40,
+     "accepted": 32,
+     "wrong": 0
+    },
+    {
+     "n": "Malayalam",
+     "own": "മലയാളം",
+     "values": 40,
+     "accepted": 31,
+     "wrong": 0
+    },
+    {
+     "n": "Punjabi",
+     "own": "ਪੰਜਾਬੀ",
+     "values": 40,
+     "accepted": 32,
+     "wrong": 0
+    },
+    {
+     "n": "Urdu",
+     "own": "اردو",
+     "values": 40,
+     "accepted": 30,
+     "wrong": 0
+    },
+    {
+     "n": "Japanese",
+     "own": "日本語",
+     "values": 40,
+     "accepted": 35,
+     "wrong": 0
+    },
+    {
+     "n": "Chinese",
+     "own": "中文",
+     "values": 40,
+     "accepted": 40,
+     "wrong": 0
+    },
+    {
+     "n": "Arabic",
+     "own": "العربية",
+     "values": 40,
+     "accepted": 29,
+     "wrong": 0
+    },
+    {
+     "n": "Russian",
+     "own": "Русский",
+     "values": 360,
+     "accepted": 159,
+     "wrong": 3
+    },
+    {
+     "n": "French",
+     "own": "Français",
+     "values": 40,
+     "accepted": 38,
+     "wrong": 0
+    },
+    {
+     "n": "German",
+     "own": "Deutsch",
+     "values": 40,
+     "accepted": 39,
+     "wrong": 0
+    },
+    {
+     "n": "Spanish",
+     "own": "Español",
+     "values": 40,
+     "accepted": 35,
+     "wrong": 0
     }
    ],
    "sofar": 38
@@ -687,58 +784,101 @@
     }
    ],
    "sofar": 73
+  },
+  {
+   "when": "28 Dec, 20:35",
+   "title": "All 22 official languages of India.",
+   "note": "Twelve more, from Assamese and Odia to Santali and Kashmiri.",
+   "kinds": [
+    {
+     "n": "Odia",
+     "own": "ଓଡ଼ିଆ",
+     "values": 40,
+     "accepted": 32,
+     "wrong": 0
+    },
+    {
+     "n": "Assamese",
+     "own": "অসমীয়া",
+     "values": 40,
+     "accepted": 32,
+     "wrong": 0
+    },
+    {
+     "n": "Nepali",
+     "own": "नेपाली",
+     "values": 40,
+     "accepted": 33,
+     "wrong": 0
+    },
+    {
+     "n": "Konkani",
+     "own": "कोंकणी",
+     "values": 40,
+     "accepted": 35,
+     "wrong": 1
+    },
+    {
+     "n": "Maithili",
+     "own": "मैथिली",
+     "values": 40,
+     "accepted": 35,
+     "wrong": 0
+    },
+    {
+     "n": "Sanskrit",
+     "own": "संस्कृतम्",
+     "values": 40,
+     "accepted": 31,
+     "wrong": 1
+    },
+    {
+     "n": "Dogri",
+     "own": "डोगरी",
+     "values": 40,
+     "accepted": 30,
+     "wrong": 0
+    },
+    {
+     "n": "Bodo",
+     "own": "बर'",
+     "values": 40,
+     "accepted": 32,
+     "wrong": 0
+    },
+    {
+     "n": "Santali",
+     "own": "ᱥᱟᱱᱛᱟᱲᱤ",
+     "values": 40,
+     "accepted": 31,
+     "wrong": 0
+    },
+    {
+     "n": "Manipuri",
+     "own": "ꯃꯤꯇꯩꯂꯣꯟ",
+     "values": 40,
+     "accepted": 29,
+     "wrong": 0
+    },
+    {
+     "n": "Sindhi",
+     "own": "سنڌي",
+     "values": 40,
+     "accepted": 32,
+     "wrong": 0
+    },
+    {
+     "n": "Kashmiri",
+     "own": "کٲشُر",
+     "values": 40,
+     "accepted": 31,
+     "wrong": 0
+    }
+   ],
+   "sofar": 73
   }
  ],
  "tongues": [
-  {
-   "id": "english",
-   "own": "English",
-   "name": "English",
-   "code": "en",
-   "about": "Indian bills, hospital and insurance papers, receipts, forms and charts.",
-   "pages": 1331,
-   "values": 7727,
-   "accepted": 6434,
-   "wrong": 45,
-   "patram_right": 7310,
-   "img": 1,
-   "sample": [
-    {
-     "field": "patient name",
-     "value": "Vikram Das",
-     "status": "accept"
-    },
-    {
-     "field": "consulting doctor",
-     "value": "Dr. Lakshmi Yadav",
-     "status": "accept"
-    },
-    {
-     "field": "patient phone",
-     "value": "9511092667",
-     "status": "accept"
-    },
-    {
-     "field": "bill number",
-     "value": "HB-028854",
-     "status": "accept"
-    },
-    {
-     "field": "admission date",
-     "value": "16/03/2026",
-     "status": "accept"
-    },
-    {
-     "field": "discharge date",
-     "value": "26/03/2026",
-     "status": "accept"
-    }
-   ],
-   "page": [
-    "exam/life",
-    0
-   ]
-  },
   {
    "id": "hindi",
    "own": "हिन्दी",
@@ -750,6 +890,7 @@
    "accepted": 121,
    "wrong": 1,
    "patram_right": 128,
+   "india": true,
    "img": 1,
    "sample": [
     {
@@ -799,6 +940,7 @@
    "accepted": 30,
    "wrong": 0,
    "patram_right": 32,
+   "india": true,
    "img": 1,
    "sample": [
     {
@@ -843,6 +985,7 @@
    "accepted": 31,
    "wrong": 0,
    "patram_right": 32,
+   "india": true,
    "img": 1,
    "sample": [
     {
@@ -887,6 +1030,7 @@
    "accepted": 31,
    "wrong": 0,
    "patram_right": 32,
+   "india": true,
    "img": 1,
    "sample": [
     {
@@ -931,6 +1075,7 @@
    "accepted": 32,
    "wrong": 0,
    "patram_right": 38,
+   "india": true,
    "img": 1,
    "sample": [
     {
@@ -975,6 +1120,7 @@
    "accepted": 32,
    "wrong": 0,
    "patram_right": 40,
+   "india": true,
    "img": 1,
    "sample": [
     {
@@ -1019,6 +1165,7 @@
    "accepted": 104,
    "wrong": 1,
    "patram_right": 109,
+   "india": true,
    "img": 1,
    "sample": [
     {
@@ -1068,6 +1215,7 @@
    "accepted": 31,
    "wrong": 0,
    "patram_right": 32,
+   "india": true,
    "img": 1,
    "sample": [
     {
@@ -1112,6 +1260,7 @@
    "accepted": 32,
    "wrong": 0,
    "patram_right": 39,
+   "india": true,
    "img": 1,
    "sample": [
     {
@@ -1156,6 +1305,7 @@
    "accepted": 30,
    "wrong": 0,
    "patram_right": 33,
+   "india": true,
    "img": 1,
    "sample": [
     {
@@ -1190,6 +1340,596 @@
    ]
   },
   {
+   "id": "odia",
+   "own": "ଓଡ଼ିଆ",
+   "name": "Odia",
+   "code": "or",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 32,
+   "wrong": 0,
+   "patram_right": 32,
+   "india": true,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "ଜଗନ୍ନାଥ ଶୋଭା",
+     "status": "review"
+    },
+    {
+     "field": "receipt number",
+     "value": "AB-86516",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "27/05/2025",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "₹ 498.06",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "₹ 3,265.06",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues2",
+    11
+   ]
+  },
+  {
+   "id": "assamese",
+   "own": "অসমীয়া",
+   "name": "Assamese",
+   "code": "as",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 32,
+   "wrong": 0,
+   "patram_right": 32,
+   "india": true,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "বিকাশ বক্স",
+     "status": "review"
+    },
+    {
+     "field": "receipt number",
+     "value": "SR-33395",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "23/09/2025",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "137.85",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "2,894.85",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues2",
+    3
+   ]
+  },
+  {
+   "id": "nepali",
+   "own": "नेपाली",
+   "name": "Nepali",
+   "code": "ne",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 33,
+   "wrong": 0,
+   "patram_right": 37,
+   "india": true,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "हिमाल स्टोर",
+     "status": "accept"
+    },
+    {
+     "field": "receipt number",
+     "value": "SK-45950",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "27/11/2026",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "188.40",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "3,956.40",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues2",
+    19
+   ]
+  },
+  {
+   "id": "konkani",
+   "own": "कोंकणी",
+   "name": "Konkani",
+   "code": "kok",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 35,
+   "wrong": 1,
+   "patram_right": 37,
+   "india": true,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "मांडवी स्टोर्स",
+     "status": "accept"
+    },
+    {
+     "field": "receipt number",
+     "value": "SB-69667",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "13/08/2025",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "213.30",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "2,346.30",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues2",
+    28
+   ]
+  },
+  {
+   "id": "maithili",
+   "own": "मैथिली",
+   "name": "Maithili",
+   "code": "mai",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 35,
+   "wrong": 0,
+   "patram_right": 40,
+   "india": true,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "जानकी स्टोर",
+     "status": "accept"
+    },
+    {
+     "field": "receipt number",
+     "value": "SR-32042",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "21/06/2026",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "₹ 670.40",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "₹ 4,022.40",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues2",
+    35
+   ]
+  },
+  {
+   "id": "sanskrit",
+   "own": "संस्कृतम्",
+   "name": "Sanskrit",
+   "code": "sa",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 31,
+   "wrong": 1,
+   "patram_right": 36,
+   "india": true,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "गीतादेवी",
+     "status": "accept"
+    },
+    {
+     "field": "receipt number",
+     "value": "BS-11471",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "15/01/2026",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "103.00",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "1,133.00",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues2",
+    43
+   ]
+  },
+  {
+   "id": "dogri",
+   "own": "डोगरी",
+   "name": "Dogri",
+   "code": "doi",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 30,
+   "wrong": 0,
+   "patram_right": 32,
+   "india": true,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "रेखा शर्मा",
+     "status": "review"
+    },
+    {
+     "field": "receipt number",
+     "value": "RK-95719",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "23/12/2025",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "230.50",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "2,535.50",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues2",
+    51
+   ]
+  },
+  {
+   "id": "bodo",
+   "own": "बर'",
+   "name": "Bodo",
+   "code": "brx",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 32,
+   "wrong": 0,
+   "patram_right": 39,
+   "india": true,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "बाथौ भान्डार",
+     "status": "review"
+    },
+    {
+     "field": "receipt number",
+     "value": "AA-53429",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "22/04/2025",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "315.00",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "1,890.00",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues2",
+    59
+   ]
+  },
+  {
+   "id": "santali",
+   "own": "ᱥᱟᱱᱛᱟᱲᱤ",
+   "name": "Santali",
+   "code": "sat",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 31,
+   "wrong": 0,
+   "patram_right": 32,
+   "india": true,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "ლაგი სახელი",
+     "status": "review"
+    },
+    {
+     "field": "receipt number",
+     "value": "KS-4693",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "14/05/2026",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "216.95",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "4,555.95",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues2",
+    67
+   ]
+  },
+  {
+   "id": "manipuri",
+   "own": "ꯃꯤꯇꯩꯂꯣꯟ",
+   "name": "Manipuri",
+   "code": "mni",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 29,
+   "wrong": 0,
+   "patram_right": 32,
+   "india": true,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "ଟାଣ୍ଡାରା ଲ୍ୟାବର",
+     "status": "review"
+    },
+    {
+     "field": "receipt number",
+     "value": "RS-2983",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "17/12/2026",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "126.30",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "1,389.30",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues2",
+    75
+   ]
+  },
+  {
+   "id": "sindhi",
+   "own": "سنڌي",
+   "name": "Sindhi",
+   "code": "sd",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 32,
+   "wrong": 0,
+   "patram_right": 32,
+   "india": true,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "وکری جی رسید",
+     "status": "review"
+    },
+    {
+     "field": "receipt number",
+     "value": "SA-4955",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "21/09/2026",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "381.96",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "3,564.96",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues2",
+    83
+   ]
+  },
+  {
+   "id": "kashmiri",
+   "own": "کٲشُر",
+   "name": "Kashmiri",
+   "code": "ks",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 31,
+   "wrong": 0,
+   "patram_right": 32,
+   "india": true,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "خان رسید",
+     "status": "review"
+    },
+    {
+     "field": "receipt number",
+     "value": "BK-37740",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "24/07/2025",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "165.72",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "1,546.72",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues2",
+    91
+   ]
+  },
+  {
+   "id": "english",
+   "own": "English",
+   "name": "English",
+   "code": "en",
+   "about": "Indian bills, hospital and insurance papers, receipts, forms and charts.",
+   "pages": 1331,
+   "values": 7727,
+   "accepted": 6434,
+   "wrong": 45,
+   "patram_right": 7310,
+   "india": false,
+   "img": 1,
+   "sample": [
+    {
+     "field": "patient name",
+     "value": "Vikram Das",
+     "status": "accept"
+    },
+    {
+     "field": "consulting doctor",
+     "value": "Dr. Lakshmi Yadav",
+     "status": "accept"
+    },
+    {
+     "field": "patient phone",
+     "value": "9511092667",
+     "status": "accept"
+    },
+    {
+     "field": "bill number",
+     "value": "HB-028854",
+     "status": "accept"
+    },
+    {
+     "field": "admission date",
+     "value": "16/03/2026",
+     "status": "accept"
+    },
+    {
+     "field": "discharge date",
+     "value": "26/03/2026",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "exam/life",
+    0
+   ]
+  },
+  {
    "id": "korean",
    "own": "한국어",
    "name": "Korean",
@@ -1200,6 +1940,7 @@
    "accepted": 313,
    "wrong": 7,
    "patram_right": 379,
+   "india": false,
    "img": 1,
    "sample": [
     {
@@ -1244,6 +1985,7 @@
    "accepted": 35,
    "wrong": 0,
    "patram_right": 40,
+   "india": false,
    "img": 1,
    "sample": [
     {
@@ -1288,6 +2030,7 @@
    "accepted": 40,
    "wrong": 0,
    "patram_right": 40,
+   "india": false,
    "img": 1,
    "sample": [
     {
@@ -1332,6 +2075,7 @@
    "accepted": 29,
    "wrong": 0,
    "patram_right": 36,
+   "india": false,
    "img": 1,
    "sample": [
     {
@@ -1376,6 +2120,7 @@
    "accepted": 159,
    "wrong": 3,
    "patram_right": 244,
+   "india": false,
    "img": 1,
    "sample": [
     {
@@ -1420,6 +2165,7 @@
    "accepted": 38,
    "wrong": 0,
    "patram_right": 40,
+   "india": false,
    "img": 1,
    "sample": [
     {
@@ -1464,6 +2210,7 @@
    "accepted": 39,
    "wrong": 0,
    "patram_right": 40,
+   "india": false,
    "img": 1,
    "sample": [
     {
@@ -1508,6 +2255,7 @@
    "accepted": 35,
    "wrong": 0,
    "patram_right": 40,
+   "india": false,
    "img": 1,
    "sample": [
     {
@@ -1551,7 +2299,8 @@
    "values": 1145,
    "accepted": 596,
    "wrong": 24,
-   "patram_right": 898
+   "patram_right": 898,
+   "india": false
   },
   {
    "id": "indonesian",
@@ -1563,30 +2312,31 @@
    "values": 638,
    "accepted": 542,
    "wrong": 5,
-   "patram_right": 586
+   "patram_right": 586,
+   "india": false
   }
  ],
  "tonguesum": {
   "numbers": {
-   "pages": 739,
-   "values": 2724,
-   "accepted": 2174,
+   "pages": 835,
+   "values": 3108,
+   "accepted": 2537,
    "wrong": 31,
-   "patram_right": 2459
+   "patram_right": 2841
   },
   "names": {
-   "pages": 533,
-   "values": 759,
-   "accepted": 126,
-   "wrong": 10,
-   "patram_right": 399
+   "pages": 629,
+   "values": 855,
+   "accepted": 146,
+   "wrong": 12,
+   "patram_right": 430
   },
   "all": {
-   "pages": 739,
-   "values": 3483,
-   "accepted": 2300,
-   "wrong": 41,
-   "patram_right": 2858
+   "pages": 835,
+   "values": 3963,
+   "accepted": 2683,
+   "wrong": 43,
+   "patram_right": 3271
   }
  },
  "sets": [
@@ -1746,6 +2496,16 @@
    "use": "Sealed",
    "pages": 120,
    "values": 600,
+   "from": "Made by us",
+   "licence": "MIT",
+   "url": null
+  },
+  {
+   "name": "Shop bills in 12 more Indian languages",
+   "about": "So that all 22 official languages of India are in.",
+   "use": "Sealed",
+   "pages": 96,
+   "values": 480,
    "from": "Made by us",
    "licence": "MIT",
    "url": null

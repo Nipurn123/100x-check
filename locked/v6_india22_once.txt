@@ -1,0 +1,26 @@
+                                    pages  values  Patram is   accepted       to a   wrong  right when   95% sure
+                                                       right                person  let in    accepted      above
+
+fresh/tongues2                         96     480      86.0%      79.8%      20.2%       2      99.48%     98.37%
+   type assamese                        8      40      80.0%      80.0%      20.0%       0     100.00%     91.06%
+   type odia                            8      40      80.0%      80.0%      20.0%       0     100.00%     91.06%
+   type nepali                          8      40      92.5%      82.5%      17.5%       0     100.00%     91.32%
+   type konkani                         8      40      92.5%      87.5%      12.5%       1      97.14%     87.15%
+   type maithili                        8      40     100.0%      87.5%      12.5%       0     100.00%     91.80%
+   type sanskrit                        8      40      90.0%      77.5%      22.5%       1      96.77%     85.59%
+   type dogri                           8      40      80.0%      75.0%      25.0%       0     100.00%     90.50%
+   type bodo                            8      40      97.5%      80.0%      20.0%       0     100.00%     91.06%
+   type santali                         8      40      80.0%      77.5%      22.5%       0     100.00%     90.79%
+   type manipuri                        8      40      80.0%      72.5%      27.5%       0     100.00%     90.19%
+   type sindhi                          8      40      80.0%      80.0%      20.0%       0     100.00%     91.06%
+   type kashmiri                        8      40      80.0%      77.5%      22.5%       0     100.00%     90.79%
+   damage clean                        36     180      87.2%      80.0%      20.0%       0     100.00%     97.94%
+   damage phone photo                  36     180      84.4%      80.0%      20.0%       1      99.31%     96.75%
+   damage photocopy                    24     120      86.7%      79.2%      20.8%       1      98.95%     95.10%
+   label shop name                     96      96      32.3%      20.8%      79.2%       2      90.00%     71.74%
+   label receipt number                96      96      99.0%      92.7%       7.3%       0     100.00%     96.69%
+   label date                          96      96     100.0%     100.0%       0.0%       0     100.00%     96.93%
+   label tax amount                    96      96      99.0%      85.4%      14.6%       0     100.00%     96.41%
+   label total amount                  96      96     100.0%     100.0%       0.0%       0     100.00%     96.93%
+   let in: 30 shop name 'गौंय भांडार' | official 'गोंय भांडार'
+   let in: 43 shop name 'गीतादेवी' | official 'गणेश आपणः'
