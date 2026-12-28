@@ -140,3 +140,6 @@ body.over::after{content:"Drop it anywhere";position:fixed;left:50%;bottom:6vh;t
 .grid9 .ask1{font:inherit;font-weight:650;color:var(--no);background:none;border:0;border-bottom:2px dashed var(--no);padding:0;cursor:pointer;text-align:left}.grid9 .pick{white-space:normal;color:var(--ink);font-weight:400;min-width:210px}
 .found:not(:empty){margin-bottom:26px}
 .grid9 tbody th.unsure{color:var(--no);text-decoration:underline dashed 2px;text-underline-offset:5px}.grid9 p{margin:0;padding:10px 14px;border-top:1px solid var(--line);font-size:16px;color:var(--no);position:sticky;left:0}
+.who{margin:22px 0 0}.who button:nth-of-type(2){border-radius:0 4px 4px 0}.who button[data-w=ours][aria-checked=true]{background:var(--ok);border-color:var(--ok)}.rows .was{color:var(--no)}.grid9 td.review span{color:var(--no);text-decoration:line-through}
+.fix{grid-column:1/-1;display:flex;gap:8px;margin-top:10px}.fix input{flex:1;min-width:0;font:inherit;font-size:17px;padding:7px 12px;border:1.5px solid var(--line);border-radius:3px;background:#fff;color:var(--ink)}.fix input:focus{border-color:var(--ink)}.fix .right{margin:0}
+.rows .plain b{grid-column:1/-1}.who+.tally{margin-top:16px}
