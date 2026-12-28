@@ -24,6 +24,16 @@ You type what you want in your own words ("patient phone, balance due, is accide
 
 ![the screen](docs/screen.jpg)
 
+## Start here
+
+| you have | open | you see |
+|---|---|---|
+| 3 minutes | [the video](https://check.100xprompt.com/demo.mp4) | a real screen recording: papers read live, right and wrong side by side |
+| only a browser | [ready examples](https://check.100xprompt.com/try/) | Patram alone next to 100X Check on the same paper |
+| a few more minutes | [Google Colab](https://colab.research.google.com/github/Nipurn123/100x-check/blob/main/run_in_colab.ipynb), then Run all | every number on this page, worked out again |
+| 2 pages to read | [the write-up](docs/report.pdf) | how it works, results, where it fails |
+| one NVIDIA card, 48 GB | [run it on your own paper](#run-it-on-your-own-paper) | the full tool on your machine |
+
 ## Who it is for
 
 **Small accounting offices in India** that check hundreds of bills, hospital papers and loan forms by hand.
