@@ -278,6 +278,18 @@ Patram does all the reading. Everything else is ordinary code that checks Patram
 3. **Check with things Patram cannot talk its way out of.** Do the items add up to the total? Does the amount in words match? Is the check letter of the GSTIN right? Is the date possible? Does the value sit on the same line as its name?
 4. **Decide.** 54 clues go into six small forests of 160 trees each, learned on practice pages and averaged. They are saved as plain numbers in `verify/trust.json`, so the tool needs no machine-learning library. Hard proof against a value, such as a GSTIN with a wrong check letter or sums that do not work, sends it to a person whatever the score says.
 
+### Patram's limits, and how we get round them
+
+| Patram's limit | our way round it |
+|---|---|
+| It does not say when it is wrong, and its own confidence is not enough: no limit on it kept 1 in 100 on the practice pages | eight different looks at the same paper, then sums, amount in words, GSTIN check letter and dates |
+| It reads the right number for the wrong person | one look asks *whose value is it* and lists every other value that could be meant |
+| Crumpled, tilted or sideways photos | two small open models prepare the picture first: **UVDoc** flattens it, **PP-LCNet** finds which way is up |
+| Small or faint print | one look uses a sharper picture |
+| A line on the paper that tries to give the AI orders | 24 papers with planted false instructions, 168 values: no wrong value let in |
+
+**Patram does all the reading.** The two open models only prepare the picture. They never read the text.
+
 **You choose how careful it is.** The paper is read once; the switch only moves the limit.
 
 | mode | wrong among accepted, on practice pages held out from learning | for |
