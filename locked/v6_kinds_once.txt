@@ -1,0 +1,7 @@
+                                    pages  values  Patram is   accepted       to a   wrong  right when   95% sure
+                                                       right                person  let in    accepted      above
+
+fresh/kinds                           132     772     100.0%      96.9%       3.1%       0     100.00%     99.60%
+   damage clean                        34     204     100.0%      98.5%       1.5%       0     100.00%     98.52%
+   damage phone photo                  64     364     100.0%      94.8%       5.2%       0     100.00%     99.14%
+   damage photocopy                    34     204     100.0%      99.0%       1.0%       0     100.00%     98.53%

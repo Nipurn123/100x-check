@@ -1,0 +1,6858 @@
+[
+{
+"id": 0,
+"img": "data/v6/kinds/train_ticket_0.png",
+"look": "e0053d0d3c78dc9cc2e46ebc4b1398ff",
+"type": "train_ticket",
+"damage": "clean",
+"fields": [
+{
+"key": "booking_no",
+"label": "booking no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "train_no",
+"label": "train no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "passenger",
+"label": "passenger",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from",
+"label": "from",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to",
+"label": "to",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "journey_date",
+"label": "journey date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "coach",
+"label": "coach",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "berth",
+"label": "berth",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "fare",
+"label": "fare",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"booking_no": "0478-696516",
+"train_no": "12467",
+"passenger": "Ananya Nair",
+"from": "Indore",
+"to": "Mysuru",
+"journey_date": "2026-10-21",
+"coach": "S1",
+"berth": 39,
+"fare": 2262.0
+}
+},
+{
+"id": 1,
+"img": "data/sets/fresh_kinds/001.png",
+"look": "a7d47de9123d97f707336fa699441d0e",
+"type": "bus_ticket",
+"damage": "phone photo",
+"fields": [
+{
+"key": "ticket_no",
+"label": "ticket no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from",
+"label": "from",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to",
+"label": "to",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "travel_date",
+"label": "travel date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "departure_time",
+"label": "departure time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "seat_no",
+"label": "seat no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "fare",
+"label": "fare",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"ticket_no": "DS-75660",
+"from": "Jaipur",
+"to": "Pune",
+"travel_date": "2026-05-16",
+"departure_time": "10:05",
+"seat_no": "L31",
+"fare": 323.0
+}
+},
+{
+"id": 2,
+"img": "data/sets/fresh_kinds/002.png",
+"look": "73ca8961f6ddfb17213ec37d43e8cd05",
+"type": "boarding_pass",
+"damage": "photocopy",
+"fields": [
+{
+"key": "passenger_name",
+"label": "passenger name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight",
+"label": "flight",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from",
+"label": "from",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to",
+"label": "to",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "boarding_time",
+"label": "boarding time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gate",
+"label": "gate",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "seat",
+"label": "seat",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"passenger_name": "Devansh Kulkarni",
+"flight": "RS 674",
+"from": "Kochi",
+"to": "Madurai",
+"date": "2025-11-21",
+"boarding_time": "09:35",
+"gate": "3B",
+"seat": "14C"
+}
+},
+{
+"id": 3,
+"img": "data/sets/fresh_kinds/003.png",
+"look": "c9be9cce75381b165c29d58ad1fb2657",
+"type": "movie_ticket",
+"damage": "phone photo",
+"fields": [
+{
+"key": "movie",
+"label": "movie",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "screen",
+"label": "screen",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "show_time",
+"label": "show time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seats",
+"label": "seats",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"movie": "Monsoon Express",
+"screen": 6,
+"show_time": "09:45",
+"date": "2025-04-16",
+"seats": "F7, F1",
+"total": 514.5
+}
+},
+{
+"id": 4,
+"img": "data/v6/kinds/parking_slip_0.png",
+"look": "0bfe8552d4a9ab4bde9176bb92b22a9e",
+"type": "parking_slip",
+"damage": "clean",
+"fields": [
+{
+"key": "token_no",
+"label": "token no",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "vehicle_no",
+"label": "vehicle no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "entry_time",
+"label": "entry time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "amount_paid",
+"label": "amount paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"token_no": 4316,
+"vehicle_no": "RJ 14 JA 7955",
+"entry_time": "20:15",
+"date": "2025-10-23",
+"amount_paid": 210.5
+}
+},
+{
+"id": 5,
+"img": "data/sets/fresh_kinds/005.png",
+"look": "85ef2a7703eeef585ea99a32f8eeff35",
+"type": "hotel_bill",
+"damage": "phone photo",
+"fields": [
+{
+"key": "guest_name",
+"label": "guest name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "room_no",
+"label": "room no",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "check_in_date",
+"label": "check-in date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "room_charges",
+"label": "room charges",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "food_charges",
+"label": "food charges",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "bill_no",
+"label": "bill no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "amount_payable",
+"label": "amount payable",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"guest_name": "Aarav Lepcha",
+"room_no": 375,
+"check_in_date": "2025-10-28",
+"room_charges": 5478.0,
+"food_charges": 899.0,
+"bill_no": "HNT/5529",
+"amount_payable": 4862.5
+}
+},
+{
+"id": 6,
+"img": "data/v6/kinds/petrol_bill_0_d.jpg",
+"look": "cfe81333e2acff4cf27e7fb0079da011",
+"type": "petrol_bill",
+"damage": "photocopy",
+"fields": [
+{
+"key": "receipt_no",
+"label": "receipt no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "fuel_type",
+"label": "fuel type",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "litres",
+"label": "litres",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "rate_per_litre",
+"label": "rate per litre",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vehicle_no",
+"label": "vehicle no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "amount",
+"label": "amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"receipt_no": "845348",
+"fuel_type": "Petrol",
+"litres": 4.93,
+"rate_per_litre": 106.09,
+"vehicle_no": "MH 12 FK 2960",
+"amount": 1973.0,
+"date": "2026-08-26"
+}
+},
+{
+"id": 7,
+"img": "data/sets/fresh_kinds/007.png",
+"look": "d605b9d8dc8c45bf1b258f2924c722c1",
+"type": "water_bill",
+"damage": "phone photo",
+"fields": [
+{
+"key": "consumer_no",
+"label": "consumer no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consumer_name",
+"label": "consumer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "units_used",
+"label": "units used",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "bill_date",
+"label": "bill date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "arrears",
+"label": "arrears",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "amount_payable",
+"label": "amount payable",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"consumer_no": "W-3158778",
+"consumer_name": "Ishita Mehra",
+"units_used": 19,
+"bill_date": "2025-12-27",
+"arrears": 167.0,
+"amount_payable": 2408.0
+}
+},
+{
+"id": 8,
+"img": "data/v6/kinds/gas_bill_0.png",
+"look": "49aca54b1901eb7b08060d7bb0e80c61",
+"type": "gas_bill",
+"damage": "clean",
+"fields": [
+{
+"key": "customer_id",
+"label": "customer id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "customer_name",
+"label": "customer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gas_used__scm",
+"label": "gas used (scm)",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "due_date",
+"label": "due date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_due",
+"label": "total amount due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"customer_id": "UG6767275",
+"customer_name": "Lakshmi Bose",
+"gas_used__scm": 44.08,
+"due_date": "2026-10-21",
+"total_amount_due": 2168.0
+}
+},
+{
+"id": 9,
+"img": "data/sets/fresh_kinds/009.png",
+"look": "81a1016742fb79c58ed6e4eca7864f17",
+"type": "phone_bill",
+"damage": "phone photo",
+"fields": [
+{
+"key": "account_no",
+"label": "account no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "plan_name",
+"label": "plan name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "data_used__gb",
+"label": "data used (gb)",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "bill_date",
+"label": "bill date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "amount_due",
+"label": "amount due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"account_no": "4630305214",
+"plan_name": "Family 599",
+"data_used__gb": 18.16,
+"bill_date": "2025-05-22",
+"amount_due": 1494.0
+}
+},
+{
+"id": 10,
+"img": "data/v6/kinds/rent_receipt_0_d.jpg",
+"look": "f1eb326bb1e261132235d7652e9c0f6a",
+"type": "rent_receipt",
+"damage": "photocopy",
+"fields": [
+{
+"key": "received_from",
+"label": "received from",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "house",
+"label": "house",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "month",
+"label": "month",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "rent_amount",
+"label": "rent amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid_on",
+"label": "paid on",
+"kind": "amount",
+"true": "date"
+},
+{
+"key": "landlord",
+"label": "landlord",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"received_from": "Fatima Gill",
+"house": "Flat 22, Block L",
+"month": "April 2026",
+"rent_amount": 6086.5,
+"paid_on": "2026-02-26",
+"landlord": "Kabir Iyer"
+}
+},
+{
+"id": 11,
+"img": "data/sets/fresh_kinds/011.png",
+"look": "6f45a8bfd891ad4bcd273d1551420e24",
+"type": "offer_letter",
+"damage": "phone photo",
+"fields": [
+{
+"key": "candidate",
+"label": "candidate",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "position",
+"label": "position",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "joining_date",
+"label": "joining date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "annual_salary",
+"label": "annual salary",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "work_location",
+"label": "work location",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"candidate": "Rohit Bose",
+"position": "Graphic Designer",
+"joining_date": "2025-11-24",
+"annual_salary": 625641.0,
+"work_location": "Surat"
+}
+},
+{
+"id": 12,
+"img": "data/v6/kinds/experience_letter_0.png",
+"look": "8c1ccb8568acc42f14dfe2469ee07eae",
+"type": "experience_letter",
+"damage": "clean",
+"fields": [
+{
+"key": "employee",
+"label": "employee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "designation",
+"label": "designation",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "joined_on",
+"label": "joined on",
+"kind": "text",
+"true": "date"
+},
+{
+"key": "employee_code",
+"label": "employee code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "signed_by",
+"label": "signed by",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"employee": "Joseph Patel",
+"designation": "Driver",
+"joined_on": "2025-12-17",
+"employee_code": "STD-340",
+"signed_by": "Devansh Pillai"
+}
+},
+{
+"id": 13,
+"img": "data/sets/fresh_kinds/013.png",
+"look": "35e8307c46aae73479c0da00fc827a08",
+"type": "school_leaving",
+"damage": "phone photo",
+"fields": [
+{
+"key": "name_of_student",
+"label": "name of student",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_no",
+"label": "admission no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "last_class_attended",
+"label": "last class attended",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_leaving",
+"label": "date of leaving",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "conduct",
+"label": "conduct",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "father_s_name",
+"label": "father's name",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"name_of_student": "Imran Kulkarni",
+"admission_no": "7562/26",
+"last_class_attended": "Class 10",
+"date_of_leaving": "2026-08-20",
+"conduct": "Very Good",
+"father_s_name": "Fatima Thomas"
+}
+},
+{
+"id": 14,
+"img": "data/v6/kinds/admit_card_0_d.jpg",
+"look": "9717321602d55a59c112581651240200",
+"type": "admit_card",
+"damage": "photocopy",
+"fields": [
+{
+"key": "candidate_name",
+"label": "candidate name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "roll_no",
+"label": "roll no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "exam_centre",
+"label": "exam centre",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "exam_date",
+"label": "exam date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reporting_time",
+"label": "reporting time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "subject",
+"label": "subject",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"candidate_name": "Devansh Bose",
+"roll_no": "38798606",
+"exam_centre": "Govt College, Block 2",
+"exam_date": "2025-11-23",
+"reporting_time": "20:45",
+"subject": "Mathematics"
+}
+},
+{
+"id": 15,
+"img": "data/sets/fresh_kinds/015.png",
+"look": "2196feed8044f6f4384e00a574800bce",
+"type": "library_slip",
+"damage": "phone photo",
+"fields": [
+{
+"key": "member_no",
+"label": "member no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "book_title",
+"label": "book title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "fine_per_day",
+"label": "fine per day",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"member_no": "SPL6250",
+"book_title": "Birds at Noon",
+"issue_date": "2026-04-24",
+"fine_per_day": 2.5
+}
+},
+{
+"id": 16,
+"img": "data/v6/kinds/wedding_card_0.png",
+"look": "daa6e90f1643b065594b6a53ea1b4ced",
+"type": "wedding_card",
+"damage": "clean",
+"fields": [
+{
+"key": "bride",
+"label": "bride",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "groom",
+"label": "groom",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "wedding_date",
+"label": "wedding date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "venue",
+"label": "venue",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "dinner_time",
+"label": "dinner time",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"bride": "Joseph Nair",
+"groom": "Lakshmi Gill",
+"wedding_date": "2025-07-13",
+"venue": "Lotus Garden, Lake Road",
+"dinner_time": "20:25"
+}
+},
+{
+"id": 17,
+"img": "data/sets/fresh_kinds/017.png",
+"look": "45a365121b2d6efcdc0866fd20097476",
+"type": "traffic_fine",
+"damage": "phone photo",
+"fields": [
+{
+"key": "notice_no",
+"label": "notice no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "vehicle_no",
+"label": "vehicle no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "offence",
+"label": "offence",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_offence",
+"label": "date of offence",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "place",
+"label": "place",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "fine_amount",
+"label": "fine amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"notice_no": "TV326413",
+"vehicle_no": "KJ 05 LF 6714",
+"offence": "Jumping a red light",
+"date_of_offence": "2026-04-20",
+"place": "Ring Road Exit 4",
+"fine_amount": 388.5
+}
+},
+{
+"id": 18,
+"img": "data/v6/kinds/vehicle_service_0_d.jpg",
+"look": "1ef278347b06626ee7649fdb89c4a7fd",
+"type": "vehicle_service",
+"damage": "photocopy",
+"fields": [
+{
+"key": "job_card_no",
+"label": "job card no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "vehicle_no",
+"label": "vehicle no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "kilometres",
+"label": "kilometres",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "labour_charges",
+"label": "labour charges",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "parts_total",
+"label": "parts total",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "next_service_date",
+"label": "next service date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"job_card_no": "JC-70339",
+"vehicle_no": "GJ 01 PY 3196",
+"kilometres": 24936,
+"labour_charges": 2211.0,
+"parts_total": 12426.5,
+"next_service_date": "2025-02-17",
+"grand_total": 15874.0
+}
+},
+{
+"id": 19,
+"img": "data/sets/fresh_kinds/019.png",
+"look": "feeffe5590dbec8b216aadc55eaff452",
+"type": "pollution_cert",
+"damage": "phone photo",
+"fields": [
+{
+"key": "certificate_no",
+"label": "certificate no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "vehicle_no",
+"label": "vehicle no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_reading",
+"label": "co reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "valid_until",
+"label": "valid until",
+"kind": "text",
+"true": "date"
+},
+{
+"key": "test_fee",
+"label": "test fee",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"certificate_no": "PUC6087268",
+"vehicle_no": "TN 09 YW 4876",
+"co_reading": 2.79,
+"valid_until": "2025-10-17",
+"test_fee": 62.5
+}
+},
+{
+"id": 20,
+"img": "data/v6/kinds/farm_receipt_0.png",
+"look": "05e49e6d1d23d159ae0c04a1c1fcf441",
+"type": "farm_receipt",
+"damage": "clean",
+"fields": [
+{
+"key": "slip_no",
+"label": "slip no",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "farmer",
+"label": "farmer",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "crop",
+"label": "crop",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight__kg",
+"label": "weight (kg)",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "rate_per_quintal",
+"label": "rate per quintal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"slip_no": 8622,
+"farmer": "Fatima Patel",
+"crop": "Cotton",
+"weight__kg": 3315,
+"rate_per_quintal": 5621.0,
+"net_amount": 168338.5,
+"date": "2025-12-25"
+}
+},
+{
+"id": 21,
+"img": "data/sets/fresh_kinds/021.png",
+"look": "e3d86dc1dca9477ed6a444b24284dabc",
+"type": "ration_slip",
+"damage": "phone photo",
+"fields": [
+{
+"key": "receipt_no",
+"label": "receipt no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "wheat__kg",
+"label": "wheat (kg)",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "rice__kg",
+"label": "rice (kg)",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "sugar__kg",
+"label": "sugar (kg)",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "amount_paid",
+"label": "amount paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"receipt_no": "R-55777",
+"wheat__kg": 29,
+"rice__kg": 13,
+"sugar__kg": 3,
+"amount_paid": 123.5,
+"date": "2025-09-28"
+}
+},
+{
+"id": 22,
+"img": "data/v6/kinds/purchase_order_0_d.jpg",
+"look": "ff05a22994b3ef618e16838cc4510122",
+"type": "purchase_order",
+"damage": "photocopy",
+"fields": [
+{
+"key": "po_number",
+"label": "po number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "supplier",
+"label": "supplier",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "order_date",
+"label": "order date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "payment_terms",
+"label": "payment terms",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "order_value",
+"label": "order value",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"po_number": "PO-26-2047",
+"supplier": "Apex Packaging",
+"order_date": "2025-07-14",
+"payment_terms": "30 days",
+"order_value": 27948.5
+}
+},
+{
+"id": 23,
+"img": "data/sets/fresh_kinds/023.png",
+"look": "b72a6414c50a1aa6ae7aec414c7013f3",
+"type": "lorry_receipt",
+"damage": "phone photo",
+"fields": [
+{
+"key": "lr_no",
+"label": "lr no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consignor",
+"label": "consignor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consignee",
+"label": "consignee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "packages",
+"label": "packages",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "weight__kg",
+"label": "weight (kg)",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "freight",
+"label": "freight",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "truck_no",
+"label": "truck no",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"lr_no": "VR403508",
+"consignor": "Apex Packaging",
+"consignee": "Bluepeak Textiles",
+"packages": 226,
+"weight__kg": 9131,
+"freight": 26779.0,
+"truck_no": "HR 55 SM 7562"
+}
+},
+{
+"id": 24,
+"img": "data/v6/kinds/packing_list_0.png",
+"look": "97d984c53e215a2b90c3bb2d35cd6171",
+"type": "packing_list",
+"damage": "clean",
+"fields": [
+{
+"key": "list_no",
+"label": "list no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "cartons",
+"label": "cartons",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "net_weight__kg",
+"label": "net weight (kg)",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "gross_weight__kg",
+"label": "gross weight (kg)",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "packed_on",
+"label": "packed on",
+"kind": "text",
+"true": "date"
+},
+{
+"key": "packed_by",
+"label": "packed by",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"list_no": "PL/4965",
+"cartons": 53,
+"net_weight__kg": 1689.32,
+"gross_weight__kg": 2504.22,
+"packed_on": "2025-05-14",
+"packed_by": "Rohit Lepcha"
+}
+},
+{
+"id": 25,
+"img": "data/sets/fresh_kinds/025.png",
+"look": "0e32b87bfd0e71db664936ddb97964c0",
+"type": "warranty_card",
+"damage": "phone photo",
+"fields": [
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "model",
+"label": "model",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "serial_no",
+"label": "serial no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "purchase_date",
+"label": "purchase date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "warranty_period",
+"label": "warranty period",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"product": "Ceiling Fan",
+"model": "TD-343X",
+"serial_no": "2243RG10808",
+"purchase_date": "2026-03-26",
+"warranty_period": "12 months"
+}
+},
+{
+"id": 26,
+"img": "data/v6/kinds/product_label_0_d.jpg",
+"look": "077a50dd9948a44f18c9bd97ac141b43",
+"type": "product_label",
+"damage": "photocopy",
+"fields": [
+{
+"key": "net_weight",
+"label": "net weight",
+"kind": "amount",
+"true": "text"
+},
+{
+"key": "mrp",
+"label": "mrp",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "batch_no",
+"label": "batch no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "packed_on",
+"label": "packed on",
+"kind": "text",
+"true": "date"
+},
+{
+"key": "energy_per_100_g__kcal",
+"label": "energy per 100 g (kcal)",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"net_weight": "200 g",
+"mrp": 160.5,
+"batch_no": "B790DK",
+"packed_on": "2025-08-15",
+"energy_per_100_g__kcal": 626
+}
+},
+{
+"id": 27,
+"img": "data/sets/fresh_kinds/027.png",
+"look": "b08a28bdda81a740677c31a250d73a43",
+"type": "shipping_label",
+"damage": "phone photo",
+"fields": [
+{
+"key": "tracking_no",
+"label": "tracking no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "ship_to",
+"label": "ship to",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "destination",
+"label": "destination",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight__kg",
+"label": "weight (kg)",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cash_to_collect",
+"label": "cash to collect",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "order_no",
+"label": "order no",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"tracking_no": "QH736896276",
+"ship_to": "Nandini Kulkarni",
+"destination": "Indore",
+"weight__kg": 5.27,
+"cash_to_collect": 4758.5,
+"order_no": "OD-7925-486"
+}
+},
+{
+"id": 28,
+"img": "data/v6/kinds/tender_notice_0.png",
+"look": "3c526713598abd9edff9c2d9c3308f2d",
+"type": "tender_notice",
+"damage": "clean",
+"fields": [
+{
+"key": "tender_no",
+"label": "tender no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_work",
+"label": "name of work",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "estimated_cost",
+"label": "estimated cost",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "last_date",
+"label": "last date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "opening_time",
+"label": "opening time",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"tender_no": "MC/WD/26/486",
+"name_of_work": "Painting of school building",
+"estimated_cost": 4338190.0,
+"last_date": "2025-07-23",
+"opening_time": "15:40"
+}
+},
+{
+"id": 29,
+"img": "data/sets/fresh_kinds/029.png",
+"look": "ef84c329179d0bf022ff73b75b390366",
+"type": "meeting_notice",
+"damage": "phone photo",
+"fields": [
+{
+"key": "meeting_date",
+"label": "meeting date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "meeting_time",
+"label": "meeting time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "venue",
+"label": "venue",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "subject",
+"label": "subject",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "secretary",
+"label": "secretary",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"meeting_date": "2025-12-13",
+"meeting_time": "10:35",
+"venue": "Community Hall",
+"subject": "Lift repair",
+"secretary": "Joseph Yadav"
+}
+},
+{
+"id": 30,
+"img": "data/v6/kinds/work_card_0_d.jpg",
+"look": "ef7bd7606103da6d7c2cd4016aac364a",
+"type": "work_card",
+"damage": "photocopy",
+"fields": [
+{
+"key": "card_no",
+"label": "card no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "worker",
+"label": "worker",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "village",
+"label": "village",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "days_worked",
+"label": "days worked",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "daily_wage",
+"label": "daily wage",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_wages",
+"label": "total wages",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"card_no": "GP-12-6988",
+"worker": "Tashi Pillai",
+"village": "Rampura",
+"days_worked": 54,
+"daily_wage": 369.0,
+"total_wages": 33703.0
+}
+},
+{
+"id": 31,
+"img": "data/sets/fresh_kinds/031.png",
+"look": "8982ee02adddd95bc643c772ea75eb16",
+"type": "menu_card",
+"damage": "phone photo",
+"fields": [
+{
+"key": "masala_dosa",
+"label": "price of masala dosa",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "idli_vada",
+"label": "price of idli vada",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "filter_coffee",
+"label": "price of filter coffee",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "lemon_rice",
+"label": "price of lemon rice",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "curd_rice",
+"label": "price of curd rice",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"masala_dosa": 116.5,
+"idli_vada": 41.0,
+"filter_coffee": 31.0,
+"lemon_rice": 81.0,
+"curd_rice": 56.5
+}
+},
+{
+"id": 32,
+"img": "data/v6/kinds/donation_receipt_0.png",
+"look": "2d5af7e07f398163d80f1389d06c0a50",
+"type": "donation_receipt",
+"damage": "clean",
+"fields": [
+{
+"key": "receipt_no",
+"label": "receipt no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "donor",
+"label": "donor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "amount_received",
+"label": "amount received",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose",
+"label": "purpose",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"receipt_no": "ANS/024",
+"donor": "Meghna Gill",
+"amount_received": 11818.0,
+"purpose": "Medicine fund",
+"date": "2025-12-24"
+}
+},
+{
+"id": 33,
+"img": "data/v6/kinds/train_ticket_1_d.jpg",
+"look": "cbf7b0922b241c003cf838f9b3cd128d",
+"type": "train_ticket",
+"damage": "photocopy",
+"fields": [
+{
+"key": "booking_no",
+"label": "booking no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "train_no",
+"label": "train no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "passenger",
+"label": "passenger",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from",
+"label": "from",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to",
+"label": "to",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "journey_date",
+"label": "journey date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "coach",
+"label": "coach",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "berth",
+"label": "berth",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "fare",
+"label": "fare",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"booking_no": "7310-408582",
+"train_no": "12708",
+"passenger": "Harpreet Iyer",
+"from": "Lucknow",
+"to": "Madurai",
+"journey_date": "2025-05-23",
+"coach": "S6",
+"berth": 23,
+"fare": 1859.5
+}
+},
+{
+"id": 34,
+"img": "data/sets/fresh_kinds/034.png",
+"look": "752e53e8be23d8e031d94cb53479208e",
+"type": "bus_ticket",
+"damage": "phone photo",
+"fields": [
+{
+"key": "ticket_no",
+"label": "ticket no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from",
+"label": "from",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to",
+"label": "to",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "travel_date",
+"label": "travel date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "departure_time",
+"label": "departure time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "seat_no",
+"label": "seat no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "fare",
+"label": "fare",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"ticket_no": "DS-27381",
+"from": "Jaipur",
+"to": "Lucknow",
+"travel_date": "2026-02-21",
+"departure_time": "16:50",
+"seat_no": "L48",
+"fare": 1478.5
+}
+},
+{
+"id": 35,
+"img": "data/v6/kinds/boarding_pass_1.png",
+"look": "08b98575759d80defbf50c9263a02f45",
+"type": "boarding_pass",
+"damage": "clean",
+"fields": [
+{
+"key": "passenger_name",
+"label": "passenger name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight",
+"label": "flight",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from",
+"label": "from",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to",
+"label": "to",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "boarding_time",
+"label": "boarding time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gate",
+"label": "gate",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "seat",
+"label": "seat",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"passenger_name": "Joseph Kulkarni",
+"flight": "VS 168",
+"from": "Surat",
+"to": "Pune",
+"date": "2025-11-22",
+"boarding_time": "14:30",
+"gate": "3R",
+"seat": "18C"
+}
+},
+{
+"id": 36,
+"img": "data/sets/fresh_kinds/036.png",
+"look": "8eb9c5b9c1f303bef5d43ec67c8d0108",
+"type": "movie_ticket",
+"damage": "phone photo",
+"fields": [
+{
+"key": "movie",
+"label": "movie",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "screen",
+"label": "screen",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "show_time",
+"label": "show time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seats",
+"label": "seats",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"movie": "The Last Mango",
+"screen": 6,
+"show_time": "20:30",
+"date": "2026-02-17",
+"seats": "F8, F1",
+"total": 307.0
+}
+},
+{
+"id": 37,
+"img": "data/v6/kinds/parking_slip_1_d.jpg",
+"look": "423f014bdb12026566f5f22bdf14fedd",
+"type": "parking_slip",
+"damage": "photocopy",
+"fields": [
+{
+"key": "token_no",
+"label": "token no",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "vehicle_no",
+"label": "vehicle no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "entry_time",
+"label": "entry time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "amount_paid",
+"label": "amount paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"token_no": 4700,
+"vehicle_no": "RJ 14 MA 1155",
+"entry_time": "13:30",
+"date": "2026-05-19",
+"amount_paid": 171.0
+}
+},
+{
+"id": 38,
+"img": "data/sets/fresh_kinds/038.png",
+"look": "b8b9041c19e6e6a819ca211201f01eb2",
+"type": "hotel_bill",
+"damage": "phone photo",
+"fields": [
+{
+"key": "guest_name",
+"label": "guest name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "room_no",
+"label": "room no",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "check_in_date",
+"label": "check-in date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "room_charges",
+"label": "room charges",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "food_charges",
+"label": "food charges",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "bill_no",
+"label": "bill no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "amount_payable",
+"label": "amount payable",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"guest_name": "Ishita Bose",
+"room_no": 401,
+"check_in_date": "2025-12-24",
+"room_charges": 6146.0,
+"food_charges": 3041.0,
+"bill_no": "HNT/8850",
+"amount_payable": 5311.0
+}
+},
+{
+"id": 39,
+"img": "data/v6/kinds/petrol_bill_1.png",
+"look": "7567590ec42aa49ba7fe225b7787628c",
+"type": "petrol_bill",
+"damage": "clean",
+"fields": [
+{
+"key": "receipt_no",
+"label": "receipt no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "fuel_type",
+"label": "fuel type",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "litres",
+"label": "litres",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "rate_per_litre",
+"label": "rate per litre",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vehicle_no",
+"label": "vehicle no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "amount",
+"label": "amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"receipt_no": "694252",
+"fuel_type": "Diesel",
+"litres": 36.59,
+"rate_per_litre": 94.8,
+"vehicle_no": "MH 12 UH 5039",
+"amount": 3321.5,
+"date": "2026-11-23"
+}
+},
+{
+"id": 40,
+"img": "data/sets/fresh_kinds/040.png",
+"look": "f0b086ccfca877265fa53a4550cd734d",
+"type": "water_bill",
+"damage": "phone photo",
+"fields": [
+{
+"key": "consumer_no",
+"label": "consumer no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consumer_name",
+"label": "consumer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "units_used",
+"label": "units used",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "bill_date",
+"label": "bill date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "arrears",
+"label": "arrears",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "amount_payable",
+"label": "amount payable",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"consumer_no": "W-8075335",
+"consumer_name": "Rohit Nair",
+"units_used": 31,
+"bill_date": "2026-01-15",
+"arrears": 610.0,
+"amount_payable": 263.0
+}
+},
+{
+"id": 41,
+"img": "data/v6/kinds/gas_bill_1_d.jpg",
+"look": "489644e55c84399b1d59c568f37ea3cd",
+"type": "gas_bill",
+"damage": "photocopy",
+"fields": [
+{
+"key": "customer_id",
+"label": "customer id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "customer_name",
+"label": "customer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gas_used__scm",
+"label": "gas used (scm)",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "due_date",
+"label": "due date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_due",
+"label": "total amount due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"customer_id": "UG3646425",
+"customer_name": "Ishita Lepcha",
+"gas_used__scm": 25.14,
+"due_date": "2025-06-14",
+"total_amount_due": 2719.0
+}
+},
+{
+"id": 42,
+"img": "data/sets/fresh_kinds/042.png",
+"look": "5a5835a14f6088964612e36f92bafb36",
+"type": "phone_bill",
+"damage": "phone photo",
+"fields": [
+{
+"key": "account_no",
+"label": "account no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "plan_name",
+"label": "plan name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "data_used__gb",
+"label": "data used (gb)",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "bill_date",
+"label": "bill date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "amount_due",
+"label": "amount due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"account_no": "0779323834",
+"plan_name": "Unlimited 799",
+"data_used__gb": 22.65,
+"bill_date": "2026-06-28",
+"amount_due": 749.5
+}
+},
+{
+"id": 43,
+"img": "data/v6/kinds/rent_receipt_1.png",
+"look": "269737acdf2cd231cc08efa9c17c46f8",
+"type": "rent_receipt",
+"damage": "clean",
+"fields": [
+{
+"key": "received_from",
+"label": "received from",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "house",
+"label": "house",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "month",
+"label": "month",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "rent_amount",
+"label": "rent amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid_on",
+"label": "paid on",
+"kind": "amount",
+"true": "date"
+},
+{
+"key": "landlord",
+"label": "landlord",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"received_from": "Imran Thomas",
+"house": "Flat 82, Block P",
+"month": "May 2026",
+"rent_amount": 9573.0,
+"paid_on": "2026-10-26",
+"landlord": "Ishita Reddy"
+}
+},
+{
+"id": 44,
+"img": "data/sets/fresh_kinds/044.png",
+"look": "00ed51a6cb85911ab6c8859ce397fc5f",
+"type": "offer_letter",
+"damage": "phone photo",
+"fields": [
+{
+"key": "candidate",
+"label": "candidate",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "position",
+"label": "position",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "joining_date",
+"label": "joining date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "annual_salary",
+"label": "annual salary",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "work_location",
+"label": "work location",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"candidate": "Imran Lepcha",
+"position": "Accounts Assistant",
+"joining_date": "2025-10-14",
+"annual_salary": 835122.0,
+"work_location": "Guwahati"
+}
+},
+{
+"id": 45,
+"img": "data/sets/fresh_kinds/045.png",
+"look": "8526bdc531938640446fdab80f3a4e8e",
+"type": "experience_letter",
+"damage": "photocopy",
+"fields": [
+{
+"key": "employee",
+"label": "employee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "designation",
+"label": "designation",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "joined_on",
+"label": "joined on",
+"kind": "text",
+"true": "date"
+},
+{
+"key": "employee_code",
+"label": "employee code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "signed_by",
+"label": "signed by",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"employee": "Ananya Sharma",
+"designation": "Driver",
+"joined_on": "2025-02-16",
+"employee_code": "STD-479",
+"signed_by": "Tashi Reddy"
+}
+},
+{
+"id": 46,
+"img": "data/sets/fresh_kinds/046.png",
+"look": "7aed04cd91633186405662d82da4bcda",
+"type": "school_leaving",
+"damage": "phone photo",
+"fields": [
+{
+"key": "name_of_student",
+"label": "name of student",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_no",
+"label": "admission no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "last_class_attended",
+"label": "last class attended",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_leaving",
+"label": "date of leaving",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "conduct",
+"label": "conduct",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "father_s_name",
+"label": "father's name",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"name_of_student": "Meghna Khan",
+"admission_no": "1412/26",
+"last_class_attended": "Class 9",
+"date_of_leaving": "2025-05-15",
+"conduct": "Good",
+"father_s_name": "Fatima Sharma"
+}
+},
+{
+"id": 47,
+"img": "data/v6/kinds/admit_card_1.png",
+"look": "57297bff51e05238d5ab3c74ca2da596",
+"type": "admit_card",
+"damage": "clean",
+"fields": [
+{
+"key": "candidate_name",
+"label": "candidate name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "roll_no",
+"label": "roll no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "exam_centre",
+"label": "exam centre",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "exam_date",
+"label": "exam date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reporting_time",
+"label": "reporting time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "subject",
+"label": "subject",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"candidate_name": "Ishita Sharma",
+"roll_no": "78777952",
+"exam_centre": "Model School, Hall A",
+"exam_date": "2026-05-14",
+"reporting_time": "13:00",
+"subject": "Mathematics"
+}
+},
+{
+"id": 48,
+"img": "data/sets/fresh_kinds/048.png",
+"look": "35aea89c61ce34451068d4f54d9eaaa7",
+"type": "library_slip",
+"damage": "phone photo",
+"fields": [
+{
+"key": "member_no",
+"label": "member no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "book_title",
+"label": "book title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "fine_per_day",
+"label": "fine per day",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"member_no": "SPL8903",
+"book_title": "A Short History of Salt",
+"issue_date": "2025-08-22",
+"fine_per_day": 4.5
+}
+},
+{
+"id": 49,
+"img": "data/v6/kinds/wedding_card_1_d.jpg",
+"look": "0e8bac24464f0e8b7cae0bcbc3babdd4",
+"type": "wedding_card",
+"damage": "photocopy",
+"fields": [
+{
+"key": "bride",
+"label": "bride",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "groom",
+"label": "groom",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "wedding_date",
+"label": "wedding date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "venue",
+"label": "venue",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "dinner_time",
+"label": "dinner time",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"bride": "Tashi Pillai",
+"groom": "Kabir Lepcha",
+"wedding_date": "2025-04-22",
+"venue": "Hotel Amber Court",
+"dinner_time": "09:50"
+}
+},
+{
+"id": 50,
+"img": "data/sets/fresh_kinds/050.png",
+"look": "280a0f3fd4f9c0e6f02a6285cc20752b",
+"type": "traffic_fine",
+"damage": "phone photo",
+"fields": [
+{
+"key": "notice_no",
+"label": "notice no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "vehicle_no",
+"label": "vehicle no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "offence",
+"label": "offence",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_offence",
+"label": "date of offence",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "place",
+"label": "place",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "fine_amount",
+"label": "fine amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"notice_no": "TV488929",
+"vehicle_no": "KN 05 GW 3623",
+"offence": "Wrong parking",
+"date_of_offence": "2026-04-28",
+"place": "Old Bus Stand",
+"fine_amount": 263.5
+}
+},
+{
+"id": 51,
+"img": "data/v6/kinds/vehicle_service_1.png",
+"look": "3c3240958acfb4cc3cd75adf22bd2d7c",
+"type": "vehicle_service",
+"damage": "clean",
+"fields": [
+{
+"key": "job_card_no",
+"label": "job card no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "vehicle_no",
+"label": "vehicle no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "kilometres",
+"label": "kilometres",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "labour_charges",
+"label": "labour charges",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "parts_total",
+"label": "parts total",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "next_service_date",
+"label": "next service date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"job_card_no": "JC-82066",
+"vehicle_no": "GJ 01 NE 4152",
+"kilometres": 9191,
+"labour_charges": 2497.5,
+"parts_total": 611.0,
+"next_service_date": "2026-07-24",
+"grand_total": 2274.0
+}
+},
+{
+"id": 52,
+"img": "data/sets/fresh_kinds/052.png",
+"look": "9fee7ec207e0c43ff6f21b8f8ca03ce3",
+"type": "pollution_cert",
+"damage": "phone photo",
+"fields": [
+{
+"key": "certificate_no",
+"label": "certificate no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "vehicle_no",
+"label": "vehicle no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_reading",
+"label": "co reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "valid_until",
+"label": "valid until",
+"kind": "text",
+"true": "date"
+},
+{
+"key": "test_fee",
+"label": "test fee",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"certificate_no": "PUC5687582",
+"vehicle_no": "TN 06 GG 9271",
+"co_reading": 0.89,
+"valid_until": "2025-11-18",
+"test_fee": 77.0
+}
+},
+{
+"id": 53,
+"img": "data/v6/kinds/farm_receipt_1_d.jpg",
+"look": "ae9238db8ff299343f8f90ea3635b34e",
+"type": "farm_receipt",
+"damage": "photocopy",
+"fields": [
+{
+"key": "slip_no",
+"label": "slip no",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "farmer",
+"label": "farmer",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "crop",
+"label": "crop",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight__kg",
+"label": "weight (kg)",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "rate_per_quintal",
+"label": "rate per quintal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"slip_no": 8449,
+"farmer": "Kabir Khan",
+"crop": "Mustard",
+"weight__kg": 192,
+"rate_per_quintal": 6253.0,
+"net_amount": 22013.5,
+"date": "2026-10-20"
+}
+},
+{
+"id": 54,
+"img": "data/sets/fresh_kinds/054.png",
+"look": "83686c51cdce91e2d44e686e797254fa",
+"type": "ration_slip",
+"damage": "phone photo",
+"fields": [
+{
+"key": "receipt_no",
+"label": "receipt no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "wheat__kg",
+"label": "wheat (kg)",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "rice__kg",
+"label": "rice (kg)",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "sugar__kg",
+"label": "sugar (kg)",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "amount_paid",
+"label": "amount paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"receipt_no": "R-65611",
+"wheat__kg": 31,
+"rice__kg": 5,
+"sugar__kg": 4,
+"amount_paid": 153.5,
+"date": "2025-01-25"
+}
+},
+{
+"id": 55,
+"img": "data/v6/kinds/purchase_order_1.png",
+"look": "0b954de110d24fe5893ddcb1cdfbb840",
+"type": "purchase_order",
+"damage": "clean",
+"fields": [
+{
+"key": "po_number",
+"label": "po number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "supplier",
+"label": "supplier",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "order_date",
+"label": "order date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "payment_terms",
+"label": "payment terms",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "order_value",
+"label": "order value",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"po_number": "PO-26-2990",
+"supplier": "Coastal Spices Co",
+"order_date": "2026-05-28",
+"payment_terms": "Advance",
+"order_value": 834585.0
+}
+},
+{
+"id": 56,
+"img": "data/sets/fresh_kinds/056.png",
+"look": "7f822a98073b1934ba81f2311831657c",
+"type": "lorry_receipt",
+"damage": "phone photo",
+"fields": [
+{
+"key": "lr_no",
+"label": "lr no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consignor",
+"label": "consignor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consignee",
+"label": "consignee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "packages",
+"label": "packages",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "weight__kg",
+"label": "weight (kg)",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "freight",
+"label": "freight",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "truck_no",
+"label": "truck no",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"lr_no": "VR136652",
+"consignor": "Apex Packaging",
+"consignee": "Navkar Traders",
+"packages": 252,
+"weight__kg": 9052,
+"freight": 1640.0,
+"truck_no": "HR 55 HD 1717"
+}
+},
+{
+"id": 57,
+"img": "data/v6/kinds/packing_list_1_d.jpg",
+"look": "45134474672e48db04fa96d0ca54f654",
+"type": "packing_list",
+"damage": "photocopy",
+"fields": [
+{
+"key": "list_no",
+"label": "list no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "cartons",
+"label": "cartons",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "net_weight__kg",
+"label": "net weight (kg)",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "gross_weight__kg",
+"label": "gross weight (kg)",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "packed_on",
+"label": "packed on",
+"kind": "text",
+"true": "date"
+},
+{
+"key": "packed_by",
+"label": "packed by",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"list_no": "PL/8150",
+"cartons": 117,
+"net_weight__kg": 880.15,
+"gross_weight__kg": 2435.51,
+"packed_on": "2025-04-20",
+"packed_by": "Ananya Das"
+}
+},
+{
+"id": 58,
+"img": "data/sets/fresh_kinds/058.png",
+"look": "bd3c9e5a9f1434abf187d3c16300f102",
+"type": "warranty_card",
+"damage": "phone photo",
+"fields": [
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "model",
+"label": "model",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "serial_no",
+"label": "serial no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "purchase_date",
+"label": "purchase date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "warranty_period",
+"label": "warranty period",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"product": "Water Heater",
+"model": "TA-212X",
+"serial_no": "4072SG53586",
+"purchase_date": "2025-09-20",
+"warranty_period": "12 months"
+}
+},
+{
+"id": 59,
+"img": "data/v6/kinds/product_label_1.png",
+"look": "bf3ff3d0b83a40df7ca92b35b114cb8c",
+"type": "product_label",
+"damage": "clean",
+"fields": [
+{
+"key": "net_weight",
+"label": "net weight",
+"kind": "amount",
+"true": "text"
+},
+{
+"key": "mrp",
+"label": "mrp",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "batch_no",
+"label": "batch no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "packed_on",
+"label": "packed on",
+"kind": "text",
+"true": "date"
+},
+{
+"key": "energy_per_100_g__kcal",
+"label": "energy per 100 g (kcal)",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"net_weight": "1 kg",
+"mrp": 325.5,
+"batch_no": "B590VU",
+"packed_on": "2026-02-15",
+"energy_per_100_g__kcal": 633
+}
+},
+{
+"id": 60,
+"img": "data/sets/fresh_kinds/060.png",
+"look": "98718ce9897fc2bda91d7303f8949e6f",
+"type": "shipping_label",
+"damage": "phone photo",
+"fields": [
+{
+"key": "tracking_no",
+"label": "tracking no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "ship_to",
+"label": "ship to",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "destination",
+"label": "destination",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight__kg",
+"label": "weight (kg)",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cash_to_collect",
+"label": "cash to collect",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "order_no",
+"label": "order no",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"tracking_no": "QH549423890",
+"ship_to": "Nandini Kulkarni",
+"destination": "Indore",
+"weight__kg": 3.66,
+"cash_to_collect": 3689.5,
+"order_no": "OD-2892-562"
+}
+},
+{
+"id": 61,
+"img": "data/sets/fresh_kinds/061.png",
+"look": "1590dd084fd50bda43e9f52b16665de8",
+"type": "tender_notice",
+"damage": "photocopy",
+"fields": [
+{
+"key": "tender_no",
+"label": "tender no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_work",
+"label": "name of work",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "estimated_cost",
+"label": "estimated cost",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "last_date",
+"label": "last date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "opening_time",
+"label": "opening time",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"tender_no": "MC/WD/26/187",
+"name_of_work": "Supply of street lights",
+"estimated_cost": 2128161.0,
+"last_date": "2025-01-24",
+"opening_time": "08:20"
+}
+},
+{
+"id": 62,
+"img": "data/sets/fresh_kinds/062.png",
+"look": "7a8e25d89ee77256515cff0fefb863b7",
+"type": "meeting_notice",
+"damage": "phone photo",
+"fields": [
+{
+"key": "meeting_date",
+"label": "meeting date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "meeting_time",
+"label": "meeting time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "venue",
+"label": "venue",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "subject",
+"label": "subject",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "secretary",
+"label": "secretary",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"meeting_date": "2025-11-28",
+"meeting_time": "09:45",
+"venue": "Terrace, Block C",
+"subject": "Water tank cleaning",
+"secretary": "Ananya Das"
+}
+},
+{
+"id": 63,
+"img": "data/v6/kinds/work_card_1.png",
+"look": "5093de4a3c28038fad4a470773870fb8",
+"type": "work_card",
+"damage": "clean",
+"fields": [
+{
+"key": "card_no",
+"label": "card no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "worker",
+"label": "worker",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "village",
+"label": "village",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "days_worked",
+"label": "days worked",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "daily_wage",
+"label": "daily wage",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_wages",
+"label": "total wages",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"card_no": "GP-01-9934",
+"worker": "Tashi Lepcha",
+"village": "Bichpuri",
+"days_worked": 67,
+"daily_wage": 373.0,
+"total_wages": 33910.0
+}
+},
+{
+"id": 64,
+"img": "data/sets/fresh_kinds/064.png",
+"look": "bf19e2898a4244ce5e2ce39f1faf8bfd",
+"type": "menu_card",
+"damage": "phone photo",
+"fields": [
+{
+"key": "masala_dosa",
+"label": "price of masala dosa",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "idli_vada",
+"label": "price of idli vada",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "filter_coffee",
+"label": "price of filter coffee",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "lemon_rice",
+"label": "price of lemon rice",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "curd_rice",
+"label": "price of curd rice",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"masala_dosa": 125.0,
+"idli_vada": 91.5,
+"filter_coffee": 55.5,
+"lemon_rice": 60.0,
+"curd_rice": 92.5
+}
+},
+{
+"id": 65,
+"img": "data/v6/kinds/donation_receipt_1_d.jpg",
+"look": "a9cf3c322a9367cb72671be171910a7c",
+"type": "donation_receipt",
+"damage": "photocopy",
+"fields": [
+{
+"key": "receipt_no",
+"label": "receipt no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "donor",
+"label": "donor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "amount_received",
+"label": "amount received",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose",
+"label": "purpose",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"receipt_no": "FLS/634",
+"donor": "Kabir Yadav",
+"amount_received": 15236.0,
+"purpose": "Food for dogs",
+"date": "2025-01-25"
+}
+},
+{
+"id": 66,
+"img": "data/v6/kinds/train_ticket_2.png",
+"look": "36a29b672f14b03ae549c901df7e59a2",
+"type": "train_ticket",
+"damage": "clean",
+"fields": [
+{
+"key": "booking_no",
+"label": "booking no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "train_no",
+"label": "train no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "passenger",
+"label": "passenger",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from",
+"label": "from",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to",
+"label": "to",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "journey_date",
+"label": "journey date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "coach",
+"label": "coach",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "berth",
+"label": "berth",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "fare",
+"label": "fare",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"booking_no": "2213-249572",
+"train_no": "12690",
+"passenger": "Devansh Mehra",
+"from": "Madurai",
+"to": "Pune",
+"journey_date": "2025-11-23",
+"coach": "S4",
+"berth": 64,
+"fare": 2273.0
+}
+},
+{
+"id": 67,
+"img": "data/sets/fresh_kinds/067.png",
+"look": "2652e2db8b4bea04c67f130eb265ef04",
+"type": "bus_ticket",
+"damage": "phone photo",
+"fields": [
+{
+"key": "ticket_no",
+"label": "ticket no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from",
+"label": "from",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to",
+"label": "to",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "travel_date",
+"label": "travel date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "departure_time",
+"label": "departure time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "seat_no",
+"label": "seat no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "fare",
+"label": "fare",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"ticket_no": "DS-95203",
+"from": "Madurai",
+"to": "Indore",
+"travel_date": "2026-05-24",
+"departure_time": "11:50",
+"seat_no": "L39",
+"fare": 432.0
+}
+},
+{
+"id": 68,
+"img": "data/sets/fresh_kinds/068.png",
+"look": "b6c5f25c205604031bbca2adce5b64db",
+"type": "boarding_pass",
+"damage": "photocopy",
+"fields": [
+{
+"key": "passenger_name",
+"label": "passenger name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight",
+"label": "flight",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from",
+"label": "from",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to",
+"label": "to",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "boarding_time",
+"label": "boarding time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gate",
+"label": "gate",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "seat",
+"label": "seat",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"passenger_name": "Meghna Kulkarni",
+"flight": "US 623",
+"from": "Jaipur",
+"to": "Kochi",
+"date": "2025-04-14",
+"boarding_time": "16:55",
+"gate": "1S",
+"seat": "14C"
+}
+},
+{
+"id": 69,
+"img": "data/sets/fresh_kinds/069.png",
+"look": "52b037f2db84d4c63933e00d65a77660",
+"type": "movie_ticket",
+"damage": "phone photo",
+"fields": [
+{
+"key": "movie",
+"label": "movie",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "screen",
+"label": "screen",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "show_time",
+"label": "show time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seats",
+"label": "seats",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"movie": "Monsoon Express",
+"screen": 3,
+"show_time": "17:45",
+"date": "2025-03-16",
+"seats": "F7, F1",
+"total": 468.5
+}
+},
+{
+"id": 70,
+"img": "data/v6/kinds/parking_slip_2.png",
+"look": "b8cfd0f56cacab67f7e019a271e2ea01",
+"type": "parking_slip",
+"damage": "clean",
+"fields": [
+{
+"key": "token_no",
+"label": "token no",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "vehicle_no",
+"label": "vehicle no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "entry_time",
+"label": "entry time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "amount_paid",
+"label": "amount paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"token_no": 8769,
+"vehicle_no": "RJ 14 FX 4877",
+"entry_time": "17:40",
+"date": "2025-05-20",
+"amount_paid": 35.0
+}
+},
+{
+"id": 71,
+"img": "data/sets/fresh_kinds/071.png",
+"look": "ee964a5aa0409bbf76247f408455f9f3",
+"type": "hotel_bill",
+"damage": "phone photo",
+"fields": [
+{
+"key": "guest_name",
+"label": "guest name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "room_no",
+"label": "room no",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "check_in_date",
+"label": "check-in date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "room_charges",
+"label": "room charges",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "food_charges",
+"label": "food charges",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "bill_no",
+"label": "bill no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "amount_payable",
+"label": "amount payable",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"guest_name": "Joseph Joshi",
+"room_no": 499,
+"check_in_date": "2025-09-22",
+"room_charges": 2364.0,
+"food_charges": 3193.0,
+"bill_no": "HNT/6893",
+"amount_payable": 12871.0
+}
+},
+{
+"id": 72,
+"img": "data/v6/kinds/petrol_bill_2_d.jpg",
+"look": "c60e8e82514a174c844219f9ed5b07cb",
+"type": "petrol_bill",
+"damage": "photocopy",
+"fields": [
+{
+"key": "receipt_no",
+"label": "receipt no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "fuel_type",
+"label": "fuel type",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "litres",
+"label": "litres",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "rate_per_litre",
+"label": "rate per litre",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vehicle_no",
+"label": "vehicle no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "amount",
+"label": "amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"receipt_no": "106540",
+"fuel_type": "CNG",
+"litres": 34.89,
+"rate_per_litre": 91.46,
+"vehicle_no": "MH 12 SM 9179",
+"amount": 2675.0,
+"date": "2026-05-28"
+}
+},
+{
+"id": 73,
+"img": "data/sets/fresh_kinds/073.png",
+"look": "641d26f4d18679e919afdff45b976672",
+"type": "water_bill",
+"damage": "phone photo",
+"fields": [
+{
+"key": "consumer_no",
+"label": "consumer no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consumer_name",
+"label": "consumer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "units_used",
+"label": "units used",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "bill_date",
+"label": "bill date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "arrears",
+"label": "arrears",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "amount_payable",
+"label": "amount payable",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"consumer_no": "W-9127222",
+"consumer_name": "Fatima Pillai",
+"units_used": 74,
+"bill_date": "2025-06-26",
+"arrears": 159.5,
+"amount_payable": 1342.0
+}
+},
+{
+"id": 74,
+"img": "data/v6/kinds/gas_bill_2.png",
+"look": "9daf57020d0698ebdb6d49344920704e",
+"type": "gas_bill",
+"damage": "clean",
+"fields": [
+{
+"key": "customer_id",
+"label": "customer id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "customer_name",
+"label": "customer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gas_used__scm",
+"label": "gas used (scm)",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "due_date",
+"label": "due date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_due",
+"label": "total amount due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"customer_id": "UG2393955",
+"customer_name": "Harpreet Khan",
+"gas_used__scm": 17.18,
+"due_date": "2025-04-15",
+"total_amount_due": 1802.0
+}
+},
+{
+"id": 75,
+"img": "data/sets/fresh_kinds/075.png",
+"look": "3fe2163a6697b97b82d2ba4f83b3b123",
+"type": "phone_bill",
+"damage": "phone photo",
+"fields": [
+{
+"key": "account_no",
+"label": "account no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "plan_name",
+"label": "plan name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "data_used__gb",
+"label": "data used (gb)",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "bill_date",
+"label": "bill date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "amount_due",
+"label": "amount due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"account_no": "7925502104",
+"plan_name": "Saver 299",
+"data_used__gb": 90.19,
+"bill_date": "2025-09-23",
+"amount_due": 416.0
+}
+},
+{
+"id": 76,
+"img": "data/v6/kinds/rent_receipt_2_d.jpg",
+"look": "299b6c0e1d19f69c3b9968a246e3f655",
+"type": "rent_receipt",
+"damage": "photocopy",
+"fields": [
+{
+"key": "received_from",
+"label": "received from",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "house",
+"label": "house",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "month",
+"label": "month",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "rent_amount",
+"label": "rent amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid_on",
+"label": "paid on",
+"kind": "amount",
+"true": "date"
+},
+{
+"key": "landlord",
+"label": "landlord",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"received_from": "Lakshmi Joshi",
+"house": "Flat 73, Block W",
+"month": "June 2026",
+"rent_amount": 11547.5,
+"paid_on": "2026-02-16",
+"landlord": "Meghna Khan"
+}
+},
+{
+"id": 77,
+"img": "data/sets/fresh_kinds/077.png",
+"look": "c1b41f951339175e558665abc4f7bd12",
+"type": "offer_letter",
+"damage": "phone photo",
+"fields": [
+{
+"key": "candidate",
+"label": "candidate",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "position",
+"label": "position",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "joining_date",
+"label": "joining date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "annual_salary",
+"label": "annual salary",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "work_location",
+"label": "work location",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"candidate": "Ananya Reddy",
+"position": "Store Manager",
+"joining_date": "2026-10-26",
+"annual_salary": 326541.5,
+"work_location": "Surat"
+}
+},
+{
+"id": 78,
+"img": "data/v6/kinds/experience_letter_2.png",
+"look": "ba5156dc881f69bba96c1cd37b0ea1fc",
+"type": "experience_letter",
+"damage": "clean",
+"fields": [
+{
+"key": "employee",
+"label": "employee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "designation",
+"label": "designation",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "joined_on",
+"label": "joined on",
+"kind": "text",
+"true": "date"
+},
+{
+"key": "employee_code",
+"label": "employee code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "signed_by",
+"label": "signed by",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"employee": "Aarav Thomas",
+"designation": "Driver",
+"joined_on": "2025-04-27",
+"employee_code": "STD-339",
+"signed_by": "Imran Sharma"
+}
+},
+{
+"id": 79,
+"img": "data/sets/fresh_kinds/079.png",
+"look": "fad1003e556e00208240b8aef8cda7f3",
+"type": "school_leaving",
+"damage": "phone photo",
+"fields": [
+{
+"key": "name_of_student",
+"label": "name of student",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_no",
+"label": "admission no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "last_class_attended",
+"label": "last class attended",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_leaving",
+"label": "date of leaving",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "conduct",
+"label": "conduct",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "father_s_name",
+"label": "father's name",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"name_of_student": "Rohit Joshi",
+"admission_no": "8600/26",
+"last_class_attended": "Class 9",
+"date_of_leaving": "2026-12-28",
+"conduct": "Very Good",
+"father_s_name": "Ananya Bose"
+}
+},
+{
+"id": 80,
+"img": "data/v6/kinds/admit_card_2_d.jpg",
+"look": "d0f06e407e6ef406ad2a19d0435f34bd",
+"type": "admit_card",
+"damage": "photocopy",
+"fields": [
+{
+"key": "candidate_name",
+"label": "candidate name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "roll_no",
+"label": "roll no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "exam_centre",
+"label": "exam centre",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "exam_date",
+"label": "exam date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reporting_time",
+"label": "reporting time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "subject",
+"label": "subject",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"candidate_name": "Nandini Kulkarni",
+"roll_no": "90514162",
+"exam_centre": "Model School, Hall A",
+"exam_date": "2025-03-24",
+"reporting_time": "09:10",
+"subject": "Electrician Trade"
+}
+},
+{
+"id": 81,
+"img": "data/sets/fresh_kinds/081.png",
+"look": "1de6b23f1c4535466064516d324a6442",
+"type": "library_slip",
+"damage": "phone photo",
+"fields": [
+{
+"key": "member_no",
+"label": "member no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "book_title",
+"label": "book title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "fine_per_day",
+"label": "fine per day",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"member_no": "SPL8749",
+"book_title": "Birds at Noon",
+"issue_date": "2025-09-26",
+"fine_per_day": 5.0
+}
+},
+{
+"id": 82,
+"img": "data/v6/kinds/wedding_card_2.png",
+"look": "29a9ccae2217aaad8e034044b04b223a",
+"type": "wedding_card",
+"damage": "clean",
+"fields": [
+{
+"key": "bride",
+"label": "bride",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "groom",
+"label": "groom",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "wedding_date",
+"label": "wedding date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "venue",
+"label": "venue",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "dinner_time",
+"label": "dinner time",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"bride": "Tashi Joshi",
+"groom": "Meghna Das",
+"wedding_date": "2025-07-14",
+"venue": "Shubh Mangal Hall, Station Road",
+"dinner_time": "09:10"
+}
+},
+{
+"id": 83,
+"img": "data/sets/fresh_kinds/083.png",
+"look": "5bdd5b9004c9b3c1fb0d560298540e9c",
+"type": "traffic_fine",
+"damage": "phone photo",
+"fields": [
+{
+"key": "notice_no",
+"label": "notice no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "vehicle_no",
+"label": "vehicle no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "offence",
+"label": "offence",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_offence",
+"label": "date of offence",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "place",
+"label": "place",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "fine_amount",
+"label": "fine amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"notice_no": "TV522057",
+"vehicle_no": "KY 05 KP 6102",
+"offence": "Over speeding",
+"date_of_offence": "2025-04-25",
+"place": "Ring Road Exit 4",
+"fine_amount": 1121.5
+}
+},
+{
+"id": 84,
+"img": "data/v6/kinds/vehicle_service_2_d.jpg",
+"look": "926199d56160ed90e878a8c25673df13",
+"type": "vehicle_service",
+"damage": "photocopy",
+"fields": [
+{
+"key": "job_card_no",
+"label": "job card no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "vehicle_no",
+"label": "vehicle no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "kilometres",
+"label": "kilometres",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "labour_charges",
+"label": "labour charges",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "parts_total",
+"label": "parts total",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "next_service_date",
+"label": "next service date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"job_card_no": "JC-92461",
+"vehicle_no": "GJ 01 ER 1754",
+"kilometres": 45950,
+"labour_charges": 1969.0,
+"parts_total": 2269.5,
+"next_service_date": "2026-03-17",
+"grand_total": 13007.0
+}
+},
+{
+"id": 85,
+"img": "data/sets/fresh_kinds/085.png",
+"look": "459fa1acaf670b57ed75a638be1f3ed0",
+"type": "pollution_cert",
+"damage": "phone photo",
+"fields": [
+{
+"key": "certificate_no",
+"label": "certificate no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "vehicle_no",
+"label": "vehicle no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_reading",
+"label": "co reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "valid_until",
+"label": "valid until",
+"kind": "text",
+"true": "date"
+},
+{
+"key": "test_fee",
+"label": "test fee",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"certificate_no": "PUC2999402",
+"vehicle_no": "TN 01 TN 3828",
+"co_reading": 2.65,
+"valid_until": "2025-09-15",
+"test_fee": 131.0
+}
+},
+{
+"id": 86,
+"img": "data/v6/kinds/farm_receipt_2.png",
+"look": "a15223cb5c58d6e8ba04fb4de4792e79",
+"type": "farm_receipt",
+"damage": "clean",
+"fields": [
+{
+"key": "slip_no",
+"label": "slip no",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "farmer",
+"label": "farmer",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "crop",
+"label": "crop",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight__kg",
+"label": "weight (kg)",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "rate_per_quintal",
+"label": "rate per quintal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"slip_no": 5308,
+"farmer": "Rohit Sharma",
+"crop": "Soybean",
+"weight__kg": 1526,
+"rate_per_quintal": 6958.0,
+"net_amount": 48286.0,
+"date": "2025-03-13"
+}
+},
+{
+"id": 87,
+"img": "data/sets/fresh_kinds/087.png",
+"look": "93042073d88c27bf36607d0b8eba22d2",
+"type": "ration_slip",
+"damage": "phone photo",
+"fields": [
+{
+"key": "receipt_no",
+"label": "receipt no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "wheat__kg",
+"label": "wheat (kg)",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "rice__kg",
+"label": "rice (kg)",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "sugar__kg",
+"label": "sugar (kg)",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "amount_paid",
+"label": "amount paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"receipt_no": "R-07013",
+"wheat__kg": 28,
+"rice__kg": 7,
+"sugar__kg": 4,
+"amount_paid": 174.5,
+"date": "2025-10-13"
+}
+},
+{
+"id": 88,
+"img": "data/sets/fresh_kinds/088.png",
+"look": "32928f42248b40a66bd98967f9d8e89a",
+"type": "purchase_order",
+"damage": "photocopy",
+"fields": [
+{
+"key": "po_number",
+"label": "po number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "supplier",
+"label": "supplier",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "order_date",
+"label": "order date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "payment_terms",
+"label": "payment terms",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "order_value",
+"label": "order value",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"po_number": "PO-26-8575",
+"supplier": "Apex Packaging",
+"order_date": "2025-11-28",
+"payment_terms": "45 days",
+"order_value": 659379.0
+}
+},
+{
+"id": 89,
+"img": "data/sets/fresh_kinds/089.png",
+"look": "bf4492ecad85e83fdbc8b50b1fca061e",
+"type": "lorry_receipt",
+"damage": "phone photo",
+"fields": [
+{
+"key": "lr_no",
+"label": "lr no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consignor",
+"label": "consignor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consignee",
+"label": "consignee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "packages",
+"label": "packages",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "weight__kg",
+"label": "weight (kg)",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "freight",
+"label": "freight",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "truck_no",
+"label": "truck no",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"lr_no": "VR586008",
+"consignor": "Kiran Steel",
+"consignee": "Navkar Traders",
+"packages": 73,
+"weight__kg": 692,
+"freight": 24443.5,
+"truck_no": "HR 55 JZ 4845"
+}
+},
+{
+"id": 90,
+"img": "data/v6/kinds/packing_list_2.png",
+"look": "653c92169702a191d0cea99e099e9ccd",
+"type": "packing_list",
+"damage": "clean",
+"fields": [
+{
+"key": "list_no",
+"label": "list no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "cartons",
+"label": "cartons",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "net_weight__kg",
+"label": "net weight (kg)",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "gross_weight__kg",
+"label": "gross weight (kg)",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "packed_on",
+"label": "packed on",
+"kind": "text",
+"true": "date"
+},
+{
+"key": "packed_by",
+"label": "packed by",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"list_no": "PL/1043",
+"cartons": 38,
+"net_weight__kg": 1324.68,
+"gross_weight__kg": 2413.57,
+"packed_on": "2025-10-18",
+"packed_by": "Joseph Reddy"
+}
+},
+{
+"id": 91,
+"img": "data/sets/fresh_kinds/091.png",
+"look": "a93be5d2a28661baf60129723dfe4500",
+"type": "warranty_card",
+"damage": "phone photo",
+"fields": [
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "model",
+"label": "model",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "serial_no",
+"label": "serial no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "purchase_date",
+"label": "purchase date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "warranty_period",
+"label": "warranty period",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"product": "Air Cooler",
+"model": "TV-112X",
+"serial_no": "8937GF23874",
+"purchase_date": "2025-08-20",
+"warranty_period": "24 months"
+}
+},
+{
+"id": 92,
+"img": "data/v6/kinds/product_label_2_d.jpg",
+"look": "cae75df7d97d17a2cf775941aa68edb7",
+"type": "product_label",
+"damage": "photocopy",
+"fields": [
+{
+"key": "net_weight",
+"label": "net weight",
+"kind": "amount",
+"true": "text"
+},
+{
+"key": "mrp",
+"label": "mrp",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "batch_no",
+"label": "batch no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "packed_on",
+"label": "packed on",
+"kind": "text",
+"true": "date"
+},
+{
+"key": "energy_per_100_g__kcal",
+"label": "energy per 100 g (kcal)",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"net_weight": "1 kg",
+"mrp": 94.0,
+"batch_no": "B952ZY",
+"packed_on": "2026-07-16",
+"energy_per_100_g__kcal": 485
+}
+},
+{
+"id": 93,
+"img": "data/sets/fresh_kinds/093.png",
+"look": "02ea7293666ada6ffb9d582c24e8cba4",
+"type": "shipping_label",
+"damage": "phone photo",
+"fields": [
+{
+"key": "tracking_no",
+"label": "tracking no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "ship_to",
+"label": "ship to",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "destination",
+"label": "destination",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight__kg",
+"label": "weight (kg)",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cash_to_collect",
+"label": "cash to collect",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "order_no",
+"label": "order no",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"tracking_no": "QH429151707",
+"ship_to": "Fatima Mehra",
+"destination": "Indore",
+"weight__kg": 8.08,
+"cash_to_collect": 5675.5,
+"order_no": "OD-2816-472"
+}
+},
+{
+"id": 94,
+"img": "data/v6/kinds/tender_notice_2.png",
+"look": "94bc572e5a652a6c6393f9b21ae15763",
+"type": "tender_notice",
+"damage": "clean",
+"fields": [
+{
+"key": "tender_no",
+"label": "tender no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_work",
+"label": "name of work",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "estimated_cost",
+"label": "estimated cost",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "last_date",
+"label": "last date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "opening_time",
+"label": "opening time",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"tender_no": "MC/WD/26/053",
+"name_of_work": "Repair of Ward 9 road",
+"estimated_cost": 9145794.5,
+"last_date": "2026-06-23",
+"opening_time": "16:35"
+}
+},
+{
+"id": 95,
+"img": "data/sets/fresh_kinds/095.png",
+"look": "e18299d5e5c3cc80629e0665585ac342",
+"type": "meeting_notice",
+"damage": "phone photo",
+"fields": [
+{
+"key": "meeting_date",
+"label": "meeting date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "meeting_time",
+"label": "meeting time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "venue",
+"label": "venue",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "subject",
+"label": "subject",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "secretary",
+"label": "secretary",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"meeting_date": "2026-04-25",
+"meeting_time": "17:15",
+"venue": "Community Hall",
+"subject": "Water tank cleaning",
+"secretary": "Harpreet Reddy"
+}
+},
+{
+"id": 96,
+"img": "data/v6/kinds/work_card_2_d.jpg",
+"look": "2ede17d8ef4e3086e529448b37fbc4c1",
+"type": "work_card",
+"damage": "photocopy",
+"fields": [
+{
+"key": "card_no",
+"label": "card no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "worker",
+"label": "worker",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "village",
+"label": "village",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "days_worked",
+"label": "days worked",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "daily_wage",
+"label": "daily wage",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_wages",
+"label": "total wages",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"card_no": "GP-40-4885",
+"worker": "Nandini Nair",
+"village": "Kheda",
+"days_worked": 23,
+"daily_wage": 273.0,
+"total_wages": 28957.0
+}
+},
+{
+"id": 97,
+"img": "data/sets/fresh_kinds/097.png",
+"look": "3a4c7e846763a5fa24253d70f7c4370b",
+"type": "menu_card",
+"damage": "phone photo",
+"fields": [
+{
+"key": "masala_dosa",
+"label": "price of masala dosa",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "idli_vada",
+"label": "price of idli vada",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "filter_coffee",
+"label": "price of filter coffee",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "lemon_rice",
+"label": "price of lemon rice",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "curd_rice",
+"label": "price of curd rice",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"masala_dosa": 101.0,
+"idli_vada": 41.5,
+"filter_coffee": 40.0,
+"lemon_rice": 103.0,
+"curd_rice": 52.5
+}
+},
+{
+"id": 98,
+"img": "data/v6/kinds/donation_receipt_2.png",
+"look": "7a346fa40a954f1d216b1f9e0b85c541",
+"type": "donation_receipt",
+"damage": "clean",
+"fields": [
+{
+"key": "receipt_no",
+"label": "receipt no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "donor",
+"label": "donor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "amount_received",
+"label": "amount received",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose",
+"label": "purpose",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"receipt_no": "ZKS/557",
+"donor": "Fatima Nair",
+"amount_received": 28137.0,
+"purpose": "Food for dogs",
+"date": "2026-06-26"
+}
+},
+{
+"id": 99,
+"img": "data/v6/kinds/train_ticket_3_d.jpg",
+"look": "43710710da95d510029b27a0517b262e",
+"type": "train_ticket",
+"damage": "photocopy",
+"fields": [
+{
+"key": "booking_no",
+"label": "booking no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "train_no",
+"label": "train no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "passenger",
+"label": "passenger",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from",
+"label": "from",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to",
+"label": "to",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "journey_date",
+"label": "journey date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "coach",
+"label": "coach",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "berth",
+"label": "berth",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "fare",
+"label": "fare",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"booking_no": "6139-503992",
+"train_no": "12928",
+"passenger": "Vivek Iyer",
+"from": "Pune",
+"to": "Guwahati",
+"journey_date": "2026-03-20",
+"coach": "S2",
+"berth": 32,
+"fare": 1218.5
+}
+},
+{
+"id": 100,
+"img": "data/sets/fresh_kinds/100.png",
+"look": "0c5d4032d8c9a02cd1f5f580db96a086",
+"type": "bus_ticket",
+"damage": "phone photo",
+"fields": [
+{
+"key": "ticket_no",
+"label": "ticket no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from",
+"label": "from",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to",
+"label": "to",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "travel_date",
+"label": "travel date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "departure_time",
+"label": "departure time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "seat_no",
+"label": "seat no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "fare",
+"label": "fare",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"ticket_no": "DS-42203",
+"from": "Ranchi",
+"to": "Mysuru",
+"travel_date": "2025-07-21",
+"departure_time": "10:10",
+"seat_no": "L04",
+"fare": 886.0
+}
+},
+{
+"id": 101,
+"img": "data/v6/kinds/boarding_pass_3.png",
+"look": "9575e6452905f1e5cd62c3f6bd62900e",
+"type": "boarding_pass",
+"damage": "clean",
+"fields": [
+{
+"key": "passenger_name",
+"label": "passenger name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight",
+"label": "flight",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from",
+"label": "from",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to",
+"label": "to",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "boarding_time",
+"label": "boarding time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gate",
+"label": "gate",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "seat",
+"label": "seat",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"passenger_name": "Sunita Kulkarni",
+"flight": "WS 047",
+"from": "Pune",
+"to": "Lucknow",
+"date": "2025-10-25",
+"boarding_time": "16:15",
+"gate": "4F",
+"seat": "18C"
+}
+},
+{
+"id": 102,
+"img": "data/sets/fresh_kinds/102.png",
+"look": "020b6dd30ab6207ecd674aaced9430da",
+"type": "movie_ticket",
+"damage": "phone photo",
+"fields": [
+{
+"key": "movie",
+"label": "movie",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "screen",
+"label": "screen",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "show_time",
+"label": "show time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seats",
+"label": "seats",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"movie": "Monsoon Express",
+"screen": 5,
+"show_time": "17:40",
+"date": "2026-05-18",
+"seats": "F6, F1",
+"total": 203.0
+}
+},
+{
+"id": 103,
+"img": "data/v6/kinds/parking_slip_3_d.jpg",
+"look": "a7e626d5c0b58b6a6ca782309de732bb",
+"type": "parking_slip",
+"damage": "photocopy",
+"fields": [
+{
+"key": "token_no",
+"label": "token no",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "vehicle_no",
+"label": "vehicle no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "entry_time",
+"label": "entry time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "amount_paid",
+"label": "amount paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"token_no": 3956,
+"vehicle_no": "RJ 14 TM 1219",
+"entry_time": "21:15",
+"date": "2026-11-13",
+"amount_paid": 64.0
+}
+},
+{
+"id": 104,
+"img": "data/sets/fresh_kinds/104.png",
+"look": "8390e897bea3fb1cac0179d38c68d119",
+"type": "hotel_bill",
+"damage": "phone photo",
+"fields": [
+{
+"key": "guest_name",
+"label": "guest name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "room_no",
+"label": "room no",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "check_in_date",
+"label": "check-in date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "room_charges",
+"label": "room charges",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "food_charges",
+"label": "food charges",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "bill_no",
+"label": "bill no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "amount_payable",
+"label": "amount payable",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"guest_name": "Joseph Khan",
+"room_no": 288,
+"check_in_date": "2026-11-25",
+"room_charges": 4918.0,
+"food_charges": 3454.0,
+"bill_no": "HNT/1144",
+"amount_payable": 13851.0
+}
+},
+{
+"id": 105,
+"img": "data/v6/kinds/petrol_bill_3.png",
+"look": "699c1464eebcc9cda90a4e44052fbb2a",
+"type": "petrol_bill",
+"damage": "clean",
+"fields": [
+{
+"key": "receipt_no",
+"label": "receipt no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "fuel_type",
+"label": "fuel type",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "litres",
+"label": "litres",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "rate_per_litre",
+"label": "rate per litre",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vehicle_no",
+"label": "vehicle no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "amount",
+"label": "amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"receipt_no": "118979",
+"fuel_type": "Diesel",
+"litres": 16.22,
+"rate_per_litre": 106.6,
+"vehicle_no": "MH 12 PD 2200",
+"amount": 4267.5,
+"date": "2025-03-17"
+}
+},
+{
+"id": 106,
+"img": "data/sets/fresh_kinds/106.png",
+"look": "0af88635de96bbdce38a81a517a31fc4",
+"type": "water_bill",
+"damage": "phone photo",
+"fields": [
+{
+"key": "consumer_no",
+"label": "consumer no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consumer_name",
+"label": "consumer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "units_used",
+"label": "units used",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "bill_date",
+"label": "bill date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "arrears",
+"label": "arrears",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "amount_payable",
+"label": "amount payable",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"consumer_no": "W-4313002",
+"consumer_name": "Fatima Khan",
+"units_used": 18,
+"bill_date": "2025-06-16",
+"arrears": 365.0,
+"amount_payable": 1382.0
+}
+},
+{
+"id": 107,
+"img": "data/v6/kinds/gas_bill_3_d.jpg",
+"look": "2aa79f8a7b829157e7ad8e9a29b0fe42",
+"type": "gas_bill",
+"damage": "photocopy",
+"fields": [
+{
+"key": "customer_id",
+"label": "customer id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "customer_name",
+"label": "customer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gas_used__scm",
+"label": "gas used (scm)",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "due_date",
+"label": "due date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_due",
+"label": "total amount due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"customer_id": "UG8509597",
+"customer_name": "Meghna Khan",
+"gas_used__scm": 50.79,
+"due_date": "2026-08-14",
+"total_amount_due": 3373.0
+}
+},
+{
+"id": 108,
+"img": "data/sets/fresh_kinds/108.png",
+"look": "e5c85c4c7afa82a82a1e7970fc6c3a02",
+"type": "phone_bill",
+"damage": "phone photo",
+"fields": [
+{
+"key": "account_no",
+"label": "account no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "plan_name",
+"label": "plan name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "data_used__gb",
+"label": "data used (gb)",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "bill_date",
+"label": "bill date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "amount_due",
+"label": "amount due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"account_no": "0050821660",
+"plan_name": "Saver 299",
+"data_used__gb": 124.25,
+"bill_date": "2026-05-18",
+"amount_due": 1240.0
+}
+},
+{
+"id": 109,
+"img": "data/v6/kinds/rent_receipt_3.png",
+"look": "aa32f69a6309f13f50d899e912ccc01f",
+"type": "rent_receipt",
+"damage": "clean",
+"fields": [
+{
+"key": "received_from",
+"label": "received from",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "house",
+"label": "house",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "month",
+"label": "month",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "rent_amount",
+"label": "rent amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid_on",
+"label": "paid on",
+"kind": "amount",
+"true": "date"
+},
+{
+"key": "landlord",
+"label": "landlord",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"received_from": "Nandini Iyer",
+"house": "Flat 51, Block B",
+"month": "June 2026",
+"rent_amount": 27180.5,
+"paid_on": "2025-06-26",
+"landlord": "Ananya Das"
+}
+},
+{
+"id": 110,
+"img": "data/sets/fresh_kinds/110.png",
+"look": "b0e943cd53b1fac93e82b6b5146b873d",
+"type": "offer_letter",
+"damage": "phone photo",
+"fields": [
+{
+"key": "candidate",
+"label": "candidate",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "position",
+"label": "position",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "joining_date",
+"label": "joining date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "annual_salary",
+"label": "annual salary",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "work_location",
+"label": "work location",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"candidate": "Ishita Joshi",
+"position": "Accounts Assistant",
+"joining_date": "2025-05-16",
+"annual_salary": 765803.5,
+"work_location": "Jaipur"
+}
+},
+{
+"id": 111,
+"img": "data/v6/kinds/experience_letter_3_d.jpg",
+"look": "fefd2a18be7155e6b9ff2a7c54626f47",
+"type": "experience_letter",
+"damage": "photocopy",
+"fields": [
+{
+"key": "employee",
+"label": "employee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "designation",
+"label": "designation",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "joined_on",
+"label": "joined on",
+"kind": "text",
+"true": "date"
+},
+{
+"key": "employee_code",
+"label": "employee code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "signed_by",
+"label": "signed by",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"employee": "Rohit Khan",
+"designation": "Clerk",
+"joined_on": "2025-10-17",
+"employee_code": "STD-821",
+"signed_by": "Tashi Thomas"
+}
+},
+{
+"id": 112,
+"img": "data/sets/fresh_kinds/112.png",
+"look": "34c4dc13b4b64c0e8e3fae84bad5fa30",
+"type": "school_leaving",
+"damage": "phone photo",
+"fields": [
+{
+"key": "name_of_student",
+"label": "name of student",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_no",
+"label": "admission no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "last_class_attended",
+"label": "last class attended",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_leaving",
+"label": "date of leaving",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "conduct",
+"label": "conduct",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "father_s_name",
+"label": "father's name",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"name_of_student": "Aarav Yadav",
+"admission_no": "7331/26",
+"last_class_attended": "Class 10",
+"date_of_leaving": "2025-10-19",
+"conduct": "Good",
+"father_s_name": "Vivek Lepcha"
+}
+},
+{
+"id": 113,
+"img": "data/v6/kinds/admit_card_3.png",
+"look": "58671679c81c0a845c6fa46ca08b688e",
+"type": "admit_card",
+"damage": "clean",
+"fields": [
+{
+"key": "candidate_name",
+"label": "candidate name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "roll_no",
+"label": "roll no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "exam_centre",
+"label": "exam centre",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "exam_date",
+"label": "exam date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reporting_time",
+"label": "reporting time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "subject",
+"label": "subject",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"candidate_name": "Tashi Lepcha",
+"roll_no": "46946763",
+"exam_centre": "Govt College, Block 2",
+"exam_date": "2026-02-23",
+"reporting_time": "17:50",
+"subject": "General Awareness"
+}
+},
+{
+"id": 114,
+"img": "data/sets/fresh_kinds/114.png",
+"look": "d0123552e2f587ccf34e43ac0c96abd5",
+"type": "library_slip",
+"damage": "phone photo",
+"fields": [
+{
+"key": "member_no",
+"label": "member no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "book_title",
+"label": "book title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "fine_per_day",
+"label": "fine per day",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"member_no": "SPL2160",
+"book_title": "Birds at Noon",
+"issue_date": "2026-01-13",
+"fine_per_day": 1.5
+}
+},
+{
+"id": 115,
+"img": "data/v6/kinds/wedding_card_3_d.jpg",
+"look": "bc1b17a1a1edf82ce0f1650828465bc2",
+"type": "wedding_card",
+"damage": "photocopy",
+"fields": [
+{
+"key": "bride",
+"label": "bride",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "groom",
+"label": "groom",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "wedding_date",
+"label": "wedding date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "venue",
+"label": "venue",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "dinner_time",
+"label": "dinner time",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"bride": "Rohit Das",
+"groom": "Imran Khan",
+"wedding_date": "2026-08-28",
+"venue": "Hotel Amber Court",
+"dinner_time": "21:40"
+}
+},
+{
+"id": 116,
+"img": "data/sets/fresh_kinds/116.png",
+"look": "d118e2bb47423adbbe127743eab2effa",
+"type": "traffic_fine",
+"damage": "phone photo",
+"fields": [
+{
+"key": "notice_no",
+"label": "notice no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "vehicle_no",
+"label": "vehicle no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "offence",
+"label": "offence",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_offence",
+"label": "date of offence",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "place",
+"label": "place",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "fine_amount",
+"label": "fine amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"notice_no": "TV671641",
+"vehicle_no": "KH 05 UW 6229",
+"offence": "No helmet",
+"date_of_offence": "2025-08-24",
+"place": "MG Road Circle",
+"fine_amount": 265.0
+}
+},
+{
+"id": 117,
+"img": "data/v6/kinds/vehicle_service_3.png",
+"look": "e12c4052aa5666c54104f0654c958f9d",
+"type": "vehicle_service",
+"damage": "clean",
+"fields": [
+{
+"key": "job_card_no",
+"label": "job card no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "vehicle_no",
+"label": "vehicle no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "kilometres",
+"label": "kilometres",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "labour_charges",
+"label": "labour charges",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "parts_total",
+"label": "parts total",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "next_service_date",
+"label": "next service date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"job_card_no": "JC-55320",
+"vehicle_no": "GJ 01 ZL 8466",
+"kilometres": 26222,
+"labour_charges": 1242.0,
+"parts_total": 4218.0,
+"next_service_date": "2026-07-24",
+"grand_total": 9170.5
+}
+},
+{
+"id": 118,
+"img": "data/sets/fresh_kinds/118.png",
+"look": "934ec0d168c138638d5b584cb35ed14b",
+"type": "pollution_cert",
+"damage": "phone photo",
+"fields": [
+{
+"key": "certificate_no",
+"label": "certificate no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "vehicle_no",
+"label": "vehicle no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_reading",
+"label": "co reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "valid_until",
+"label": "valid until",
+"kind": "text",
+"true": "date"
+},
+{
+"key": "test_fee",
+"label": "test fee",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"certificate_no": "PUC6408332",
+"vehicle_no": "TN 04 JD 9992",
+"co_reading": 1.07,
+"valid_until": "2026-07-24",
+"test_fee": 70.5
+}
+},
+{
+"id": 119,
+"img": "data/v6/kinds/farm_receipt_3_d.jpg",
+"look": "03306f75967c7cb5066ff21bf050be17",
+"type": "farm_receipt",
+"damage": "photocopy",
+"fields": [
+{
+"key": "slip_no",
+"label": "slip no",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "farmer",
+"label": "farmer",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "crop",
+"label": "crop",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight__kg",
+"label": "weight (kg)",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "rate_per_quintal",
+"label": "rate per quintal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"slip_no": 5182,
+"farmer": "Harpreet Thomas",
+"crop": "Cotton",
+"weight__kg": 2629,
+"rate_per_quintal": 4296.0,
+"net_amount": 9798.5,
+"date": "2026-07-28"
+}
+},
+{
+"id": 120,
+"img": "data/sets/fresh_kinds/120.png",
+"look": "e6c068f656e62feba1f0a9dd86e86876",
+"type": "ration_slip",
+"damage": "phone photo",
+"fields": [
+{
+"key": "receipt_no",
+"label": "receipt no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "wheat__kg",
+"label": "wheat (kg)",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "rice__kg",
+"label": "rice (kg)",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "sugar__kg",
+"label": "sugar (kg)",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "amount_paid",
+"label": "amount paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"receipt_no": "R-35978",
+"wheat__kg": 29,
+"rice__kg": 13,
+"sugar__kg": 4,
+"amount_paid": 202.0,
+"date": "2026-08-20"
+}
+},
+{
+"id": 121,
+"img": "data/v6/kinds/purchase_order_3.png",
+"look": "087432960e1c3bd9d36750899b5ae38e",
+"type": "purchase_order",
+"damage": "clean",
+"fields": [
+{
+"key": "po_number",
+"label": "po number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "supplier",
+"label": "supplier",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "order_date",
+"label": "order date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "payment_terms",
+"label": "payment terms",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "order_value",
+"label": "order value",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"po_number": "PO-26-7657",
+"supplier": "Navkar Traders",
+"order_date": "2025-03-21",
+"payment_terms": "Advance",
+"order_value": 794871.0
+}
+},
+{
+"id": 122,
+"img": "data/sets/fresh_kinds/122.png",
+"look": "72cd28e5ead0d9f4744c26abfff90bad",
+"type": "lorry_receipt",
+"damage": "phone photo",
+"fields": [
+{
+"key": "lr_no",
+"label": "lr no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consignor",
+"label": "consignor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consignee",
+"label": "consignee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "packages",
+"label": "packages",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "weight__kg",
+"label": "weight (kg)",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "freight",
+"label": "freight",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "truck_no",
+"label": "truck no",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"lr_no": "VR195308",
+"consignor": "Mango Lane Foods",
+"consignee": "Navkar Traders",
+"packages": 141,
+"weight__kg": 9101,
+"freight": 38931.0,
+"truck_no": "HR 55 VK 9948"
+}
+},
+{
+"id": 123,
+"img": "data/v6/kinds/packing_list_3_d.jpg",
+"look": "b8e9ee9224b109833df8c640ad113058",
+"type": "packing_list",
+"damage": "photocopy",
+"fields": [
+{
+"key": "list_no",
+"label": "list no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "cartons",
+"label": "cartons",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "net_weight__kg",
+"label": "net weight (kg)",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "gross_weight__kg",
+"label": "gross weight (kg)",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "packed_on",
+"label": "packed on",
+"kind": "text",
+"true": "date"
+},
+{
+"key": "packed_by",
+"label": "packed by",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"list_no": "PL/6154",
+"cartons": 80,
+"net_weight__kg": 285.09,
+"gross_weight__kg": 2214.05,
+"packed_on": "2026-07-18",
+"packed_by": "Rohit Gill"
+}
+},
+{
+"id": 124,
+"img": "data/sets/fresh_kinds/124.png",
+"look": "c281c2c8b0393c1d048afcb132a46974",
+"type": "warranty_card",
+"damage": "phone photo",
+"fields": [
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "model",
+"label": "model",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "serial_no",
+"label": "serial no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "purchase_date",
+"label": "purchase date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "warranty_period",
+"label": "warranty period",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"product": "Mixer Grinder",
+"model": "TT-730X",
+"serial_no": "2930WY54417",
+"purchase_date": "2026-04-22",
+"warranty_period": "60 months"
+}
+},
+{
+"id": 125,
+"img": "data/v6/kinds/product_label_3.png",
+"look": "7fccba728056cc9b540b617dc7bf9c7b",
+"type": "product_label",
+"damage": "clean",
+"fields": [
+{
+"key": "net_weight",
+"label": "net weight",
+"kind": "amount",
+"true": "text"
+},
+{
+"key": "mrp",
+"label": "mrp",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "batch_no",
+"label": "batch no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "packed_on",
+"label": "packed on",
+"kind": "text",
+"true": "date"
+},
+{
+"key": "energy_per_100_g__kcal",
+"label": "energy per 100 g (kcal)",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"net_weight": "200 g",
+"mrp": 90.0,
+"batch_no": "B220GC",
+"packed_on": "2026-11-27",
+"energy_per_100_g__kcal": 572
+}
+},
+{
+"id": 126,
+"img": "data/sets/fresh_kinds/126.png",
+"look": "5880c66fdb8bcd6919ba1c9841042701",
+"type": "shipping_label",
+"damage": "phone photo",
+"fields": [
+{
+"key": "tracking_no",
+"label": "tracking no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "ship_to",
+"label": "ship to",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "destination",
+"label": "destination",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight__kg",
+"label": "weight (kg)",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cash_to_collect",
+"label": "cash to collect",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "order_no",
+"label": "order no",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"tracking_no": "QH164821224",
+"ship_to": "Kabir Kulkarni",
+"destination": "Guwahati",
+"weight__kg": 10.69,
+"cash_to_collect": 1183.5,
+"order_no": "OD-2108-849"
+}
+},
+{
+"id": 127,
+"img": "data/v6/kinds/tender_notice_3_d.jpg",
+"look": "7c4865837b6bb90289e50ad6d6a927c3",
+"type": "tender_notice",
+"damage": "photocopy",
+"fields": [
+{
+"key": "tender_no",
+"label": "tender no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_work",
+"label": "name of work",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "estimated_cost",
+"label": "estimated cost",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "last_date",
+"label": "last date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "opening_time",
+"label": "opening time",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"tender_no": "MC/WD/26/132",
+"name_of_work": "Supply of street lights",
+"estimated_cost": 1396240.5,
+"last_date": "2026-06-27",
+"opening_time": "19:15"
+}
+},
+{
+"id": 128,
+"img": "data/sets/fresh_kinds/128.png",
+"look": "13a73e762a09a8ad0d4b19859e9e1f76",
+"type": "meeting_notice",
+"damage": "phone photo",
+"fields": [
+{
+"key": "meeting_date",
+"label": "meeting date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "meeting_time",
+"label": "meeting time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "venue",
+"label": "venue",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "subject",
+"label": "subject",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "secretary",
+"label": "secretary",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"meeting_date": "2026-12-17",
+"meeting_time": "18:50",
+"venue": "Terrace, Block C",
+"subject": "Water tank cleaning",
+"secretary": "Kabir Khan"
+}
+},
+{
+"id": 129,
+"img": "data/v6/kinds/work_card_3.png",
+"look": "ae46855df5931e2ddb3172cd38eb7508",
+"type": "work_card",
+"damage": "clean",
+"fields": [
+{
+"key": "card_no",
+"label": "card no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "worker",
+"label": "worker",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "village",
+"label": "village",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "days_worked",
+"label": "days worked",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "daily_wage",
+"label": "daily wage",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_wages",
+"label": "total wages",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"card_no": "GP-06-2056",
+"worker": "Vivek Nair",
+"village": "Kheda",
+"days_worked": 88,
+"daily_wage": 309.5,
+"total_wages": 33693.0
+}
+},
+{
+"id": 130,
+"img": "data/sets/fresh_kinds/130.png",
+"look": "a0e548b4a6c78387f74f865f6cf3a1ce",
+"type": "menu_card",
+"damage": "phone photo",
+"fields": [
+{
+"key": "masala_dosa",
+"label": "price of masala dosa",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "idli_vada",
+"label": "price of idli vada",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "filter_coffee",
+"label": "price of filter coffee",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "lemon_rice",
+"label": "price of lemon rice",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "curd_rice",
+"label": "price of curd rice",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"masala_dosa": 119.0,
+"idli_vada": 46.5,
+"filter_coffee": 50.0,
+"lemon_rice": 76.0,
+"curd_rice": 51.0
+}
+},
+{
+"id": 131,
+"img": "data/sets/fresh_kinds/131.png",
+"look": "e7ceca2af74925aacd82432f54a2cf45",
+"type": "donation_receipt",
+"damage": "photocopy",
+"fields": [
+{
+"key": "receipt_no",
+"label": "receipt no",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "donor",
+"label": "donor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "amount_received",
+"label": "amount received",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose",
+"label": "purpose",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"receipt_no": "BAS/518",
+"donor": "Sunita Thomas",
+"amount_received": 48713.5,
+"purpose": "Medicine fund",
+"date": "2025-08-25"
+}
+}
+]

@@ -1,4 +1,694 @@
 {
+ "timeline": [
+  {
+   "when": "26 Dec, morning",
+   "title": "It began with a shop receipt.",
+   "note": "One kind of paper, fixed rules.",
+   "kinds": [
+    {
+     "n": "Shop receipts",
+     "pages": 481,
+     "values": 1924,
+     "accepted": 1579,
+     "wrong": 17,
+     "patram_right": 1845
+    },
+    {
+     "n": "Restaurant receipts",
+     "pages": 199,
+     "values": 638,
+     "accepted": 542,
+     "wrong": 5,
+     "patram_right": 586
+    }
+   ],
+   "sofar": 2
+  },
+  {
+   "when": "26 Dec, 10:40",
+   "title": "We blurred, tilted and tore them.",
+   "note": "Forty receipts, damaged seven ways, to see what breaks.",
+   "kinds": [
+    {
+     "n": "Damaged receipts",
+     "pages": 280,
+     "values": 1120,
+     "accepted": 670,
+     "wrong": 9,
+     "patram_right": 949
+    }
+   ],
+   "sofar": 2
+  },
+  {
+   "when": "26 Dec, midday",
+   "title": "Then the papers of an Indian office.",
+   "note": "The first papers with no rules written for them.",
+   "kinds": [
+    {
+     "n": "Marksheets",
+     "p": 1
+    },
+    {
+     "n": "Electricity bills",
+     "p": 1
+    },
+    {
+     "n": "School fee receipts",
+     "p": 1
+    },
+    {
+     "n": "Salary slips",
+     "p": 1
+    },
+    {
+     "n": "Tax invoices",
+     "pages": 15,
+     "values": 120,
+     "accepted": 114,
+     "wrong": 0,
+     "patram_right": 120
+    },
+    {
+     "n": "Property tax bills",
+     "pages": 15,
+     "values": 120,
+     "accepted": 113,
+     "wrong": 0,
+     "patram_right": 118
+    },
+    {
+     "n": "Courier slips",
+     "pages": 15,
+     "values": 105,
+     "accepted": 91,
+     "wrong": 0,
+     "patram_right": 102
+    },
+    {
+     "n": "Land records",
+     "pages": 15,
+     "values": 105,
+     "accepted": 94,
+     "wrong": 0,
+     "patram_right": 105
+    }
+   ],
+   "sofar": 6
+  },
+  {
+   "when": "26 Dec, afternoon",
+   "title": "GST bills, two more scripts, and lies.",
+   "note": "Also a hundred crumpled photos from Portugal, still our hardest pages.",
+   "kinds": [
+    {
+     "n": "GST invoices",
+     "pages": 133,
+     "values": 931,
+     "accepted": 870,
+     "wrong": 0,
+     "patram_right": 916
+    },
+    {
+     "n": "Thermal-paper invoices",
+     "pages": 35,
+     "values": 245,
+     "accepted": 218,
+     "wrong": 1,
+     "patram_right": 236
+    },
+    {
+     "n": "Handwriting-style invoices",
+     "pages": 29,
+     "values": 203,
+     "accepted": 172,
+     "wrong": 0,
+     "patram_right": 195
+    },
+    {
+     "n": "Hindi invoices",
+     "pages": 20,
+     "values": 140,
+     "accepted": 121,
+     "wrong": 1,
+     "patram_right": 128
+    },
+    {
+     "n": "Kannada invoices",
+     "pages": 20,
+     "values": 140,
+     "accepted": 104,
+     "wrong": 1,
+     "patram_right": 109
+    },
+    {
+     "n": "Invoices with a planted lie",
+     "pages": 24,
+     "values": 168,
+     "accepted": 158,
+     "wrong": 0,
+     "patram_right": 168
+    },
+    {
+     "n": "Crumpled invoices, phone photos",
+     "pages": 200,
+     "values": 1145,
+     "accepted": 596,
+     "wrong": 24,
+     "patram_right": 898
+    }
+   ],
+   "sofar": 13
+  },
+  {
+   "when": "26 Dec, 15:00",
+   "title": "Any paper at all.",
+   "note": "Leases, patents, voting forms, charts: pages nobody wrote a rule for.",
+   "kinds": [
+    {
+     "n": "Charts",
+     "pages": 10,
+     "values": 26,
+     "accepted": 21,
+     "wrong": 0,
+     "patram_right": 24
+    },
+    {
+     "n": "Delivery notes",
+     "pages": 15,
+     "values": 120,
+     "accepted": 95,
+     "wrong": 1,
+     "patram_right": 118
+    },
+    {
+     "n": "Food labels, photos",
+     "pages": 2,
+     "values": 16,
+     "accepted": 16,
+     "wrong": 0,
+     "patram_right": 16
+    },
+    {
+     "n": "Glossaries and lists",
+     "pages": 18,
+     "values": 40,
+     "accepted": 24,
+     "wrong": 0,
+     "patram_right": 30
+    },
+    {
+     "n": "Inspection reports",
+     "pages": 18,
+     "values": 108,
+     "accepted": 91,
+     "wrong": 2,
+     "patram_right": 102
+    },
+    {
+     "n": "Lease agreements",
+     "pages": 15,
+     "values": 120,
+     "accepted": 83,
+     "wrong": 1,
+     "patram_right": 99
+    },
+    {
+     "n": "Other forms",
+     "pages": 6,
+     "values": 45,
+     "accepted": 34,
+     "wrong": 1,
+     "patram_right": 42
+    },
+    {
+     "n": "Patents",
+     "pages": 18,
+     "values": 67,
+     "accepted": 2,
+     "wrong": 0,
+     "patram_right": 30
+    },
+    {
+     "n": "Pay-in sheets",
+     "pages": 15,
+     "values": 60,
+     "accepted": 49,
+     "wrong": 2,
+     "patram_right": 51
+    },
+    {
+     "n": "Petition forms",
+     "pages": 18,
+     "values": 144,
+     "accepted": 99,
+     "wrong": 0,
+     "patram_right": 135
+    },
+    {
+     "n": "Receipts, photos",
+     "pages": 5,
+     "values": 40,
+     "accepted": 20,
+     "wrong": 2,
+     "patram_right": 28
+    },
+    {
+     "n": "Reports and slides",
+     "pages": 3,
+     "values": 17,
+     "accepted": 10,
+     "wrong": 0,
+     "patram_right": 12
+    },
+    {
+     "n": "Shift schedules",
+     "pages": 19,
+     "values": 57,
+     "accepted": 35,
+     "wrong": 0,
+     "patram_right": 57
+    },
+    {
+     "n": "Shipping invoices",
+     "pages": 16,
+     "values": 128,
+     "accepted": 45,
+     "wrong": 0,
+     "patram_right": 92
+    },
+    {
+     "n": "Tables",
+     "pages": 4,
+     "values": 15,
+     "accepted": 9,
+     "wrong": 0,
+     "patram_right": 10
+    },
+    {
+     "n": "US tax returns",
+     "pages": 20,
+     "values": 160,
+     "accepted": 92,
+     "wrong": 0,
+     "patram_right": 121
+    },
+    {
+     "n": "Voting forms",
+     "pages": 15,
+     "values": 119,
+     "accepted": 53,
+     "wrong": 1,
+     "patram_right": 96
+    }
+   ],
+   "sofar": 30
+  },
+  {
+   "when": "26 Dec, 16:30",
+   "title": "Hospital, insurance and loan papers.",
+   "note": "Where a wrong number hurts most.",
+   "kinds": [
+    {
+     "n": "Hospital bills",
+     "pages": 20,
+     "values": 180,
+     "accepted": 174,
+     "wrong": 2,
+     "patram_right": 175
+    },
+    {
+     "n": "Lab reports",
+     "pages": 20,
+     "values": 180,
+     "accepted": 179,
+     "wrong": 1,
+     "patram_right": 179
+    },
+    {
+     "n": "Discharge summaries",
+     "pages": 20,
+     "values": 200,
+     "accepted": 192,
+     "wrong": 0,
+     "patram_right": 199
+    },
+    {
+     "n": "Insurance claim forms",
+     "pages": 20,
+     "values": 180,
+     "accepted": 174,
+     "wrong": 0,
+     "patram_right": 180
+    },
+    {
+     "n": "Insurance policies",
+     "pages": 20,
+     "values": 180,
+     "accepted": 170,
+     "wrong": 0,
+     "patram_right": 175
+    },
+    {
+     "n": "Loan forms",
+     "pages": 20,
+     "values": 180,
+     "accepted": 175,
+     "wrong": 0,
+     "patram_right": 179
+    }
+   ],
+   "sofar": 36
+  },
+  {
+   "when": "28 Dec, 18:00",
+   "title": "A language it was never made for.",
+   "note": "The checker was locked first. Then Korean.",
+   "kinds": [
+    {
+     "n": "Korean receipts",
+     "pages": 100,
+     "values": 500,
+     "accepted": 313,
+     "wrong": 7,
+     "patram_right": 379
+    }
+   ],
+   "sofar": 37
+  },
+  {
+   "when": "28 Dec, 19:30",
+   "title": "Fifteen more languages.",
+   "note": "From Tamil and Urdu to Japanese and Arabic.",
+   "kinds": [
+    {
+     "n": "Shop bills in 15 languages",
+     "pages": 120,
+     "values": 600,
+     "accepted": 495,
+     "wrong": 0,
+     "patram_right": 554
+    }
+   ],
+   "sofar": 38
+  },
+  {
+   "when": "28 Dec, 20:00",
+   "title": "Real papers from the USA and Russia.",
+   "note": "Contracts from public files, and till receipts that are hard to read by eye.",
+   "kinds": [
+    {
+     "n": "US advertising contracts",
+     "pages": 100,
+     "values": 652,
+     "accepted": 435,
+     "wrong": 14,
+     "patram_right": 583
+    },
+    {
+     "n": "Russian till receipts, speckled",
+     "pages": 80,
+     "values": 320,
+     "accepted": 129,
+     "wrong": 3,
+     "patram_right": 204
+    }
+   ],
+   "sofar": 40
+  },
+  {
+   "when": "28 Dec, 20:20",
+   "title": "Thirty-three more kinds.",
+   "note": "Tickets, letters, certificates, labels and slips.",
+   "kinds": [
+    {
+     "n": "Train tickets",
+     "pages": 4,
+     "values": 36,
+     "accepted": 36,
+     "wrong": 0,
+     "patram_right": 36
+    },
+    {
+     "n": "Bus tickets",
+     "pages": 4,
+     "values": 28,
+     "accepted": 28,
+     "wrong": 0,
+     "patram_right": 28
+    },
+    {
+     "n": "Boarding passes",
+     "pages": 4,
+     "values": 32,
+     "accepted": 32,
+     "wrong": 0,
+     "patram_right": 32
+    },
+    {
+     "n": "Cinema tickets",
+     "pages": 4,
+     "values": 24,
+     "accepted": 24,
+     "wrong": 0,
+     "patram_right": 24
+    },
+    {
+     "n": "Parking slips",
+     "pages": 4,
+     "values": 20,
+     "accepted": 20,
+     "wrong": 0,
+     "patram_right": 20
+    },
+    {
+     "n": "Hotel bills",
+     "pages": 4,
+     "values": 28,
+     "accepted": 19,
+     "wrong": 0,
+     "patram_right": 28
+    },
+    {
+     "n": "Petrol bills",
+     "pages": 4,
+     "values": 28,
+     "accepted": 28,
+     "wrong": 0,
+     "patram_right": 28
+    },
+    {
+     "n": "Water bills",
+     "pages": 4,
+     "values": 24,
+     "accepted": 23,
+     "wrong": 0,
+     "patram_right": 24
+    },
+    {
+     "n": "Gas bills",
+     "pages": 4,
+     "values": 20,
+     "accepted": 17,
+     "wrong": 0,
+     "patram_right": 20
+    },
+    {
+     "n": "Phone bills",
+     "pages": 4,
+     "values": 20,
+     "accepted": 18,
+     "wrong": 0,
+     "patram_right": 20
+    },
+    {
+     "n": "Rent receipts",
+     "pages": 4,
+     "values": 24,
+     "accepted": 24,
+     "wrong": 0,
+     "patram_right": 24
+    },
+    {
+     "n": "Job offer letters",
+     "pages": 4,
+     "values": 20,
+     "accepted": 20,
+     "wrong": 0,
+     "patram_right": 20
+    },
+    {
+     "n": "Experience certificates",
+     "pages": 4,
+     "values": 20,
+     "accepted": 20,
+     "wrong": 0,
+     "patram_right": 20
+    },
+    {
+     "n": "School leaving certificates",
+     "pages": 4,
+     "values": 24,
+     "accepted": 24,
+     "wrong": 0,
+     "patram_right": 24
+    },
+    {
+     "n": "Exam admit cards",
+     "pages": 4,
+     "values": 24,
+     "accepted": 24,
+     "wrong": 0,
+     "patram_right": 24
+    },
+    {
+     "n": "Library slips",
+     "pages": 4,
+     "values": 16,
+     "accepted": 15,
+     "wrong": 0,
+     "patram_right": 16
+    },
+    {
+     "n": "Wedding invitations",
+     "pages": 4,
+     "values": 20,
+     "accepted": 20,
+     "wrong": 0,
+     "patram_right": 20
+    },
+    {
+     "n": "Traffic fines",
+     "pages": 4,
+     "values": 24,
+     "accepted": 23,
+     "wrong": 0,
+     "patram_right": 24
+    },
+    {
+     "n": "Vehicle service bills",
+     "pages": 4,
+     "values": 28,
+     "accepted": 28,
+     "wrong": 0,
+     "patram_right": 28
+    },
+    {
+     "n": "Pollution certificates",
+     "pages": 4,
+     "values": 20,
+     "accepted": 16,
+     "wrong": 0,
+     "patram_right": 20
+    },
+    {
+     "n": "Farm sale slips",
+     "pages": 4,
+     "values": 28,
+     "accepted": 28,
+     "wrong": 0,
+     "patram_right": 28
+    },
+    {
+     "n": "Ration receipts",
+     "pages": 4,
+     "values": 24,
+     "accepted": 24,
+     "wrong": 0,
+     "patram_right": 24
+    },
+    {
+     "n": "Purchase orders",
+     "pages": 4,
+     "values": 20,
+     "accepted": 20,
+     "wrong": 0,
+     "patram_right": 20
+    },
+    {
+     "n": "Lorry receipts",
+     "pages": 4,
+     "values": 28,
+     "accepted": 28,
+     "wrong": 0,
+     "patram_right": 28
+    },
+    {
+     "n": "Packing lists",
+     "pages": 4,
+     "values": 24,
+     "accepted": 24,
+     "wrong": 0,
+     "patram_right": 24
+    },
+    {
+     "n": "Warranty cards",
+     "pages": 4,
+     "values": 20,
+     "accepted": 19,
+     "wrong": 0,
+     "patram_right": 20
+    },
+    {
+     "n": "Product labels",
+     "pages": 4,
+     "values": 20,
+     "accepted": 20,
+     "wrong": 0,
+     "patram_right": 20
+    },
+    {
+     "n": "Parcel labels",
+     "pages": 4,
+     "values": 24,
+     "accepted": 24,
+     "wrong": 0,
+     "patram_right": 24
+    },
+    {
+     "n": "Tender notices",
+     "pages": 4,
+     "values": 20,
+     "accepted": 20,
+     "wrong": 0,
+     "patram_right": 20
+    },
+    {
+     "n": "Meeting notices",
+     "pages": 4,
+     "values": 20,
+     "accepted": 20,
+     "wrong": 0,
+     "patram_right": 20
+    },
+    {
+     "n": "Village work cards",
+     "pages": 4,
+     "values": 24,
+     "accepted": 22,
+     "wrong": 0,
+     "patram_right": 24
+    },
+    {
+     "n": "Menus",
+     "pages": 4,
+     "values": 20,
+     "accepted": 20,
+     "wrong": 0,
+     "patram_right": 20
+    },
+    {
+     "n": "Donation receipts",
+     "pages": 4,
+     "values": 20,
+     "accepted": 20,
+     "wrong": 0,
+     "patram_right": 20
+    }
+   ],
+   "sofar": 73
+  }
+ ],
  "tongues": [
   {
    "id": "english",
@@ -6,11 +696,11 @@
    "name": "English",
    "code": "en",
    "about": "Indian bills, hospital and insurance papers, receipts, forms and charts.",
-   "pages": 1099,
-   "values": 6303,
-   "accepted": 5251,
-   "wrong": 31,
-   "patram_right": 5955,
+   "pages": 1331,
+   "values": 7727,
+   "accepted": 6434,
+   "wrong": 45,
+   "patram_right": 7310,
    "img": 1,
    "sample": [
     {
@@ -680,12 +1370,12 @@
    "own": "Русский",
    "name": "Russian",
    "code": "ru",
-   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
-   "pages": 8,
-   "values": 40,
-   "accepted": 30,
-   "wrong": 0,
-   "patram_right": 40,
+   "about": "Eight invented shop bills, and 80 real till receipts that are speckled and tilted. The picture is an invented one.",
+   "pages": 88,
+   "values": 360,
+   "accepted": 159,
+   "wrong": 3,
+   "patram_right": 244,
    "img": 1,
    "sample": [
     {
@@ -878,25 +1568,25 @@
  ],
  "tonguesum": {
   "numbers": {
-   "pages": 659,
-   "values": 2484,
-   "accepted": 2046,
-   "wrong": 28,
-   "patram_right": 2283
+   "pages": 739,
+   "values": 2724,
+   "accepted": 2174,
+   "wrong": 31,
+   "patram_right": 2459
   },
   "names": {
-   "pages": 453,
-   "values": 679,
-   "accepted": 125,
+   "pages": 533,
+   "values": 759,
+   "accepted": 126,
    "wrong": 10,
-   "patram_right": 371
+   "patram_right": 399
   },
   "all": {
-   "pages": 659,
-   "values": 3163,
-   "accepted": 2171,
-   "wrong": 38,
-   "patram_right": 2654
+   "pages": 739,
+   "values": 3483,
+   "accepted": 2300,
+   "wrong": 41,
+   "patram_right": 2858
   }
  },
  "sets": [
@@ -1052,13 +1742,43 @@
   },
   {
    "name": "Shop bills in 15 more languages",
-   "about": "Eight of each. Reported on the Languages page, not in the totals on the Results page.",
+   "about": "Eight of each. See the Languages page.",
    "use": "Sealed",
    "pages": 120,
    "values": 600,
    "from": "Made by us",
    "licence": "MIT",
    "url": null
+  },
+  {
+   "name": "Thirty-three more kinds of paper",
+   "about": "Four of each: tickets, letters, certificates, labels, slips.",
+   "use": "Sealed",
+   "pages": 132,
+   "values": 772,
+   "from": "Made by us",
+   "licence": "MIT",
+   "url": null
+  },
+  {
+   "name": "Contracts for TV spots, USA",
+   "about": "Real public files of the US regulator FCC, collected by Google Research.",
+   "use": "Sealed",
+   "pages": 100,
+   "values": 652,
+   "from": "VRDU, ad-buy forms",
+   "licence": "public records",
+   "url": "https://github.com/google-research-datasets/vrdu"
+  },
+  {
+   "name": "Till receipts, Russia",
+   "about": "Real, photographed, speckled black and white.",
+   "use": "Sealed",
+   "pages": 100,
+   "values": 400,
+   "from": "Russian Receipts OCR",
+   "licence": "MIT",
+   "url": "https://huggingface.co/datasets/cdek-ocr/receipt-ocr-ru"
   },
   {
    "name": "Forty receipts, damaged seven ways",

@@ -27,38 +27,76 @@ All limits were learned on practice pages and frozen before the exam pages were 
 | **Public receipt benchmarks**, SROIE (Malaysia) and CORD (Indonesia), all official test pages and 220 sealed ones | 680 | 2,562 | 83% | 22 | 98.96% |
 | **Phone photos**, crumpled Portuguese invoices photographed by hand | 200 | 1,145 | 52% | 24 | 95.97% |
 | **Korean**, 100 receipts in a language Patram's own card does not list | 100 | 500 | 63% | 7 | 97.76% |
+| **Fifteen more languages**, simple shop bills we made, eight per language | 120 | 600 | 82% | 0 | 100.00% |
+| **Thirty-three more kinds of paper**, tickets, letters, certificates, labels, slips: simple papers we made, four per kind | 132 | 772 | 97% | 0 | 100.00% |
+| **Real papers from the USA and Russia**, 100 contracts for TV spots, 80 speckled till receipts | 180 | 972 | 58% | 17 | 96.99% |
 | **Damaged on purpose**, the same 40 receipts, damaged seven ways | 280 | 1,120 | 60% | 9 | 98.66% |
 
-By kind of paper, all 37 we tested:
+By kind of paper, all 73 we tested:
 
 | kind of paper | pages | values | accepted by itself | wrong among accepted |
 |---|---|---|---|---|
 | Food labels, photos | 2 | 16 | 100% | 0 |
+| Train tickets | 4 | 36 | 100% | 0 |
+| Bus tickets | 4 | 28 | 100% | 0 |
+| Boarding passes | 4 | 32 | 100% | 0 |
+| Cinema tickets | 4 | 24 | 100% | 0 |
+| Parking slips | 4 | 20 | 100% | 0 |
+| Petrol bills | 4 | 28 | 100% | 0 |
+| Rent receipts | 4 | 24 | 100% | 0 |
+| Job offer letters | 4 | 20 | 100% | 0 |
+| Experience certificates | 4 | 20 | 100% | 0 |
+| School leaving certificates | 4 | 24 | 100% | 0 |
+| Exam admit cards | 4 | 24 | 100% | 0 |
+| Wedding invitations | 4 | 20 | 100% | 0 |
+| Vehicle service bills | 4 | 28 | 100% | 0 |
+| Farm sale slips | 4 | 28 | 100% | 0 |
+| Ration receipts | 4 | 24 | 100% | 0 |
+| Purchase orders | 4 | 20 | 100% | 0 |
+| Lorry receipts | 4 | 28 | 100% | 0 |
+| Packing lists | 4 | 24 | 100% | 0 |
+| Product labels | 4 | 20 | 100% | 0 |
+| Parcel labels | 4 | 24 | 100% | 0 |
+| Tender notices | 4 | 20 | 100% | 0 |
+| Meeting notices | 4 | 20 | 100% | 0 |
+| Menus | 4 | 20 | 100% | 0 |
+| Donation receipts | 4 | 20 | 100% | 0 |
 | Lab reports | 20 | 180 | 99% | 1 |
 | Loan forms | 20 | 180 | 97% | 0 |
 | Hospital bills | 20 | 180 | 97% | 2 |
 | Insurance claim forms | 20 | 180 | 97% | 0 |
 | Discharge summaries | 20 | 200 | 96% | 0 |
+| Water bills | 4 | 24 | 96% | 0 |
+| Traffic fines | 4 | 24 | 96% | 0 |
 | Tax invoices | 15 | 120 | 95% | 0 |
+| Warranty cards | 4 | 20 | 95% | 0 |
 | Insurance policies | 20 | 180 | 94% | 0 |
 | Property tax bills | 15 | 120 | 94% | 0 |
 | Invoices with a planted lie | 24 | 168 | 94% | 0 |
+| Library slips | 4 | 16 | 94% | 0 |
 | GST invoices | 133 | 931 | 93% | 0 |
+| Village work cards | 4 | 24 | 92% | 0 |
+| Phone bills | 4 | 20 | 90% | 0 |
 | Land records | 15 | 105 | 90% | 0 |
 | Thermal-paper invoices | 35 | 245 | 89% | 1 |
 | Courier slips | 15 | 105 | 87% | 0 |
 | Hindi invoices | 20 | 140 | 86% | 1 |
+| Gas bills | 4 | 20 | 85% | 0 |
 | Restaurant receipts | 199 | 638 | 85% | 5 |
 | Handwriting-style invoices | 29 | 203 | 85% | 0 |
 | Inspection reports | 18 | 108 | 84% | 2 |
+| Shop bills in 15 languages | 120 | 600 | 82% | 0 |
 | Shop receipts | 481 | 1924 | 82% | 17 |
 | Pay-in sheets | 15 | 60 | 82% | 2 |
 | Charts | 10 | 26 | 81% | 0 |
+| Pollution certificates | 4 | 20 | 80% | 0 |
 | Delivery notes | 15 | 120 | 79% | 1 |
 | Other forms | 6 | 45 | 76% | 1 |
 | Kannada invoices | 20 | 140 | 74% | 1 |
 | Lease agreements | 15 | 120 | 69% | 1 |
 | Petition forms | 18 | 144 | 69% | 0 |
+| Hotel bills | 4 | 28 | 68% | 0 |
+| US advertising contracts | 100 | 652 | 67% | 14 |
 | Korean receipts | 100 | 500 | 63% | 7 |
 | Shift schedules | 19 | 57 | 61% | 0 |
 | Glossaries and lists | 18 | 40 | 60% | 0 |
@@ -68,6 +106,7 @@ By kind of paper, all 37 we tested:
 | Crumpled invoices, phone photos | 200 | 1145 | 52% | 24 |
 | Receipts, photos | 5 | 40 | 50% | 2 |
 | Voting forms | 15 | 119 | 45% | 1 |
+| Russian till receipts, speckled | 80 | 320 | 40% | 3 |
 | Shipping invoices | 16 | 128 | 35% | 0 |
 | Patents | 18 | 67 | 3% | 0 |
 <!--/RESULTS-->
@@ -76,11 +115,11 @@ By kind of paper, all 37 we tested:
 
 ## Languages
 
-Patram's model card lists English. We tried 21 languages; the questions are asked in English. Outside English it accepted 82% of the numbers, dates and codes, and 98.6% of those were right. Names in other scripts mostly go to a person: Strict never vouches for a script the checker did not practise on.
+Patram's model card lists English. We tried 21 languages; the questions are asked in English. Outside English it accepted 80% of the numbers, dates and codes, and 98.6% of those were right. Names in other scripts mostly go to a person: Strict never vouches for a script the checker did not practise on.
 
 | language | pages | values | accepted by itself | wrong among accepted |
 |---|---|---|---|---|
-| English | 1099 | 6,303 | 83% | 31 |
+| English | 1331 | 7,727 | 83% | 45 |
 | Hindi | 20 | 140 | 86% | 1 |
 | Tamil | 8 | 40 | 75% | 0 |
 | Telugu | 8 | 40 | 78% | 0 |
@@ -95,14 +134,14 @@ Patram's model card lists English. We tried 21 languages; the questions are aske
 | Japanese | 8 | 40 | 88% | 0 |
 | Chinese | 8 | 40 | 100% | 0 |
 | Arabic | 8 | 40 | 72% | 0 |
-| Russian | 8 | 40 | 75% | 0 |
+| Russian | 88 | 360 | 44% | 3 |
 | French | 8 | 40 | 95% | 0 |
 | German | 8 | 40 | 98% | 0 |
 | Spanish | 8 | 40 | 88% | 0 |
 | Portuguese | 200 | 1,145 | 52% | 24 |
 | Indonesian | 199 | 638 | 85% | 5 |
 
-The last fifteen we added (Tamil, Telugu, Bengali, Marathi, Gujarati, Malayalam, Punjabi, Urdu, Japanese, Chinese, Arabic, Russian, French, German, Spanish) are simple shop bills we made ourselves, eight each: 495 of 600 values accepted, 0 wrong. That is a first look, not proof, and it is not in the totals above. `python scripts/make_pages.py` repeats this table.
+For fifteen of these languages we made simple shop bills ourselves, eight each, and for 33 kinds of paper four each. That is a first look, not proof. **Only the 1,060 real pages** (Malaysia, Indonesia, Portugal, USA, Russia): 70% accepted, 98.1% right. `python scripts/make_pages.py` repeats these tables.
 
 ## Repeat every number
 

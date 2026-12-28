@@ -16,16 +16,18 @@ D["path"] = [dict(v=v, t=t, d=d) for v, t, d in [
     ("3", "A copy of the whole page", "A value must also stand next to its name on Patram's own copy of the page. Of 3,942 values, 27 mistakes got in. Patram alone: 230."),
     ("4", "Photos, tick boxes and PDFs", "It stands photos up and flattens them, and can read a paper without being told what to look for. On sealed unusual papers 97.8% of what it accepted was right. We wanted 99."),
     ("5", "Whose value is it?", "Most of those mistakes were read correctly, but belonged to the wrong person. Now it lists every value you could mean, and asks. 5,783 values, 47 mistakes."),
-    ("6", "You choose how careful", "Six checkers, averaged, look at 54 clues. Strict, Careful or Fast. On the same 5,783 values: 38 mistakes, and a little more accepted. Then we opened 610 sealed pages.")]]
+    ("6", "You choose how careful", "Six checkers, averaged, look at 54 clues. Strict, Careful or Fast. On the same 5,783 values: 38 mistakes, and a little more accepted. Then we opened 610 sealed pages, and kept adding papers it had never seen.")]]
 D.update(modes=Z["modes"], limits=Z["limits"], curve=Z["curve"]); D["ways"] = W; D["api"] = os.environ.get("API", "https://check-api.100xprompt.com"); open("site/data.js", "w").write("window.DATA=" + json.dumps(D, ensure_ascii=False) + ";\n")
 REPO = os.environ.get("REPO", "https://github.com/Nipurn123/100x-check"); NAV = [("how-it-works", "How<span> it works</span>"), ("results", "Results"), ("languages", "Languages"), ("data", "Data"), ("try", "Try it"), ("code", "Code")]
-PAGES = {"home": ("100X Check: drop in any paper, and it tells you what you can trust", None), "how-it-works": ("How it works: 100X Check", ("results", "Results", "8,866 values, and what went wrong")), "results": ("Results on 37 kinds of paper: 100X Check", ("languages", "Languages", "Tamil, Korean, Arabic and more")), "languages": ("Languages: 100X Check", ("data", "Data", "Every set of pages we used")), "data": ("Data: 100X Check", ("try", "Try it", "Drop in your own paper")), "try": ("Try it: 100X Check", ("code", "Code", "Repeat every number yourself")), "code": ("Code and report: 100X Check", ("", "Home", "Back to the story"))}
+PAGES = {"home": ("100X Check: drop in any paper, and it tells you what you can trust", None), "how-it-works": ("How it works: 100X Check", ("results", "Results", "{values} values, and what went wrong")), "results": ("Results on {kinds} kinds of paper: 100X Check", ("languages", "Languages", "Tamil, Korean, Arabic and more")), "languages": ("Languages: 100X Check", ("data", "Data", "Every set of pages we used")), "data": ("Data: 100X Check", ("try", "Try it", "Drop in your own paper")), "try": ("Try it: 100X Check", ("code", "Code", "Repeat every number yourself")), "code": ("Code and report: 100X Check", ("", "Home", "Back to the story"))}
+def words(n): a = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split(); t = "x x twenty thirty forty fifty sixty seventy eighty ninety".split(); return a[n] if n < 20 else t[n // 10] + ("-" + a[n % 10] if n % 10 else "")
+def fill(x): return x.replace("{Kinds}", words(len(D["kinds"])).capitalize()).replace("{kinds}", str(len(D["kinds"]))).replace("{values}", f"{D['total']['values']:,}")
 for page, (title, nxt) in PAGES.items():
     r = "" if page == "home" else "../"; body = open(f"site_src/{page}.html").read().replace("{r}", r).replace("{repo}", REPO); nav = "".join(f'<a href="{r}{k}/"{" aria-current=page" if k == page else ""}>{t}</a>' for k, t in NAV)
     after = f'<a class="next" href="{r}{nxt[0]}{"/" if nxt[0] else ""}"><span>{nxt[2]}</span><b>{nxt[1]}</b></a>' if nxt else ""
     html = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>
-<meta name="description" content="An AI can read your bills and forms, but it does not say when it is wrong. 100X Check accepts the answers that are safe and asks you about the rest. Tested on 37 kinds of paper.">
+<meta name="description" content="An AI can read your bills and forms, but it does not say when it is wrong. 100X Check accepts the answers that are safe and asks you about the rest. Tested on {{kinds}} kinds of paper.">
 <meta property="og:title" content="{title}"><meta property="og:description" content="Drop in any paper. It tells you what you can trust."><meta property="og:image" content="{r}img/share.jpg"><meta name="theme-color" content="{'#0f1a35' if page == 'results' else '#dce8df'}">
 <link rel="icon" href="{r}img/mark.svg" type="image/svg+xml"><link rel="preload" href="{r}fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{r}style.css"></head>
 <body data-root="{r}" class="p-{page}"><a class="skip" href="#main">Skip to the page</a>
@@ -36,5 +38,6 @@ for page, (title, nxt) in PAGES.items():
 <footer><p>100X Check by 100X Prompt. Built on Patram 1.5, the document model by BharatGen. <a href="{r}report.pdf">Report</a></p><p>Every paper shown here is invented. The people do not exist.</p></footer>
 <script src="{r}data.js"></script><script src="{r}app.js"></script></body></html>
 """
+    html = fill(html)
     d = "site" if page == "home" else f"site/{page}"; os.makedirs(d, exist_ok=True); open(d + "/index.html", "w").write(html)
 print(T, D["alone"], len(X), "examples")

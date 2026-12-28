@@ -199,3 +199,10 @@ if ($("setlist") && D.sets) {
 
 /* the languages on the home page */
 if ($("names") && D.tongues) { const Z = D.tonguesum.numbers; $("spk").textContent = `We tested bills in ${D.tongues.length} languages. Outside English it accepted ${pc(Z.accepted, Z.values)} of 100 numbers, dates and codes, and ${(100 * (Z.accepted - Z.wrong) / Z.accepted).toFixed(1)}% of those were right.`; D.tongues.forEach(l => { const li = el("li", "", l.own); li.lang = l.code; $("names").append(li) }) }
+
+/* the pile: every kind of paper in the order we added it */
+if ($("pilelist") && D.timeline) {
+  D.timeline.forEach(s => { const li = el("li"), u = el("ul", "kinds2"); li.dataset.n = s.sofar; li.append(el("time", "", s.when), el("h3", "", s.title), el("p", "", s.note)); s.kinds.forEach(k => { const c = el("li", k.p ? "prac" : ""), i = el("i"); c.append(el("b", "", k.n)); if (k.p) c.append(el("span", "", "for practice")); else { i.style.setProperty("--w", pc(k.accepted, k.values) + "%"); c.append(i, el("span", "", `${pc(k.accepted, k.values)} of 100 accepted, ${k.wrong ? k.wrong + " wrong" : "none wrong"}`)) } u.append(c) }); li.append(u); $("pilelist").append(li) });
+  let now = 0, goal = 0, run = false; const tick = () => { now += Math.sign(goal - now) * Math.max(1, Math.round(Math.abs(goal - now) / 6)); $("pn").textContent = now; if (now !== goal) requestAnimationFrame(tick); else run = false };
+  const see = () => { let n = 0; for (const li of $("pilelist").children) if (li.getBoundingClientRect().top < innerHeight * .62) { n = +li.dataset.n; li.classList.add("on") } if (n !== goal) { goal = n; if (!run) { run = true; requestAnimationFrame(tick) } } }; addEventListener("scroll", see, { passive: true }); see();
+}

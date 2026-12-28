@@ -1,37 +1,37 @@
 [
  {
   "way": "Patram alone",
-  "values": 8866,
-  "accepted": 8689,
-  "wrong": 665,
+  "values": 11210,
+  "accepted": 11001,
+  "wrong": 864,
   "limit": 0.5
  },
  {
   "way": "Ask twice, accept if the same",
-  "values": 8866,
-  "accepted": 8203,
-  "wrong": 432,
+  "values": 11210,
+  "accepted": 10279,
+  "wrong": 508,
   "limit": 0.5
  },
  {
   "way": "Patram's own confidence",
-  "values": 8866,
+  "values": 11210,
   "accepted": 0,
   "wrong": 0,
   "limit": 1.01
  },
  {
   "way": "Ask twice + confidence",
-  "values": 8866,
-  "accepted": 2960,
-  "wrong": 4,
+  "values": 11210,
+  "accepted": 3969,
+  "wrong": 5,
   "limit": 0.99
  },
  {
   "way": "100X Check",
-  "values": 8866,
-  "accepted": 6927,
-  "wrong": 69,
+  "values": 11210,
+  "accepted": 8734,
+  "wrong": 86,
   "limit": 0.5
  }
 ]

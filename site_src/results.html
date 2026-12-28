@@ -1,6 +1,6 @@
 <section id="proof" class="stage night" aria-label="The result">
   <div class="pin">
-    <canvas id="dots" role="img" aria-label="8,866 dots, one for each value we tested"></canvas>
+    <canvas id="dots" role="img" aria-label="{values} dots, one for each value we tested"></canvas>
     <div class="steps"><div class="step on"><h1 id="n0"></h1><p>Each dot is one value on a test page, with a known right answer. Keep scrolling.</p></div>
     <div class="step"><h2 id="n1"></h2><p>That is what you get if you trust the AI alone. It does not tell you which.</p></div>
     <div class="step"><h2 id="n2"></h2><p id="n2p"></p></div></div>
@@ -9,7 +9,7 @@
 
 <section id="any">
   <div class="head"><h2>Every kind of paper we tested.</h2>
-  <p>Thirty-seven kinds. Green is the share it accepted without a person. The best come first and the worst come last. None is left out.</p></div>
+  <p>{Kinds} kinds. Green is the share it accepted without a person. The best come first and the worst come last. None is left out.</p></div>
   <p class="tell" id="tell" aria-live="polite"></p>
   <ul class="wall" id="wall"></ul>
 </section>
@@ -22,7 +22,7 @@
 
 <section id="versus"><div class="head"><h2>Is it better than something simpler?</h2><p>Same pages, same AI answers. How many values can each way accept if 1 in 100 may be wrong?</p></div>
   <ul class="bars" id="bars"></ul>
-  <p class="more">Ask for almost no mistakes, 2 in 1,000, and ours still accepts 53 of 100 values. Asking the AI twice accepts 37.</p>
+  <p class="more">Ask for almost no mistakes, 2 in 1,000, and ours still accepts 58 of 100 values. Asking the AI twice accepts 41.</p>
 </section>
 
 <section id="damage">

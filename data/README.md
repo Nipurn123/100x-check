@@ -18,6 +18,9 @@ Here are the questions and the right answers. The pictures belong to their maker
 | `v6/*_fresh` (fresh/receipts, bills, mixed, photos, indian) | 510 | sealed pages, drawn 28 December, scored once | the same five collections, pages never read before; not from the official SROIE and CORD test parts | as above |
 | `v6/korean_fresh` (fresh/korean) | 100 | Korean receipts, made by computer | dongho0927/korean-receipt-synth, test part | CC BY 4.0 |
 | `v6/tongues_fresh` (fresh/tongues) | 120 | shop bills in 15 languages | made by us, `eval/make/make_tongues.py` | MIT |
+| `v6/kinds_fresh` (fresh/kinds) | 132 | 33 more kinds of paper: tickets, letters, certificates, labels, slips | made by us, `eval/make/make_kinds.py` | MIT |
+| `v6/usa_real` (real/usa) | 100 | real contracts for TV spots, first pages | public files of the US regulator FCC, collected in google-research-datasets/vrdu | public records |
+| `v6/russia_real` (real/russia) | 100, 80 with answers | real till receipts, photographed, black and white | cdek-ocr/receipt-ocr-ru, test part | MIT |
 
 Practice pages, used for learning the trees and the limits: `sroie/train`, `cord/validation`, `docs/practice`, `mixed/practice`, `hidden/pt`, and the four `v6/*_practice` sets.
 

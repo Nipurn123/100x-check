@@ -48,6 +48,30 @@
    "wrong": 7,
    "answer_right": 379
   },
+  "Fifteen more languages": {
+   "about": "simple shop bills we made, eight per language",
+   "pages": 120,
+   "values": 600,
+   "accepted": 495,
+   "wrong": 0,
+   "answer_right": 554
+  },
+  "Thirty-three more kinds of paper": {
+   "about": "tickets, letters, certificates, labels, slips: simple papers we made, four per kind",
+   "pages": 132,
+   "values": 772,
+   "accepted": 748,
+   "wrong": 0,
+   "answer_right": 772
+  },
+  "Real papers from the USA and Russia": {
+   "about": "100 contracts for TV spots, 80 speckled till receipts",
+   "pages": 180,
+   "values": 972,
+   "accepted": 564,
+   "wrong": 17,
+   "answer_right": 787
+  },
   "Damaged on purpose": {
    "about": "the same 40 receipts, damaged seven ways",
    "pages": 280,
@@ -65,6 +89,198 @@
    "accepted": 16,
    "wrong": 0,
    "right": 16
+  },
+  {
+   "kind": "Train tickets",
+   "pages": 4,
+   "values": 36,
+   "accepted": 36,
+   "wrong": 0,
+   "right": 36
+  },
+  {
+   "kind": "Bus tickets",
+   "pages": 4,
+   "values": 28,
+   "accepted": 28,
+   "wrong": 0,
+   "right": 28
+  },
+  {
+   "kind": "Boarding passes",
+   "pages": 4,
+   "values": 32,
+   "accepted": 32,
+   "wrong": 0,
+   "right": 32
+  },
+  {
+   "kind": "Cinema tickets",
+   "pages": 4,
+   "values": 24,
+   "accepted": 24,
+   "wrong": 0,
+   "right": 24
+  },
+  {
+   "kind": "Parking slips",
+   "pages": 4,
+   "values": 20,
+   "accepted": 20,
+   "wrong": 0,
+   "right": 20
+  },
+  {
+   "kind": "Petrol bills",
+   "pages": 4,
+   "values": 28,
+   "accepted": 28,
+   "wrong": 0,
+   "right": 28
+  },
+  {
+   "kind": "Rent receipts",
+   "pages": 4,
+   "values": 24,
+   "accepted": 24,
+   "wrong": 0,
+   "right": 24
+  },
+  {
+   "kind": "Job offer letters",
+   "pages": 4,
+   "values": 20,
+   "accepted": 20,
+   "wrong": 0,
+   "right": 20
+  },
+  {
+   "kind": "Experience certificates",
+   "pages": 4,
+   "values": 20,
+   "accepted": 20,
+   "wrong": 0,
+   "right": 20
+  },
+  {
+   "kind": "School leaving certificates",
+   "pages": 4,
+   "values": 24,
+   "accepted": 24,
+   "wrong": 0,
+   "right": 24
+  },
+  {
+   "kind": "Exam admit cards",
+   "pages": 4,
+   "values": 24,
+   "accepted": 24,
+   "wrong": 0,
+   "right": 24
+  },
+  {
+   "kind": "Wedding invitations",
+   "pages": 4,
+   "values": 20,
+   "accepted": 20,
+   "wrong": 0,
+   "right": 20
+  },
+  {
+   "kind": "Vehicle service bills",
+   "pages": 4,
+   "values": 28,
+   "accepted": 28,
+   "wrong": 0,
+   "right": 28
+  },
+  {
+   "kind": "Farm sale slips",
+   "pages": 4,
+   "values": 28,
+   "accepted": 28,
+   "wrong": 0,
+   "right": 28
+  },
+  {
+   "kind": "Ration receipts",
+   "pages": 4,
+   "values": 24,
+   "accepted": 24,
+   "wrong": 0,
+   "right": 24
+  },
+  {
+   "kind": "Purchase orders",
+   "pages": 4,
+   "values": 20,
+   "accepted": 20,
+   "wrong": 0,
+   "right": 20
+  },
+  {
+   "kind": "Lorry receipts",
+   "pages": 4,
+   "values": 28,
+   "accepted": 28,
+   "wrong": 0,
+   "right": 28
+  },
+  {
+   "kind": "Packing lists",
+   "pages": 4,
+   "values": 24,
+   "accepted": 24,
+   "wrong": 0,
+   "right": 24
+  },
+  {
+   "kind": "Product labels",
+   "pages": 4,
+   "values": 20,
+   "accepted": 20,
+   "wrong": 0,
+   "right": 20
+  },
+  {
+   "kind": "Parcel labels",
+   "pages": 4,
+   "values": 24,
+   "accepted": 24,
+   "wrong": 0,
+   "right": 24
+  },
+  {
+   "kind": "Tender notices",
+   "pages": 4,
+   "values": 20,
+   "accepted": 20,
+   "wrong": 0,
+   "right": 20
+  },
+  {
+   "kind": "Meeting notices",
+   "pages": 4,
+   "values": 20,
+   "accepted": 20,
+   "wrong": 0,
+   "right": 20
+  },
+  {
+   "kind": "Menus",
+   "pages": 4,
+   "values": 20,
+   "accepted": 20,
+   "wrong": 0,
+   "right": 20
+  },
+  {
+   "kind": "Donation receipts",
+   "pages": 4,
+   "values": 20,
+   "accepted": 20,
+   "wrong": 0,
+   "right": 20
   },
   {
    "kind": "Lab reports",
@@ -107,12 +323,36 @@
    "right": 199
   },
   {
+   "kind": "Water bills",
+   "pages": 4,
+   "values": 24,
+   "accepted": 23,
+   "wrong": 0,
+   "right": 24
+  },
+  {
+   "kind": "Traffic fines",
+   "pages": 4,
+   "values": 24,
+   "accepted": 23,
+   "wrong": 0,
+   "right": 24
+  },
+  {
    "kind": "Tax invoices",
    "pages": 15,
    "values": 120,
    "accepted": 114,
    "wrong": 0,
    "right": 120
+  },
+  {
+   "kind": "Warranty cards",
+   "pages": 4,
+   "values": 20,
+   "accepted": 19,
+   "wrong": 0,
+   "right": 20
   },
   {
    "kind": "Insurance policies",
@@ -139,12 +379,36 @@
    "right": 168
   },
   {
+   "kind": "Library slips",
+   "pages": 4,
+   "values": 16,
+   "accepted": 15,
+   "wrong": 0,
+   "right": 16
+  },
+  {
    "kind": "GST invoices",
    "pages": 133,
    "values": 931,
    "accepted": 870,
    "wrong": 0,
    "right": 916
+  },
+  {
+   "kind": "Village work cards",
+   "pages": 4,
+   "values": 24,
+   "accepted": 22,
+   "wrong": 0,
+   "right": 24
+  },
+  {
+   "kind": "Phone bills",
+   "pages": 4,
+   "values": 20,
+   "accepted": 18,
+   "wrong": 0,
+   "right": 20
   },
   {
    "kind": "Land records",
@@ -179,6 +443,14 @@
    "right": 128
   },
   {
+   "kind": "Gas bills",
+   "pages": 4,
+   "values": 20,
+   "accepted": 17,
+   "wrong": 0,
+   "right": 20
+  },
+  {
    "kind": "Restaurant receipts",
    "pages": 199,
    "values": 638,
@@ -203,6 +475,14 @@
    "right": 102
   },
   {
+   "kind": "Shop bills in 15 languages",
+   "pages": 120,
+   "values": 600,
+   "accepted": 495,
+   "wrong": 0,
+   "right": 554
+  },
+  {
    "kind": "Shop receipts",
    "pages": 481,
    "values": 1924,
@@ -225,6 +505,14 @@
    "accepted": 21,
    "wrong": 0,
    "right": 24
+  },
+  {
+   "kind": "Pollution certificates",
+   "pages": 4,
+   "values": 20,
+   "accepted": 16,
+   "wrong": 0,
+   "right": 20
   },
   {
    "kind": "Delivery notes",
@@ -265,6 +553,22 @@
    "accepted": 99,
    "wrong": 0,
    "right": 135
+  },
+  {
+   "kind": "Hotel bills",
+   "pages": 4,
+   "values": 28,
+   "accepted": 19,
+   "wrong": 0,
+   "right": 28
+  },
+  {
+   "kind": "US advertising contracts",
+   "pages": 100,
+   "values": 652,
+   "accepted": 435,
+   "wrong": 14,
+   "right": 583
   },
   {
    "kind": "Korean receipts",
@@ -337,6 +641,14 @@
    "accepted": 53,
    "wrong": 1,
    "right": 96
+  },
+  {
+   "kind": "Russian till receipts, speckled",
+   "pages": 80,
+   "values": 320,
+   "accepted": 129,
+   "wrong": 3,
+   "right": 204
   },
   {
    "kind": "Shipping invoices",
