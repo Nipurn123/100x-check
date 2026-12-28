@@ -1,5 +1,6 @@
 """Check any page:  python check.py bill.jpg "consumer name, bill date, units consumed, amount payable"
 Each value comes back as accept, review or can't read, with the reasons."""
+import threading
 import concurrent.futures as cf, json, os, re, sys
 import numpy as np
 from verify import general as G
@@ -27,13 +28,15 @@ def kind(label):
 
 def fields(labels): return [{"key": re.sub(r"\W+", "_", x.lower()).strip("_"), "label": x, "kind": kind(x)} for x in labels]
 
+PDF = threading.Lock()
 def pages_of(data, most=10):
     """Bytes of a picture or a PDF -> list of page pictures."""
     import io
     from PIL import Image, ImageOps
     if data[:5] == b"%PDF-":
         import pypdfium2
-        d = pypdfium2.PdfDocument(data); return [d[i].render(scale=200 / 72).to_pil().convert("RGB") for i in range(min(len(d), most))]
+        with PDF:  # PDFium reads one file at a time
+            d = pypdfium2.PdfDocument(data); return [d[i].render(scale=min(200 / 72, 4000 / max(d[i].get_size()))).to_pil().convert("RGB") for i in range(min(len(d), most))]
     im = ImageOps.exif_transpose(Image.open(io.BytesIO(data))).convert("RGB"); return [im]
 
 def candidates(r, f, value):
