@@ -2,13 +2,15 @@
 
 **Drop in any paper. It tells you what you can trust.**
 
+**Track 3, Zero silent errors.** Website with ready examples: [check.100xprompt.com](https://check.100xprompt.com). Two-page write-up: [docs/report.pdf](docs/report.pdf).
+
 Patram reads a paper and nearly always gives an answer, also when the answer is wrong. 100X Check decides, value by value, what to do with it:
 
-| | |
-|---|---|
-| **Accepted** | several independent looks at the page agree, so nobody has to check it |
-| **Please check** | something does not fit. It says what, and when the paper holds two possible values it shows both |
-| **Left blank** or **Not found** | the value is not there, so nothing is made up |
+| on the screen | in the code | |
+|---|---|---|
+| **Accepted** | `accept` | several independent looks at the page agree, so nobody has to check it |
+| **Please check** | `review` (send for review) | something does not fit. It says what, and when the paper holds two possible values it shows both |
+| **Left blank** or **Not found** | `can't read` (abstain) | the value is not there, so nothing is made up |
 
 You type what you want in your own words ("patient phone, balance due, is accident ticked"), or type nothing and it finds the values itself. There are no templates and no training on your kind of paper.
 
@@ -16,7 +18,19 @@ You type what you want in your own words ("patient phone, balance due, is accide
 
 ## Results
 
-All limits were learned on practice pages and frozen before the exam pages were scored. Full tables: `python reproduce.py`.
+The same 11,690 values, five ways to decide what to accept. Patram does the reading in all five.
+
+| way to decide | accepted | wrong answers let in | right when accepted |
+|---|---|---|---|
+| **Patram alone** (the baseline) | 98% | 931 | 91.9% |
+| Ask twice, accept if the same | 92% | 542 | 94.9% |
+| Ask twice + Patram's confidence, limit kept at 1 in 100 on practice pages | 35% | 5 | 99.9% |
+| Patram's own confidence | no limit kept 1 in 100 on the practice pages | | |
+| **100X Check**, Careful | 78% | 88 | 99.0% |
+
+The whole trade-off between accepted and wrong is in the graph below. `python eval/compare.py` repeats this table.
+
+No exam page was used for learning. The rules and limits here (version 6) were frozen before 610 new, sealed pages were scored for the first time: 72% accepted, 98.6% right. The older exam pages had been scored with earlier versions before. Fingerprints and first scorings are in [`locked/`](locked/). Full tables: `python reproduce.py`.
 
 <!--RESULTS-->
 | exam | pages | values | accepted by itself | wrong among accepted | right when accepted |
@@ -168,7 +182,7 @@ pip install numpy pillow rapidfuzz requests
 python reproduce.py
 ```
 
-This scores the saved Patram answers in `runs/` with the same function the tool uses. No GPU, no download, about 15 seconds. It prints every table and rewrites the ones above.
+This scores the saved Patram answers in `runs/` with the same function the tool uses. No GPU, no download, under a minute. It prints every table and rewrites the ones above.
 
 - `python eval/compare.py` repeats the comparison with simpler ways and draws the graph.
 - `python eval/learn6.py` learns the trees and the three limits again from the practice pages (needs scikit-learn).
@@ -177,12 +191,36 @@ This scores the saved Patram answers in `runs/` with the same function the tool 
 
 ## Run it on your own paper
 
-You need one NVIDIA GPU with 24 GB or more (we used an L40S).
+You need Linux, one NVIDIA GPU, [Docker](https://docs.docker.com/engine/install/ubuntu/) with the [NVIDIA container toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html), Python 3.10 or newer, and about 60 GB of free disk. We used an L40S with 48 GB.
+
+**1. Get the code**
 
 ```bash
+git clone https://github.com/Nipurn123/100x-check.git
+cd 100x-check
 pip install -r requirements.txt
-bash scripts/serve.sh            # starts Patram 1.5 7B with vLLM on port 8000
-python app.py                    # opens the screen on http://localhost:8080
+```
+
+**2. Get Patram 1.5** (16 GB). First press "Agree" on [its page](https://huggingface.co/bharatgenai/Patram1.5-7B) with a free Hugging Face account; access is given at once.
+
+```bash
+pip install -U huggingface_hub
+hf auth login
+hf download bharatgenai/Patram1.5-7B --local-dir ~/Patram1.5-7B
+```
+
+**3. Start Patram.** The first time it also downloads the vLLM image, about 30 GB on disk. After that it takes 2 to 5 minutes.
+
+```bash
+bash scripts/serve.sh
+```
+
+On a card with 24 GB use smaller settings: `MAXLEN=6144 SEQS=16 GPUUTIL=0.95 bash scripts/serve.sh`. An early version ran like that on an L4; the final one we ran only on bigger cards.
+
+**4. Open the tool** at http://localhost:8080
+
+```bash
+python app.py
 ```
 
 Without the screen:
@@ -231,9 +269,11 @@ See the [report](docs/report.pdf) for examples.
 | `eval/` | scoring, learning, and the scripts that make our test papers |
 | `runs/` | every saved Patram answer |
 | `data/` | the questions and the right answers. Pictures come from their owners, see [data/README.md](data/README.md) |
+| `locked/` | the frozen limits with fingerprints and times, and the first scoring of every sealed set |
+| `site/`, `deploy/` | the website |
 
 ## Credits
 
-Patram 1.5 7B by BharatGen (Apache 2.0). Page flattening: UVDoc (MIT). Page direction: PP-LCNet from PaddleOCR, packaged by RapidOrientation (Apache 2.0). Damage for test papers: Augraphy (MIT). Test pages: SROIE and CORD (CC BY 4.0), InvoicesReceiptsPT (Apache 2.0), Indian GST invoices by Divya52 (CC BY 4.0), OCR benchmark by OmniAI (MIT). Every other Indian paper here is invented; no real person's paper is included.
+Patram 1.5 7B by BharatGen (Apache 2.0). Page flattening: UVDoc (MIT). Page direction: PP-LCNet from PaddleOCR, packaged by RapidOrientation (Apache 2.0). Damage for test papers: Augraphy (MIT). Test pages: SROIE and CORD (CC BY 4.0), InvoicesReceiptsPT (Apache 2.0), Indian GST invoices by Divya52 (CC BY 4.0), OCR benchmark by OmniAI (MIT), Korean receipts by dongho0927 (CC BY 4.0), Russian receipts by CDEK (MIT), US advertising contracts from the public files of the FCC, collected in VRDU by Google Research. `scripts/launch_patram.sh` comes from the Patram 1.5 model. Every other Indian paper here is invented; no real person's paper is included.
 
 Code: MIT.

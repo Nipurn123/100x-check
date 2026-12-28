@@ -1,8 +1,10 @@
 <section class="lead"><h1>Every number can be repeated with one command.</h1><p id="cost"></p><div class="acts"><a class="btn" id="repo" href="{repo}">Get the code</a><a class="link" href="{r}report.pdf">Read the 2-page report</a></div></section>
 <section id="run"><div class="cols">
-  <div><h2>Check our numbers</h2><p>No special computer. About 15 seconds.</p><pre><code>pip install numpy pillow rapidfuzz requests
+  <div><h2>Check our numbers</h2><p>No special computer. Under a minute.</p><pre><code>pip install numpy pillow rapidfuzz requests
 python reproduce.py</code></pre></div>
-  <div><h2>Run it on your papers</h2><p>You need one NVIDIA graphics card with 24 GB or more.</p><pre><code>pip install -r requirements.txt
+  <div><h2>Run it on your papers</h2><p>You need Linux, Docker and one NVIDIA graphics card. We used 48 GB.</p><pre><code>pip install -r requirements.txt
+hf auth login
+hf download bharatgenai/Patram1.5-7B --local-dir ~/Patram1.5-7B
 bash scripts/serve.sh
 python app.py</code></pre></div></div>
   <div class="paper2"><a class="sheet" href="{r}report.pdf" aria-label="Open the 2-page report"><img src="{r}img/report.webp" loading="lazy" alt="First page of the report"></a>
