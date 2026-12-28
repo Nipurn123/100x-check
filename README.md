@@ -113,6 +113,12 @@ By kind of paper, all 73 we tested:
 
 ![accuracy against share accepted](results/tradeoff.svg)
 
+## Auto mode
+
+Say nothing and it finds everything by itself: every field, and every row of the main table on each page. Patram copies the table out once, and we only use that copy to know what to ask ("Services rate", "Services amount"). Each cell is then read again and judged like any other value, by the same rules and limits. The name of a row counts as confirmed only if two readings agree, and never in a script other than Latin: those names are shown in red. At most 36 cells per page; long texts inside a table are left out, and it says so.
+
+A small first test, on 12 papers we invented (`eval/make/make_tables.py`), half of them tilted and blurred: all 177 table cells were found, 171 accepted by itself, 0 wrong. Output: `locked/auto_tables.txt`. These papers are not part of the exam numbers.
+
 ## Languages
 
 Patram's model card lists English. We tried 33 languages, among them all 22 official languages of India; the questions are asked in English. Outside English it accepted 82% of the numbers, dates and codes, and 98.8% of those were right. Names are the weak part: only 17% accepted, 91.8% of those right, and most go to a person. Strict never vouches for a script the checker did not practise on.

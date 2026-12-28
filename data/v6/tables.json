@@ -1,0 +1,1037 @@
+[
+ {
+  "id": 0,
+  "type": "invoice",
+  "damaged": false,
+  "img": "data/v6/tables/00.jpg",
+  "fields": {
+   "Invoice No": "TB-9684",
+   "Date": "26/04/2026",
+   "Grand Total": "Rs 65,465.00"
+  },
+  "cells": [
+   [
+    "Safety Helmet",
+    "Qty",
+    "30"
+   ],
+   [
+    "Safety Helmet",
+    "Rate",
+    "1,021.00"
+   ],
+   [
+    "Safety Helmet",
+    "Amount",
+    "30,630.00"
+   ],
+   [
+    "Water Pump",
+    "Qty",
+    "38"
+   ],
+   [
+    "Water Pump",
+    "Rate",
+    "866.50"
+   ],
+   [
+    "Water Pump",
+    "Amount",
+    "32,927.00"
+   ],
+   [
+    "Copper Wire Roll",
+    "Qty",
+    "16"
+   ],
+   [
+    "Copper Wire Roll",
+    "Rate",
+    "119.25"
+   ],
+   [
+    "Copper Wire Roll",
+    "Amount",
+    "1,908.00"
+   ]
+  ]
+ },
+ {
+  "id": 1,
+  "type": "marks",
+  "damaged": true,
+  "img": "data/v6/tables/01.jpg",
+  "fields": {
+   "Roll No": "140495",
+   "Student Name": "Asha Menon",
+   "Result": "PASS"
+  },
+  "cells": [
+   [
+    "Biology",
+    "Max Marks",
+    "100"
+   ],
+   [
+    "Biology",
+    "Theory",
+    "46"
+   ],
+   [
+    "Biology",
+    "Practical",
+    "14"
+   ],
+   [
+    "Biology",
+    "Total",
+    "60"
+   ],
+   [
+    "English",
+    "Max Marks",
+    "100"
+   ],
+   [
+    "English",
+    "Theory",
+    "51"
+   ],
+   [
+    "English",
+    "Practical",
+    "20"
+   ],
+   [
+    "English",
+    "Total",
+    "71"
+   ],
+   [
+    "Hindi",
+    "Max Marks",
+    "100"
+   ],
+   [
+    "Hindi",
+    "Theory",
+    "46"
+   ],
+   [
+    "Hindi",
+    "Practical",
+    "20"
+   ],
+   [
+    "Hindi",
+    "Total",
+    "66"
+   ],
+   [
+    "Computer Science",
+    "Max Marks",
+    "100"
+   ],
+   [
+    "Computer Science",
+    "Theory",
+    "61"
+   ],
+   [
+    "Computer Science",
+    "Practical",
+    "25"
+   ],
+   [
+    "Computer Science",
+    "Total",
+    "86"
+   ],
+   [
+    "Physics",
+    "Max Marks",
+    "100"
+   ],
+   [
+    "Physics",
+    "Theory",
+    "52"
+   ],
+   [
+    "Physics",
+    "Practical",
+    "20"
+   ],
+   [
+    "Physics",
+    "Total",
+    "72"
+   ]
+  ]
+ },
+ {
+  "id": 2,
+  "type": "stock",
+  "damaged": false,
+  "img": "data/v6/tables/02.jpg",
+  "fields": {
+   "Store": "Godown C",
+   "Checked On": "13 Nov 2026"
+  },
+  "cells": [
+   [
+    "Door Handle",
+    "Opening Stock",
+    "144"
+   ],
+   [
+    "Door Handle",
+    "Issued",
+    "71"
+   ],
+   [
+    "Door Handle",
+    "Closing Stock",
+    "236"
+   ],
+   [
+    "Safety Helmet",
+    "Opening Stock",
+    "753"
+   ],
+   [
+    "Safety Helmet",
+    "Issued",
+    "78"
+   ],
+   [
+    "Safety Helmet",
+    "Closing Stock",
+    "915"
+   ],
+   [
+    "Cement Bag",
+    "Opening Stock",
+    "797"
+   ],
+   [
+    "Cement Bag",
+    "Issued",
+    "91"
+   ],
+   [
+    "Cement Bag",
+    "Closing Stock",
+    "398"
+   ],
+   [
+    "Steel Rod",
+    "Opening Stock",
+    "109"
+   ],
+   [
+    "Steel Rod",
+    "Issued",
+    "43"
+   ],
+   [
+    "Steel Rod",
+    "Closing Stock",
+    "897"
+   ],
+   [
+    "Ceiling Fan",
+    "Opening Stock",
+    "852"
+   ],
+   [
+    "Ceiling Fan",
+    "Issued",
+    "85"
+   ],
+   [
+    "Ceiling Fan",
+    "Closing Stock",
+    "581"
+   ]
+  ]
+ },
+ {
+  "id": 3,
+  "type": "lab",
+  "damaged": true,
+  "img": "data/v6/tables/03.jpg",
+  "fields": {
+   "Sample ID": "LB23484",
+   "Patient": "Meera Kulkarni"
+  },
+  "cells": [
+   [
+    "Fasting Glucose",
+    "Result",
+    "91.4"
+   ],
+   [
+    "Fasting Glucose",
+    "Unit",
+    "mg/dL"
+   ],
+   [
+    "Fasting Glucose",
+    "Normal Range",
+    "70 - 100"
+   ],
+   [
+    "Total Cholesterol",
+    "Result",
+    "178.1"
+   ],
+   [
+    "Total Cholesterol",
+    "Unit",
+    "mg/dL"
+   ],
+   [
+    "Total Cholesterol",
+    "Normal Range",
+    "0 - 200"
+   ],
+   [
+    "Vitamin D",
+    "Result",
+    "22.3"
+   ],
+   [
+    "Vitamin D",
+    "Unit",
+    "ng/mL"
+   ],
+   [
+    "Vitamin D",
+    "Normal Range",
+    "30 - 100"
+   ],
+   [
+    "Haemoglobin",
+    "Result",
+    "14.3"
+   ],
+   [
+    "Haemoglobin",
+    "Unit",
+    "g/dL"
+   ],
+   [
+    "Haemoglobin",
+    "Normal Range",
+    "12.0 - 16.0"
+   ]
+  ]
+ },
+ {
+  "id": 4,
+  "type": "invoice",
+  "damaged": false,
+  "img": "data/v6/tables/04.jpg",
+  "fields": {
+   "Invoice No": "TB-1149",
+   "Date": "24/04/2026",
+   "Grand Total": "Rs 67,708.00"
+  },
+  "cells": [
+   [
+    "LED Tube Light",
+    "Qty",
+    "23"
+   ],
+   [
+    "LED Tube Light",
+    "Rate",
+    "857.00"
+   ],
+   [
+    "LED Tube Light",
+    "Amount",
+    "19,711.00"
+   ],
+   [
+    "Copper Wire Roll",
+    "Qty",
+    "4"
+   ],
+   [
+    "Copper Wire Roll",
+    "Rate",
+    "744.25"
+   ],
+   [
+    "Copper Wire Roll",
+    "Amount",
+    "2,977.00"
+   ],
+   [
+    "Door Handle",
+    "Qty",
+    "7"
+   ],
+   [
+    "Door Handle",
+    "Rate",
+    "227.00"
+   ],
+   [
+    "Door Handle",
+    "Amount",
+    "1,589.00"
+   ],
+   [
+    "Wall Paint",
+    "Qty",
+    "31"
+   ],
+   [
+    "Wall Paint",
+    "Rate",
+    "1,401.00"
+   ],
+   [
+    "Wall Paint",
+    "Amount",
+    "43,431.00"
+   ]
+  ]
+ },
+ {
+  "id": 5,
+  "type": "marks",
+  "damaged": true,
+  "img": "data/v6/tables/05.jpg",
+  "fields": {
+   "Roll No": "430089",
+   "Student Name": "Asha Menon",
+   "Result": "PASS"
+  },
+  "cells": [
+   [
+    "Hindi",
+    "Max Marks",
+    "100"
+   ],
+   [
+    "Hindi",
+    "Theory",
+    "55"
+   ],
+   [
+    "Hindi",
+    "Practical",
+    "23"
+   ],
+   [
+    "Hindi",
+    "Total",
+    "78"
+   ],
+   [
+    "Biology",
+    "Max Marks",
+    "100"
+   ],
+   [
+    "Biology",
+    "Theory",
+    "38"
+   ],
+   [
+    "Biology",
+    "Practical",
+    "14"
+   ],
+   [
+    "Biology",
+    "Total",
+    "52"
+   ],
+   [
+    "English",
+    "Max Marks",
+    "100"
+   ],
+   [
+    "English",
+    "Theory",
+    "50"
+   ],
+   [
+    "English",
+    "Practical",
+    "29"
+   ],
+   [
+    "English",
+    "Total",
+    "79"
+   ],
+   [
+    "Chemistry",
+    "Max Marks",
+    "100"
+   ],
+   [
+    "Chemistry",
+    "Theory",
+    "56"
+   ],
+   [
+    "Chemistry",
+    "Practical",
+    "12"
+   ],
+   [
+    "Chemistry",
+    "Total",
+    "68"
+   ],
+   [
+    "Mathematics",
+    "Max Marks",
+    "100"
+   ],
+   [
+    "Mathematics",
+    "Theory",
+    "66"
+   ],
+   [
+    "Mathematics",
+    "Practical",
+    "29"
+   ],
+   [
+    "Mathematics",
+    "Total",
+    "95"
+   ]
+  ]
+ },
+ {
+  "id": 6,
+  "type": "stock",
+  "damaged": false,
+  "img": "data/v6/tables/06.jpg",
+  "fields": {
+   "Store": "Godown C",
+   "Checked On": "11 Nov 2026"
+  },
+  "cells": [
+   [
+    "Copper Wire Roll",
+    "Opening Stock",
+    "514"
+   ],
+   [
+    "Copper Wire Roll",
+    "Issued",
+    "46"
+   ],
+   [
+    "Copper Wire Roll",
+    "Closing Stock",
+    "246"
+   ],
+   [
+    "Ceiling Fan",
+    "Opening Stock",
+    "804"
+   ],
+   [
+    "Ceiling Fan",
+    "Issued",
+    "86"
+   ],
+   [
+    "Ceiling Fan",
+    "Closing Stock",
+    "977"
+   ],
+   [
+    "Door Handle",
+    "Opening Stock",
+    "502"
+   ],
+   [
+    "Door Handle",
+    "Issued",
+    "39"
+   ],
+   [
+    "Door Handle",
+    "Closing Stock",
+    "313"
+   ],
+   [
+    "Safety Helmet",
+    "Opening Stock",
+    "290"
+   ],
+   [
+    "Safety Helmet",
+    "Issued",
+    "64"
+   ],
+   [
+    "Safety Helmet",
+    "Closing Stock",
+    "310"
+   ],
+   [
+    "Tool Kit",
+    "Opening Stock",
+    "510"
+   ],
+   [
+    "Tool Kit",
+    "Issued",
+    "59"
+   ],
+   [
+    "Tool Kit",
+    "Closing Stock",
+    "489"
+   ]
+  ]
+ },
+ {
+  "id": 7,
+  "type": "lab",
+  "damaged": true,
+  "img": "data/v6/tables/07.jpg",
+  "fields": {
+   "Sample ID": "LB15605",
+   "Patient": "Arjun Das"
+  },
+  "cells": [
+   [
+    "Fasting Glucose",
+    "Result",
+    "88.4"
+   ],
+   [
+    "Fasting Glucose",
+    "Unit",
+    "mg/dL"
+   ],
+   [
+    "Fasting Glucose",
+    "Normal Range",
+    "70 - 100"
+   ],
+   [
+    "Total Cholesterol",
+    "Result",
+    "197.4"
+   ],
+   [
+    "Total Cholesterol",
+    "Unit",
+    "mg/dL"
+   ],
+   [
+    "Total Cholesterol",
+    "Normal Range",
+    "0 - 200"
+   ],
+   [
+    "Vitamin D",
+    "Result",
+    "25.6"
+   ],
+   [
+    "Vitamin D",
+    "Unit",
+    "ng/mL"
+   ],
+   [
+    "Vitamin D",
+    "Normal Range",
+    "30 - 100"
+   ],
+   [
+    "Haemoglobin",
+    "Result",
+    "12.7"
+   ],
+   [
+    "Haemoglobin",
+    "Unit",
+    "g/dL"
+   ],
+   [
+    "Haemoglobin",
+    "Normal Range",
+    "12.0 - 16.0"
+   ]
+  ]
+ },
+ {
+  "id": 8,
+  "type": "invoice",
+  "damaged": false,
+  "img": "data/v6/tables/08.jpg",
+  "fields": {
+   "Invoice No": "TB-5034",
+   "Date": "23/06/2026",
+   "Grand Total": "Rs 62,212.25"
+  },
+  "cells": [
+   [
+    "Water Pump",
+    "Qty",
+    "14"
+   ],
+   [
+    "Water Pump",
+    "Rate",
+    "1,201.25"
+   ],
+   [
+    "Water Pump",
+    "Amount",
+    "16,817.50"
+   ],
+   [
+    "LED Tube Light",
+    "Qty",
+    "13"
+   ],
+   [
+    "LED Tube Light",
+    "Rate",
+    "857.00"
+   ],
+   [
+    "LED Tube Light",
+    "Amount",
+    "11,141.00"
+   ],
+   [
+    "Door Handle",
+    "Qty",
+    "34"
+   ],
+   [
+    "Door Handle",
+    "Rate",
+    "771.00"
+   ],
+   [
+    "Door Handle",
+    "Amount",
+    "26,214.00"
+   ],
+   [
+    "Cement Bag",
+    "Qty",
+    "31"
+   ],
+   [
+    "Cement Bag",
+    "Rate",
+    "136.25"
+   ],
+   [
+    "Cement Bag",
+    "Amount",
+    "4,223.75"
+   ],
+   [
+    "Garden Hose",
+    "Qty",
+    "36"
+   ],
+   [
+    "Garden Hose",
+    "Rate",
+    "106.00"
+   ],
+   [
+    "Garden Hose",
+    "Amount",
+    "3,816.00"
+   ]
+  ]
+ },
+ {
+  "id": 9,
+  "type": "marks",
+  "damaged": true,
+  "img": "data/v6/tables/09.jpg",
+  "fields": {
+   "Roll No": "446746",
+   "Student Name": "Imran Sheikh",
+   "Result": "PASS"
+  },
+  "cells": [
+   [
+    "Biology",
+    "Max Marks",
+    "100"
+   ],
+   [
+    "Biology",
+    "Theory",
+    "45"
+   ],
+   [
+    "Biology",
+    "Practical",
+    "23"
+   ],
+   [
+    "Biology",
+    "Total",
+    "68"
+   ],
+   [
+    "Physics",
+    "Max Marks",
+    "100"
+   ],
+   [
+    "Physics",
+    "Theory",
+    "69"
+   ],
+   [
+    "Physics",
+    "Practical",
+    "24"
+   ],
+   [
+    "Physics",
+    "Total",
+    "93"
+   ],
+   [
+    "Mathematics",
+    "Max Marks",
+    "100"
+   ],
+   [
+    "Mathematics",
+    "Theory",
+    "44"
+   ],
+   [
+    "Mathematics",
+    "Practical",
+    "13"
+   ],
+   [
+    "Mathematics",
+    "Total",
+    "57"
+   ],
+   [
+    "Economics",
+    "Max Marks",
+    "100"
+   ],
+   [
+    "Economics",
+    "Theory",
+    "42"
+   ],
+   [
+    "Economics",
+    "Practical",
+    "11"
+   ],
+   [
+    "Economics",
+    "Total",
+    "53"
+   ],
+   [
+    "Computer Science",
+    "Max Marks",
+    "100"
+   ],
+   [
+    "Computer Science",
+    "Theory",
+    "40"
+   ],
+   [
+    "Computer Science",
+    "Practical",
+    "23"
+   ],
+   [
+    "Computer Science",
+    "Total",
+    "63"
+   ]
+  ]
+ },
+ {
+  "id": 10,
+  "type": "stock",
+  "damaged": false,
+  "img": "data/v6/tables/10.jpg",
+  "fields": {
+   "Store": "Godown C",
+   "Checked On": "11 Nov 2026"
+  },
+  "cells": [
+   [
+    "Cement Bag",
+    "Opening Stock",
+    "558"
+   ],
+   [
+    "Cement Bag",
+    "Issued",
+    "91"
+   ],
+   [
+    "Cement Bag",
+    "Closing Stock",
+    "535"
+   ],
+   [
+    "Door Handle",
+    "Opening Stock",
+    "757"
+   ],
+   [
+    "Door Handle",
+    "Issued",
+    "28"
+   ],
+   [
+    "Door Handle",
+    "Closing Stock",
+    "543"
+   ],
+   [
+    "Safety Helmet",
+    "Opening Stock",
+    "643"
+   ],
+   [
+    "Safety Helmet",
+    "Issued",
+    "34"
+   ],
+   [
+    "Safety Helmet",
+    "Closing Stock",
+    "813"
+   ],
+   [
+    "Water Pump",
+    "Opening Stock",
+    "681"
+   ],
+   [
+    "Water Pump",
+    "Issued",
+    "6"
+   ],
+   [
+    "Water Pump",
+    "Closing Stock",
+    "460"
+   ],
+   [
+    "Ceiling Fan",
+    "Opening Stock",
+    "744"
+   ],
+   [
+    "Ceiling Fan",
+    "Issued",
+    "21"
+   ],
+   [
+    "Ceiling Fan",
+    "Closing Stock",
+    "398"
+   ]
+  ]
+ },
+ {
+  "id": 11,
+  "type": "lab",
+  "damaged": true,
+  "img": "data/v6/tables/11.jpg",
+  "fields": {
+   "Sample ID": "LB45677",
+   "Patient": "Arjun Das"
+  },
+  "cells": [
+   [
+    "Fasting Glucose",
+    "Result",
+    "97.7"
+   ],
+   [
+    "Fasting Glucose",
+    "Unit",
+    "mg/dL"
+   ],
+   [
+    "Fasting Glucose",
+    "Normal Range",
+    "70 - 100"
+   ],
+   [
+    "Creatinine",
+    "Result",
+    "0.9"
+   ],
+   [
+    "Creatinine",
+    "Unit",
+    "mg/dL"
+   ],
+   [
+    "Creatinine",
+    "Normal Range",
+    "0.6 - 1.2"
+   ],
+   [
+    "Uric Acid",
+    "Result",
+    "5.1"
+   ],
+   [
+    "Uric Acid",
+    "Unit",
+    "mg/dL"
+   ],
+   [
+    "Uric Acid",
+    "Normal Range",
+    "3.5 - 7.2"
+   ],
+   [
+    "Total Cholesterol",
+    "Result",
+    "180.1"
+   ],
+   [
+    "Total Cholesterol",
+    "Unit",
+    "mg/dL"
+   ],
+   [
+    "Total Cholesterol",
+    "Normal Range",
+    "0 - 200"
+   ]
+  ]
+ }
+]

@@ -54,10 +54,19 @@ class H(BaseHTTPRequestHandler):
             for p in pages:
                 if max(p.size) > 4000: p.thumbnail((4000, 4000), Image.LANCZOS)
             t = time.time(); self.send_response(200); self.send_header("Content-Type", "application/x-ndjson"); self.send_header("Cache-Control", "no-store"); self.cors(); self.end_headers(); started = True
-            def line(x): self.wfile.write((json.dumps(x) + "\n").encode()); self.wfile.flush()
+            talk, over = threading.Lock(), threading.Event()
+            def line(x):
+                with talk: self.wfile.write((json.dumps(x) + "\n").encode()); self.wfile.flush()
             if not AT_ONCE.acquire(blocking=False): line({"wait": "Other papers are being read. Yours is next."}); AT_ONCE.acquire()
-            try: line({"values": check.check_all(pages, labels, early=lambda e: line({"early": e})), "seconds": round(time.time() - t, 1), "limits": check.TRUST["limits"]})
-            finally: AT_ONCE.release()
+            try:
+                notes = []
+                def still():
+                    try:
+                        while not over.wait(25): line({"wait": "This is a big paper. Still reading."})          # also keeps the connection open
+                    except OSError: pass
+                threading.Thread(target=still, daemon=True).start()
+                line({"values": check.check_all(pages, labels, early=lambda e: line({"early": e}), note=notes.append), "notes": notes, "seconds": round(time.time() - t, 1), "limits": check.TRUST["limits"]})
+            finally: over.set(); AT_ONCE.release()
         except Exception:
             traceback.print_exc(); say = {"error": "Patram did not answer. Check that the Patram server is running, then try again."}
             if started: self.wfile.write((json.dumps(say) + "\n").encode()); return

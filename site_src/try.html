@@ -8,10 +8,10 @@
       <p class="or">No paper at hand? Use one of ours:</p><div class="tabs" id="tabs"></div>
     </div>
     <div>
-      <label for="want">What should we look for?</label><p class="hint" id="wh">Say it your way, with commas between. Leave it empty to read everything.</p>
-      <textarea id="want" rows="2" aria-describedby="wh" placeholder="patient name, balance due, discharge date"></textarea>
+      <h2 class="ask" id="hq">What should we look for?</h2><div class="modes how" id="how" role="radiogroup" aria-labelledby="hq"><button type="button" role="radio" data-h="auto" aria-checked="true">Auto</button><button type="button" role="radio" data-h="mine" aria-checked="false" tabindex="-1">I will say</button><span id="wh">It finds every field and every table row by itself.</span></div>
+      <textarea id="want" rows="2" aria-label="What to look for" aria-describedby="wh" placeholder="patient name, balance due, services amount" hidden></textarea>
       <div class="goes"><button class="btn" id="go" type="button" disabled>Read this paper</button><span id="live" class="live" role="status"></span></div>
-      <p class="tally" id="tally" aria-live="polite"></p><div class="modes" id="modes" role="radiogroup" aria-label="How careful should it be?" hidden><button type="button" role="radio" data-m="strict">Strict</button><button type="button" role="radio" data-m="careful">Careful</button><button type="button" role="radio" data-m="fast">Fast</button><span id="msay"></span></div><ul class="rows" id="rows"></ul>
+      <p class="tally" id="tally" aria-live="polite"></p><div class="modes" id="modes" role="radiogroup" aria-label="How careful should it be?" hidden><button type="button" role="radio" data-m="strict">Strict</button><button type="button" role="radio" data-m="careful">Careful</button><button type="button" role="radio" data-m="fast">Fast</button><span id="msay"></span></div><div class="found" id="found"></div><ul class="rows" id="rows"></ul>
       <p class="note" id="note"></p>
     </div>
   </div>

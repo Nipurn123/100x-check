@@ -1,0 +1,13 @@
+0 invoice clean 12.0 s {'cells': 9, 'accept': 9, 'rows': 3, 'rows_confirmed': 3, 'fields': 3, 'f_accept': 3} extra: [] []
+1 marks bad 12.8 s {'cells': 20, 'accept': 20, 'rows': 5, 'rows_confirmed': 5, 'fields': 3, 'f_accept': 3} extra: [] []
+2 stock clean 14.8 s {'cells': 15, 'accept': 15, 'rows': 5, 'rows_confirmed': 5, 'fields': 2, 'f_accept': 1, 'f_review': 1} extra: [] []
+3 lab bad 16.9 s {'cells': 12, 'accept': 10, 'review': 2, 'rows': 4, 'rows_confirmed': 4, 'fields': 2, 'f_accept': 2} extra: [] []
+4 invoice clean 20.6 s {'cells': 12, 'accept': 12, 'rows': 4, 'rows_confirmed': 4, 'fields': 3, 'f_accept': 3} extra: [] []
+5 marks bad 12.2 s {'cells': 20, 'accept': 20, 'rows': 5, 'rows_confirmed': 5, 'fields': 3, 'f_accept': 3} extra: [] []
+6 stock clean 15.0 s {'cells': 15, 'accept': 15, 'rows': 5, 'rows_confirmed': 5, 'fields': 2, 'f_accept': 1, 'f_review': 1} extra: [] []
+7 lab bad 17.3 s {'cells': 12, 'accept': 10, 'review': 2, 'rows': 4, 'rows_confirmed': 4, 'fields': 2, 'f_accept': 2} extra: [] []
+8 invoice clean 16.7 s {'cells': 15, 'accept': 15, 'rows': 5, 'rows_confirmed': 5, 'fields': 3, 'f_accept': 3} extra: [] []
+9 marks bad 14.3 s {'cells': 20, 'accept': 20, 'rows': 5, 'rows_confirmed': 5, 'fields': 3, 'f_accept': 3} extra: [] []
+10 stock clean 15.4 s {'cells': 15, 'accept': 15, 'rows': 5, 'rows_confirmed': 5, 'fields': 2, 'f_accept': 1, 'f_review': 1} extra: [] []
+11 lab bad 16.6 s {'cells': 12, 'accept': 10, 'review': 2, 'rows': 4, 'rows_confirmed': 4, 'fields': 2, 'f_accept': 2} extra: [] []
+12 papers: 177 cells found of 177, 171 accepted, 0 wrong, 6 sent to a person. All 54 row names found and confirmed. 30 other fields: 27 accepted, 0 wrong, 3 sent to a person.

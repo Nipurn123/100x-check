@@ -50,14 +50,55 @@ def candidates(r, f, value):
     return out[:4] if len(out) > 1 else []
 
 RANK = {"accept": 2, "review": 1, "can't read": 0}
-def check_all(pages, labels, early=None):
+def once(ask):
+    """Several groups of questions about one page: a look that is the same for all of them is taken only once."""
+    lock, seen = threading.Lock(), {}
+    def look(img, prompt, *a):
+        if not isinstance(img, str): return ask(img, prompt, *a)
+        with lock:
+            k = (img, prompt); mine = k not in seen; w = seen.setdefault(k, cf.Future())
+        if mine:
+            try: w.set_result(ask(img, prompt, *a))
+            except Exception as e: w.set_exception(e)
+        return w.result()
+    return look
+
+def auto(pages, early=None, note=None):
+    """Nobody said what to look for: find every field and every table row, then read and judge each of them like any other value."""
+    from verify import table as T
+    from verify.client import data_url
+    look = once(ask)
+    with cf.ThreadPoolExecutor(8) as ex:
+        U = [data_url(p) for p in pages]; L = [ex.submit(G.everything, u, ask) for u in U]; W = [ex.submit(T.copy, u, ask) for u in U]
+        Q = [T.questions(w.result()) for w in W]; known = {x.lower() for l in L for x in l.result()}
+        Q = [([x for x in q if x[0].lower() == x[1].lower() or x[1].lower() not in known or sum(y[1] == x[1] for y in q) > 1], N, H) for q, N, H in Q]          # "Total" is already a field: do not show it twice
+        heads = {h for q, _, H in Q if q for h in H}; asked = {x[0].lower() for q, _, _ in Q for x in q}
+        labels = [x for x in dict.fromkeys(x for l in L for x in l.result()) if x.lower() not in heads | asked][:20]
+        for n in dict.fromkeys(n for _, N, _ in Q for n in N): note and note(n)
+        got = {}
+        def soon(k):
+            def f(e): got[k] = e; early([x for j in sorted(got) for x in got[j]])
+            return f if early else None
+        jobs = [ex.submit(check_all, pages, labels, soon((0, 0)), True, None, look)] if labels else []
+        for n, (q, _, _) in enumerate(Q):
+            for b in range(0, len(q), 12): jobs.append(ex.submit(cells, pages[n], q[b:b + 12], n + 1 if len(pages) > 1 else 0, soon((n + 1, b)), look))
+        return [v for j in jobs for v in j.result()]
+
+def cells(page, q, n, early, look):
+    from verify.client import data_url
+    out = []; checked = check(page, [x[0] for x in q], early, True, look); copied = text(G.whole_page(data_url(page), [], look)["text"])
+    sure = lambda row: not re.search(r"[^\W\d_a-zA-Z\u00c0-\u024f]", row) and text(row) in copied          # the name of a row must be read the same twice; in other scripts it always goes to a person
+    for v, (_, row, col, seen) in zip(checked, q):
+        if v["value"] is not None and amount(v["value"]) is not None and amount(v["value"]) == amount(seen): v = dict(v, value=seen)          # 1021.0 is the same amount as 1,021.00: show it as printed
+        out.append(dict(v, cell=[row, col], named=sure(row), **({"page": n} if n else {})))
+    return out
+
+def check_all(pages, labels, early=None, ready=False, note=None, look=None):
     """Several pages: look on each one, keep the best answer for every value. Two pages that both look right but differ go to a person."""
-    pages = [prepare(p) for p in pages]
-    if not labels:
-        with cf.ThreadPoolExecutor(4) as ex: labels = list(dict.fromkeys(x for L in ex.map(lambda p: G.everything(p, ask), pages) for x in L))[:20]
-        if not labels: return []
-    if len(pages) == 1: return check(pages[0], labels, early, ready=True)
-    with cf.ThreadPoolExecutor(3) as ex: A = list(ex.map(lambda p: check(p, labels, ready=True), pages))
+    pages = pages if ready else [prepare(p) for p in pages]
+    if not labels: return auto(pages, early, note)
+    if len(pages) == 1: return check(pages[0], labels, early, True, look)
+    with cf.ThreadPoolExecutor(3) as ex: A = list(ex.map(lambda p: check(p, labels, None, True, look), pages))
     out = []
     for k, _ in enumerate(labels):
         c = [dict(a[k], page=n + 1) for n, a in enumerate(A)]; b = max(c, key=lambda d: (RANK[d["status"]], d["trust"])); kind_ = kind(labels[k])
@@ -116,11 +157,11 @@ def hard(f, x):
     """Proof against a value, or two values that both fit the question: no score may overrule it."""
     return bool(x["books_wrong"] or x["id_bad"] or x["bad_type"] or x["two_meant"])
 
-def check(img, labels, early=None, ready=False):
+def check(img, labels, early=None, ready=False, look=None):
     """One page: prepare it, read it, judge it. early: called with [(label, value)] as soon as the first reading is in, before anything is checked."""
     F = fields(labels); img = img if ready else prepare(img)
     def first(e): d = pick(e["text"], F); early([(f["label"], None if is_empty(v) else str(v)) for f in F for v in [one_of(d.get(f["key"], (0, None))[1])]])
-    return judge(G.read(img, F, ask, first if early else None), F)
+    return judge(G.read(img, F, look or ask, first if early else None), F)
 
 if __name__ == "__main__":
     for d in check_all(pages_of(open(sys.argv[1], "rb").read()), [x.strip() for x in (sys.argv[2] if len(sys.argv) > 2 else "").split(",") if x.strip()]):
