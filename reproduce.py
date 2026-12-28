@@ -34,9 +34,13 @@ def score(s):
     for t in T: t["hard"] = bool(t["x"] and t["status"] != "can't read" and check.hard(None, t["x"]))
     return s, [{k: v for k, v in t.items() if k != "x"} for t in T], n, m
 def saved():
-    from eval.score import HEAD, line
+    from eval.score import HEAD, left_out, line
     t0 = time.time(); sets = [s for _, S, _ in EXAMS for s in S]
-    with cf.ProcessPoolExecutor(min(8, os.cpu_count() or 2)) as ex: R = {s: (T, n, m) for s, T, n, m in ex.map(score, sets) if T}
+    n = min(8, os.cpu_count() or 2); print(f"Scoring {len(sets)} sets of papers with {n} processors. No GPU, no download.", flush=True); D = {}
+    big = sorted(sets, key=lambda s: -os.path.getsize(f"runs/{s.replace('/', '_')}.jsonl") if os.path.exists(f"runs/{s.replace('/', '_')}.jsonl") else 0)
+    with cf.ProcessPoolExecutor(n) as ex:
+        for k, w in enumerate(cf.as_completed([ex.submit(score, s) for s in big]), 1): r = w.result(); D[r[0]] = r[1:]; print(f"  {k} of {len(sets)} done: {r[0]}, {r[2]} papers, {time.time()-t0:.0f} s", flush=True)
+    R = {s: D[s] for s in sets if D[s][0]}
     print("limits file", hashlib.sha256(open("verify/trust.json", "rb").read()).hexdigest()[:12]); print("\n" + HEAD); out = {}; K = {}
     for title, S, about in EXAMS:
         A = [t for s in S if s in R for t in R[s][0]]
@@ -44,7 +48,7 @@ def saved():
         print(f"\n{title}: {about}")
         for s in S:
             if s not in R: print("  " + s, "not read yet"); continue
-            T, n, m = R[s]; print(line("  " + s, T) + (f"   only {n} of {m} pages read" if n < m else ""))
+            T, n, m = R[s]; print(line("  " + s, T) + left_out(s, n, m))
             for by in ("type", "damage"):
                 k = collections.defaultdict(list); [k[str(t[by])].append(t) for t in T]
                 if 1 < len(k) <= 30 and not (by == "damage" and s != "exam/life"): [print(line("      " + x, v)) for x, v in sorted(k.items(), key=lambda z: -len(z[1]))]

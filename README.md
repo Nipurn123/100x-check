@@ -4,7 +4,7 @@
 
 **Repeat every number with one click:** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nipurn123/100x-check/blob/main/run_in_colab.ipynb)
 
-Or with one command, no GPU, under a minute after the download:
+Or with one command, no GPU. About a minute on a laptop after the download, a few minutes on free Colab; it shows its progress:
 
 ```bash
 git clone --depth 1 https://github.com/Nipurn123/100x-check.git && cd 100x-check && pip install numpy pillow rapidfuzz requests && python reproduce.py

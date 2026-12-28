@@ -14,6 +14,13 @@ def as_printed(f, v, g):
     if f["true"] == "date" and re.fullmatch(r"\d{4}-\d{2}-\d{2}", g): return re.sub(r"\D+", "", v) == g[2:].replace("-", "") and re.fullmatch(r"\d{2}\D\d{2}\D\d{2}", v.strip()) is not None
     return f["key"] == "time" and re.fullmatch(re.escape(g) + r":\d{2}", v.strip()) is not None
 
+from eval.fast import speed_up; speed_up()
+
+def left_out(name, n, m):
+    """Why a set counts fewer pages than it has: not read yet, or read but the public dataset gives no answer for them."""
+    if n >= m: return ""
+    k = len(readings(name)); return f"   only {k} of {m} pages read" if k < m else f"   not counted: {m - n} of {m} pages, read, but the dataset has no answers for them"
+
 def values(name, limits=None):
     """[one entry per value asked for], pages read, pages in the set"""
     _, near, skip, _ = SETS[name]; R = readings(name); P = rows(name); T = []
@@ -45,7 +52,7 @@ if __name__ == "__main__":
     for s in sys.argv[1:]:
         T, n, m = values(s); A += T
         if not T: print(s, "not read yet"); continue
-        print("\n" + line(s, T) + (f"   only {n} of {m} pages read" if n < m else ""))
+        print("\n" + line(s, T) + left_out(s, n, m))
         for by in ("type", "damage", "label"):
             K = dict.fromkeys(str(t[by]) for t in T)
             if 1 < len(K) <= 24: [print(line(f"   {by} {k}", [t for t in T if str(t[by]) == k])) for k in K]
