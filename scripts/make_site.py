@@ -28,7 +28,7 @@ for page, (title, nxt) in PAGES.items():
     html = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>
 <meta name="description" content="An AI can read your bills and forms, but it does not say when it is wrong. 100X Check accepts the answers that are safe and asks you about the rest. Tested on {{kinds}} kinds of paper.">
-<meta property="og:title" content="{title}"><meta property="og:description" content="Drop in any paper. It tells you what you can trust."><meta property="og:image" content="{r}img/share.jpg"><meta name="theme-color" content="{'#0f1a35' if page == 'results' else '#dce8df'}">
+<meta property="og:title" content="{title}"><meta property="og:description" content="Drop in any paper. It tells you what you can trust."><meta property="og:image" content="https://check.100xprompt.com/img/share.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="{'#0f1a35' if page == 'results' else '#dce8df'}">
 <link rel="icon" href="{r}img/mark.svg" type="image/svg+xml"><link rel="preload" href="{r}fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{r}style.css"></head>
 <body data-root="{r}" class="p-{page}"><a class="skip" href="#main">Skip to the page</a>
 <header class="top"><a class="brand" href="{r or './'}">100X Check</a><nav aria-label="Main">{nav}</nav></header>
