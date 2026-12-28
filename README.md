@@ -2,6 +2,14 @@
 
 **Drop in any paper. It tells you what you can trust.**
 
+**Repeat every number with one click:** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nipurn123/100x-check/blob/main/run_in_colab.ipynb)
+
+Or with one command, no GPU, under a minute after the download:
+
+```bash
+git clone --depth 1 https://github.com/Nipurn123/100x-check.git && cd 100x-check && pip install numpy pillow rapidfuzz requests && python reproduce.py
+```
+
 **Track 3, Zero silent errors.** Website with ready examples: [check.100xprompt.com](https://check.100xprompt.com). Two-page write-up: [docs/report.pdf](docs/report.pdf).
 
 Patram reads a paper and nearly always gives an answer, also when the answer is wrong. 100X Check decides, value by value, what to do with it:
