@@ -24,3 +24,4 @@ Version 6.1, 28 December 2026 18:50 IST, after the scoring: one rule of version 
 Twelve more Indian languages, tool unchanged, scored once: 2 wrong of 383 accepted, both shop names. Output: v6_india22_once.txt.
 check.py at version 6.1: cf486d46d27056d8dfafd9cb0c56e2973c403bdfd00e0bafe1854e4a8d5c2f60. Changed once more on 28 December 20:52, after all scoring, for the public website: a PDF page is drawn at most 4000 pixels long, and one PDF at a time. No rule and no limit changed.
 28 December, 21:15: Auto mode added (verify/table.py and check.py). It only decides which questions to ask. The rules, the trees and the limits are the same, and python reproduce.py gives the same numbers.
+28 December, 21:35: for live use only, a label read back as its own value is no longer an answer, and Patram is stopped when it copies nothing but empty rows (verify/quick.py). The exams do not use either.

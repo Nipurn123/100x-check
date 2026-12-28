@@ -14,8 +14,8 @@ def grid(text):
         if x.count("|") < 1 or re.fullmatch(r"[\s|:\-=+]+", x): continue
         c = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", y)).strip(" *") for y in re.sub(r"^\||\|$", "", x).split("|")]
         L.append(c)
-    if len(L) < 2: return [], []
-    head = L[0]; return head, [r for r in L[1:] if len(r) == len(head)]
+    if not L: return [], []
+    head = L[0]; return head, [r for r in L[1:] if len(r) == len(head) and any(r)]
 
 SERIAL = re.compile(r"(s|sr|sl|si)?\.?\s*(no|n|#|serial( number)?|line|item no)?\.?", re.I)
 plain = lambda s: "".join(c for c in s if unicodedata.category(c)[0] != "M")          # vowel signs of Hindi, Tamil... are not letters to Python: without them the letters stand together
@@ -25,6 +25,7 @@ texty = lambda s: word(s) and len(re.findall(r"[^\W\d_]", plain(s))) > len(re.fi
 def questions(text, most=36):
     """-> list of (question, row name, column heading, the cell as copied), what was left out (in words for the user), and all headings."""
     head, rows = grid(text); low = [h.lower() for h in head]
+    if len(head) > 1 and not rows and sum(word(h) for h in head) > 1: return [], ["The table on this paper looks empty."], []
     if len(head) < 2 or not rows or not any(word(h) for h in head): return [], [], []
     names = [k for k in range(len(head)) if sum(texty(r[k]) and len(r[k]) <= 60 for r in rows) >= .6 * len(rows)]
     if not names: return [], [], []

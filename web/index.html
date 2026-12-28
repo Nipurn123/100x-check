@@ -76,7 +76,7 @@ const setMode=m=>{mode=m;[...$("modes").children].forEach(b=>{const on=b.dataset
 function tally(){const n=k=>vals.filter(v=>v.status===k).length,a=n("accept"),d=vals.filter(v=>v.done).length,r=vals.filter(v=>v.status!=="accept"&&!v.done).length;
  $("say").textContent=(a?`${a} of ${vals.length} accepted.`:"Nothing accepted.")+(r?` ${r} ${r>1?"need":"needs"} your eye.`:d?" You have checked the rest.":" Nothing left to check.")}
 function row(v,i){const k=v.done?"done":v.status==="accept"?"accept":v.status==="review"?"review":"blank",li=el("li",k);li.append(el("span","name",v.field+(v.page?`, page ${v.page}`:"")),el("span","val",v.value??"Nothing found"));
- li.append(el("span","stamp"+(v.drawn?"":" new"),{accept:"Accepted",review:"Please check",blank:"Not on this paper",done:"You checked"}[k]));v.drawn=true;
+ li.append(el("span","stamp"+(v.drawn?"":" new"),{accept:"Accepted",review:"Please check",blank:"Not found",done:"You checked"}[k]));v.drawn=true;
  if(k==="accept"){const d=el("details","why");d.append(el("summary","","Why we trust it"));d.append(ul(v.why));li.append(d)}
  else if(k!=="done"){const set=x=>{v.was=v.value;v.value=x;v.done=true;li.replaceWith(row(v,i));tally()},C=v.choose||[];
   if(C.length>1){const p=el("div","pick");p.append(el("p","",ask(C)));C.forEach(c=>{const b=el("button","");b.type="button";b.append(el("b","",c.value));if(c.whose)b.append(el("span","",c.whose));b.onclick=()=>set(c.value);p.append(b)});li.append(p)}

@@ -4,7 +4,7 @@ import threading
 import concurrent.futures as cf, json, os, re, sys
 import numpy as np
 from verify import general as G
-from verify.client import ask
+from verify.quick import ask
 from verify.decide import one_of, pick
 from verify.flatten import prepare
 from verify.normalize import amount, is_empty, iso_date, same, text
@@ -63,6 +63,17 @@ def once(ask):
         return w.result()
     return look
 
+def answers(V, found):
+    """A label is not an answer. On an empty form "Company Name" is all that is printed, so that is what Patram reads back.
+    found: we took the names from the paper itself (Auto), so an empty one was left blank and a line that is only itself is no field."""
+    out = []
+    for v in V:
+        if v["value"] is not None and text(v["value"]) and text(v["value"]) == text(v["field"]):
+            if found and not str(v["value"]).rstrip().endswith(":"): continue
+            v = dict(key=v["key"], field=v["field"], value=None, status="can't read", trust=0.0, choose=[], why=["only the label is printed, with nothing filled in" if found else "only these words are printed, with no value. For a table, name the row and the column"], **({"page": v["page"]} if "page" in v else {}))
+        out.append(dict(v, blank=True) if found and v["value"] is None else v)
+    return out
+
 def auto(pages, early=None, note=None):
     """Nobody said what to look for: find every field and every table row, then read and judge each of them like any other value."""
     from verify import table as T
@@ -82,7 +93,7 @@ def auto(pages, early=None, note=None):
         jobs = [ex.submit(check_all, pages, labels, soon((0, 0)), True, None, look)] if labels else []
         for n, (q, _, _) in enumerate(Q):
             for b in range(0, len(q), 12): jobs.append(ex.submit(cells, pages[n], q[b:b + 12], n + 1 if len(pages) > 1 else 0, soon((n + 1, b)), look))
-        return [v for j in jobs for v in j.result()]
+        return [v for n, j in enumerate(jobs) for v in (answers(j.result(), True) if labels and n == 0 else j.result())]
 
 def cells(page, q, n, early, look):
     from verify.client import data_url
@@ -97,6 +108,7 @@ def check_all(pages, labels, early=None, ready=False, note=None, look=None):
     """Several pages: look on each one, keep the best answer for every value. Two pages that both look right but differ go to a person."""
     pages = pages if ready else [prepare(p) for p in pages]
     if not labels: return auto(pages, early, note)
+    if look is None: return answers(check_all(pages, labels, early, True, note, once(ask)), False)
     if len(pages) == 1: return check(pages[0], labels, early, True, look)
     with cf.ThreadPoolExecutor(3) as ex: A = list(ex.map(lambda p: check(p, labels, None, True, look), pages))
     out = []

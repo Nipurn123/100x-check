@@ -8,7 +8,7 @@ Patram reads a paper and nearly always gives an answer, also when the answer is 
 |---|---|
 | **Accepted** | several independent looks at the page agree, so nobody has to check it |
 | **Please check** | something does not fit. It says what, and when the paper holds two possible values it shows both |
-| **Not on this paper** | the value is not there, so nothing is made up |
+| **Left blank** or **Not found** | the value is not there, so nothing is made up |
 
 You type what you want in your own words ("patient phone, balance due, is accident ticked"), or type nothing and it finds the values itself. There are no templates and no training on your kind of paper.
 
@@ -115,7 +115,7 @@ By kind of paper, all 73 we tested:
 
 ## Auto mode
 
-Say nothing and it finds everything by itself: every field, and every row of the main table on each page. Patram copies the table out once, and we only use that copy to know what to ask ("Services rate", "Services amount"). Each cell is then read again and judged like any other value, by the same rules and limits. The name of a row counts as confirmed only if two readings agree, and never in a script other than Latin: those names are shown in red. At most 36 cells per page; long texts inside a table are left out, and it says so.
+Say nothing and it finds everything by itself: every field, and every row of the main table on each page. Patram copies the table out once, and we only use that copy to know what to ask ("Services rate", "Services amount"). A label with nothing filled in is shown as left blank, never as an answer. Each cell is then read again and judged like any other value, by the same rules and limits. The name of a row counts as confirmed only if two readings agree, and never in a script other than Latin: those names are shown in red. At most 36 cells per page; long texts inside a table are left out, and it says so.
 
 A small first test, on 12 papers we invented (`eval/make/make_tables.py`), half of them tilted and blurred: all 177 table cells were found, 171 accepted by itself, 0 wrong. Output: `locked/auto_tables.txt`. These papers are not part of the exam numbers.
 
