@@ -6,9 +6,11 @@
 <body data-root="../" class="p-code"><a class="skip" href="#main">Skip to the page</a>
 <header class="top"><a class="brand" href="../">100X Check</a><nav aria-label="Main"><a href="../how-it-works/">How<span> it works</span></a><a href="../results/">Results</a><a href="../languages/">Languages</a><a href="../data/">Data</a><a href="../try/">Try it</a><a href="../code/" aria-current=page>Code</a></nav></header>
 <main id="main">
-<section class="lead"><h1>Every number can be repeated with one command.</h1><p id="cost"></p><div class="acts"><a class="btn" id="repo" href="https://github.com/Nipurn123/100x-check">Get the code</a><a class="link" href="../report.pdf">Read the 2-page report</a></div></section>
+<section class="lead"><h1>Every number can be repeated with one command.</h1><p id="cost"></p><div class="acts"><a class="btn" href="https://colab.research.google.com/github/Nipurn123/100x-check/blob/main/run_in_colab.ipynb">Run it in Google Colab</a><a class="link" id="repo" href="https://github.com/Nipurn123/100x-check">Get the code</a><a class="link" href="../report.pdf">Read the 2-page report</a></div></section>
 <section id="run"><div class="cols">
-  <div><h2>Check our numbers</h2><p>No special computer. Under a minute.</p><pre><code>pip install numpy pillow rapidfuzz requests
+  <div><h2>Check our numbers</h2><p>No special computer. Easiest: <a class="link" href="https://colab.research.google.com/github/Nipurn123/100x-check/blob/main/run_in_colab.ipynb">open it in Google Colab</a> and press Run all. Or on your own computer, under a minute:</p><pre><code>git clone --depth 1 https://github.com/Nipurn123/100x-check.git
+cd 100x-check
+pip install numpy pillow rapidfuzz requests
 python reproduce.py</code></pre></div>
   <div><h2>Run it on your papers</h2><p>You need Linux, Docker and one NVIDIA graphics card. We used 48 GB.</p><pre><code>pip install -r requirements.txt
 hf auth login

@@ -5,3 +5,4 @@ runs/*.part.jsonl
 
 catboost_info/
 results/__*
+site/demo.mp4
