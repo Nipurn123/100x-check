@@ -62,7 +62,12 @@ def saved():
         if b["values"]: print(f"{n:22}{b['pages']:6} pages{b['values']:7} values   " + "   ".join(f"{m}: {b[m]['accepted']/b['values']:.1%} accepted, {1-b[m]['wrong']/max(b[m]['accepted'],1):.2%} right" for m in check.TRUST["limits"]))
     lo, hi = .30, 1.0; ps = sorted((t["trust"] for t in E if t["status"] != "can't read" and not t["hard"]), reverse=True); curve = []
     for i in range(101): q = ps[min(int(len(E) * (.35 + .62 * i / 100)), len(ps) - 1)]; curve.append([*at(E, q), round(q, 6)])
-    json.dump(dict(modes=M, limits=check.TRUST["limits"], curve=curve), open("results/modes.json", "w"), indent=1)
+    G = {}
+    for t in E: G.setdefault((t["set"], t["id"]), []).append(t)
+    papers = dict(tested=len(G), alone=sum(any(t["v"] is not None and not t["right"] for t in v) for v in G.values()), ours=sum(any(t["status"] == "accept" and not t["right"] for t in v) for v in G.values()), untouched=sum(all(t["status"] == "accept" for t in v) for v in G.values()))
+    print(f"\nCounted by paper: {papers['tested']:,} papers. With at least one wrong answer nobody was warned about: Patram alone {papers['alone']}, 100X Check {papers['ours']}. No person needed at all: {papers['untouched']}.")
+    print(f"Counted by value: {len(E):,} values. Wrong ones let in: Patram alone {M['all']['alone_wrong']}, 100X Check {M['all']['careful']['wrong']}.")
+    json.dump(dict(papers=papers, modes=M, limits=check.TRUST["limits"], curve=curve), open("results/modes.json", "w"), indent=1)
     K = sorted((dict(kind=n, **{**k, "pages": len(k["pages"])}) for n, k in K.items()), key=lambda k: -k["accepted"] / k["values"])
     D = []          # the same 40 receipts, whole and damaged
     if "exam/receipts" in R:

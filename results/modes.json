@@ -1,4 +1,10 @@
 {
+ "papers": {
+  "tested": 2166,
+  "alone": 679,
+  "ours": 84,
+  "untouched": 848
+ },
  "modes": {
   "all": {
    "pages": 2166,

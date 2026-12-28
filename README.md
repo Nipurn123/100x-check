@@ -18,7 +18,15 @@ You type what you want in your own words ("patient phone, balance due, is accide
 
 ## Results
 
-The same 11,690 values, five ways to decide what to accept. Patram does the reading in all five.
+We tested 2,166 papers of 73 kinds.
+
+| | Patram alone | with 100X Check |
+|---|---|---|
+| **papers with a wrong answer nobody was warned about** | **679**, about 1 in 3 | **84**, about 1 in 26 |
+
+On 848 papers nobody had to look at anything. On the rest, a person checks only the doubtful answers.
+
+Counted answer by answer: the same 11,690 values, five ways to decide what to accept. Patram does the reading in all five.
 
 | way to decide | accepted | wrong answers let in | right when accepted |
 |---|---|---|---|

@@ -29,7 +29,7 @@ const bill = (e => ({ ...e, values: e.values.filter(v => !v.cell) }))(D.examples
 bill.values.forEach(v => { const li = el("li"), b = el("button"); b.type = "button"; b.append(el("span", "", v.field), el("b", "", v.value)); b.onclick = () => v === wrong ? reveal() : (b.classList.add("was"), $("ask").textContent = `${v.field} is right. Look again.`); if (v === wrong) b.id = "bad"; li.append(b); $("answers").append(li) });
 function reveal() { const near = !photo.classList.contains("near"); photo.classList.toggle("near", near); $("bad").classList.add("hit"); $("ask").innerHTML = ""; $("ask").append(el("b", "", `The paper says ${wrong.choose[1].value.split(" ")[0]}. The AI said ${wrong.value.split(" ")[0]}.`), " One letter, and a hospital bill belongs to somebody else."); $("show").textContent = near ? "Show the whole paper" : "Show me again" }
 $("show").onclick = reveal;
-$("aloneline").textContent = `In our tests it was wrong ${D.alone.wrong} times, and never once said so.`;
+$("aloneline").textContent = `In our tests it got something wrong on ${nf(D.papers.alone)} of ${nf(D.papers.tested)} papers, and never once said so.`;
 }
 
 if ($("looks")) {
@@ -64,10 +64,10 @@ D.kinds.forEach((k, n) => { const li = el("li"), b = el("button"), i = el("i"), 
 }
 
 if ($("dots")) {
-/* 6. every value is a dot */
-const N = D.total.values, OKN = D.total.accepted, LET = D.total.wrong, BAD = D.alone.wrong, cv = $("dots"), cx = cv.getContext("2d"); let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+/* 6. every paper is a dot */
+const N = D.papers.tested, BAD = D.papers.alone, LET = D.papers.ours, OKN = N - BAD + LET, cv = $("dots"), cx = cv.getContext("2d"); let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
 const order = [...Array(N).keys()]; for (let i = N - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1));[order[i], order[j]] = [order[j], order[i]] }
-/* the first OKN are accepted and hold LET mistakes, the rest go to a person and hold the other mistakes */
+/* red: papers with a wrong answer nobody was warned about. LET of them stay, on the others the mistake is caught: they move to the side */
 const let_ = new Set(); while (let_.size < LET) let_.add(Math.floor(rnd() * OKN)); const isBad = i => i < OKN ? let_.has(i) : (i - OKN) < BAD - LET, bad = order.map((_, i) => isBad(i));
 plan = () => {
   const w = cv.clientWidth, h = cv.clientHeight, r = Math.min(devicePixelRatio || 1, 2); cv.width = w * r; cv.height = h * r; cx.setTransform(r, 0, 0, r, 0, 0);
@@ -78,11 +78,11 @@ plan = () => {
 dots = p => {
   if (!P) plan(); const red = part(p, .2, .34), mv = ease(part(p, .54, .82)), w = cv.clientWidth, h = cv.clientHeight; cx.clearRect(0, 0, w, h);
   for (const d of P) { if (d.bad) continue; const x = mix(d.a[0], d.b[0], mv), y = mix(d.a[1], d.b[1], mv), k = mix(d.a[2], d.b[2], mv) * .56; cx.fillStyle = d.tray ? `rgba(${mix(140, 176, mv)},${mix(178, 160, mv)},${mix(160, 255, mv)},${mix(.75, .85, mv)})` : "rgba(140,178,160,.75)"; cx.fillRect(x - k / 2, y - k / 2, k, k) }
-  for (const d of P) { if (!d.bad) continue; const x = mix(d.a[0], d.b[0], mv), y = mix(d.a[1], d.b[1], mv), k = mix(d.a[2], d.b[2], mv) * mix(.56, 1.02, red); cx.fillStyle = `rgba(${mix(140, 255, red)},${mix(178, 92, red)},${mix(160, 78, red)},${mix(.75, 1, red)})`; cx.fillRect(x - k / 2, y - k / 2, k, k) }
-  if (mv > .9) { cx.globalAlpha = (mv - .9) * 10; cx.fillStyle = "#fff"; cx.font = `650 ${P.s ? 15 : 18}px Anek, sans-serif`; cx.textAlign = "left"; cx.fillText(`Accepted: ${nf(OKN)}`, P.big[0], P.big[1] - 14); cx.fillText(P.s ? `To a person: ${nf(N - OKN)}` : `To a person: ${nf(N - OKN)}`, P.tray[0], P.tray[1] - 14); cx.globalAlpha = 1 }
+  for (const d of P) { if (!d.bad) continue; const x = mix(d.a[0], d.b[0], mv), y = mix(d.a[1], d.b[1], mv), t = d.tray ? mv : 0, k = mix(d.a[2], d.b[2], mv) * mix(mix(.56, 1.02, red), .6, t); cx.fillStyle = `rgba(${mix(mix(140, 255, red), 176, t)},${mix(mix(178, 92, red), 160, t)},${mix(mix(160, 78, red), 255, t)},${mix(.75, 1, red)})`; cx.fillRect(x - k / 2, y - k / 2, k, k) }
+  if (mv > .9) { cx.globalAlpha = (mv - .9) * 10; cx.fillStyle = "#fff"; cx.font = `650 ${P.s ? 15 : 18}px Anek, sans-serif`; cx.textAlign = "left"; cx.fillText(`Wrong and not noticed: ${nf(LET)}`, P.big[0], P.big[1] - 14); cx.fillText(`Mistake caught: ${nf(N - OKN)}`, P.tray[0], P.tray[1] - 14); cx.globalAlpha = 1 }
   const n = p < .17 ? 0 : p < .56 ? 1 : 2; document.querySelectorAll(".step").forEach((s, i) => s.classList.toggle("on", i === n))
 }
-$("n0").textContent = `We tested ${nf(N)} values.`; $("n1").textContent = `${BAD} of the AI's answers were wrong.`; $("n2").textContent = `${LET} are left.`; $("n2p").textContent = `100X Check accepted ${pc(OKN, N)} of 100 values by itself, and ${(100 - 100 * LET / OKN).toFixed(1)}% of those are right. The other ${BAD - LET} mistakes went to a person, with the reason.`;
+$("n0").textContent = `We tested ${nf(N)} papers.`; $("n1").textContent = `${nf(BAD)} had a wrong answer.`; $("n1p").textContent = `That is about 1 paper in ${Math.round(N / BAD)} if you trust the AI alone. It does not tell you which.`; $("n2").textContent = `${LET} are left.`; $("n2p").textContent = `About 1 paper in ${Math.round(N / LET)}. On the other ${nf(BAD - LET)}, 100X Check caught the mistake and asked a person. On ${nf(D.papers.untouched)} papers nobody had to look at anything. On the rest, a person checks only the doubtful answers.`;
 }
 
 if ($("ruin")) {
@@ -170,7 +170,7 @@ Object.entries(D.ways).forEach(([n, v]) => { const li = el("li", n === "100X Che
 if ($("cost")) $("cost").textContent = `The AI's answers are saved in the project, so you can score them again without asking it. Checking 1,000 pages of your own costs about $${D.speed.per_1000_pages.toFixed(2)} on one rented graphics card.`;
 
 /* the small wall on the home page */
-if ($("mini")) { D.kinds.forEach((k, n) => { const li = el("li"), i = el("i"); i.style.setProperty("--h", pc(k.accepted, k.values)); i.style.setProperty("--n", n); li.append(i); $("mini").append(li) }); $("line").textContent = `${nf(D.total.values)} values tested. ${pc(D.total.accepted, D.total.values)} of 100 accepted without a person, and ${(100 - 100 * D.total.wrong / D.total.accepted).toFixed(1)}% of those are right.` }
+if ($("mini")) { D.kinds.forEach((k, n) => { const li = el("li"), i = el("i"); i.style.setProperty("--h", pc(k.accepted, k.values)); i.style.setProperty("--n", n); li.append(i); $("mini").append(li) }); $("line").textContent = `${nf(D.papers.tested)} papers tested. With Patram alone, ${nf(D.papers.alone)} had a mistake nobody was warned about. With our check, ${D.papers.ours}.` }
 
 /* before and after */
 if ($("slide")) { const b = $("slide"), r = b.querySelector("input"), set = () => b.style.setProperty("--cut", r.value + "%"); r.oninput = set; set() }
