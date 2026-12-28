@@ -1,0 +1,5666 @@
+[
+{
+"id": 0,
+"img": "data/v6/real/us_7fd7abc2_8c14_084d_9b88_90cd36080bbf_pdf.png",
+"look": "a035378a9f9bd57be996dfe15f5ae35a",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "KTBC NW Communications of Austin, Inc.",
+"advertiser": "Laurie Eiserloh (D) Travis Co Attorney",
+"product": "02/2020",
+"contract_num": "951202",
+"flight_to": "03/01/20",
+"flight_from": "02/19/20"
+}
+},
+{
+"id": 1,
+"img": "data/v6/real/us_8eebcc5e_a538_f615_29ad_011cbc0bcfac_pdf.png",
+"look": "2994ec1e71437c063451bef3b46c9662",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WSOC-TV WSOC Television, Inc.",
+"product": "VOTE VETS ACTION FUN",
+"advertiser": "ISS/Vote Vets-A",
+"flight_from": "01/14/20",
+"flight_to": "01/27/20",
+"gross_amount": "$38,300.00",
+"contract_num": "647868"
+}
+},
+{
+"id": 2,
+"img": "data/v6/real/us_d02b547f_6489_aaa4_57e1_f01e245c6c0c_pdf.png",
+"look": "9e54241cc42f36547d3caf4ac4e93721",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "KLAS",
+"contract_num": "2478034",
+"advertiser": "POL/Congressional Leadership Fund PAC",
+"flight_to": "10/13/20",
+"flight_from": "10/07/20",
+"product": "NV-03"
+}
+},
+{
+"id": 3,
+"img": "data/v6/real/us_d2bbcfb2_5161_3095_6498_ee67f5346032_pdf.png",
+"look": "da3845136666cfc5341f82028cd88132",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WAOE-TV",
+"advertiser": "Biden for President (33138)",
+"agency": "Media Buying & Analytics (5286)",
+"contract_num": "569080",
+"gross_amount": "$355.00"
+}
+},
+{
+"id": 4,
+"img": "data/v6/real/us_2c14e0a4_a6bb_6ee5_e0a5_3c34e0ec55c7_pdf.png",
+"look": "19468c92031417907f976f7faf87848d",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"advertiser": "Pete Buttigieg for President-D (132717)",
+"property": "REMIT TO Sinclair Broadcast Gro c/o KBTV",
+"agency": "AKPD Message & Media (6417)",
+"contract_num": "4257797",
+"product": "POLITICAL CANDIDATE (ns) (1186)"
+}
+},
+{
+"id": 5,
+"img": "data/v6/real/us_988878c1_0908_63f0_8dcd_71381dcafecb_pdf.png",
+"look": "892a5fda4b47e6c2aaa9e3d101eb9d07",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "1019677",
+"product": "PICKERING 4 SUPREME",
+"property": "KVVU TV",
+"agency": "Strategic Media Services",
+"advertiser": "Pickering For Supreme Court",
+"gross_amount": "$3,675.00"
+}
+},
+{
+"id": 6,
+"img": "data/v6/real/us_a5a37afc_bbf5_db26_bd19_a71fee1ae67a_pdf.png",
+"look": "6fd1c74238b68e14debc476e1336a451",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "575750",
+"flight_from": "05/06/",
+"flight_to": "/12/20",
+"advertiser": "Tiffany for Wisconsin Inc (33722)",
+"property": "WAOW-WYOW Television Inc",
+"gross_amount": "$15,205.00",
+"agency": "FlexPoint Media Inc --EDI (5042)",
+"product": "Political - US House (1096)"
+}
+},
+{
+"id": 7,
+"img": "data/v6/real/us_140399dc_04b7_29f1_3ddc_41bf44438af1_pdf.png",
+"look": "12edffe235233168a8511fe3c3a26a6d",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WFXG-TV",
+"contract_num": "116087",
+"product": "1290/1304/8579",
+"flight_from": "04/28/20",
+"flight_to": "05/04/20",
+"advertiser": "POL/J Ossoff/D/Sen/GA"
+}
+},
+{
+"id": 8,
+"img": "data/v6/real/us_807d738e_4777_307a_7ec5_89eceb18a16e_pdf.png",
+"look": "b533c33013cfa1d57befec4061e0cc8e",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "KRNV",
+"contract_num": "1395161",
+"flight_to": "05/12/20",
+"flight_from": "05/06/20",
+"advertiser": "Re-Elect Kristina Pickering for Supreme Court",
+"product": "PICKERING ST SUP CRT"
+}
+},
+{
+"id": 9,
+"img": "data/v6/real/us_7ea9c6a3_c6de_fff7_2678_746749396bac_pdf.png",
+"look": "8bc8344774ed06fb805d598a627f012e",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "REMIT TO Sinclair Broadcast c/o WJAC",
+"advertiser": "Commonwealth Leaders Fund (136435)",
+"agency": "Universal Media (1542)",
+"contract_num": "4364373",
+"product": "POLITICAL ISSUE (ns) (1187)",
+"gross_amount": "$3,000.00"
+}
+},
+{
+"id": 10,
+"img": "data/v6/real/us_97411d42_6513_8a5b_9d02_8f9bd272d430_pdf.png",
+"look": "0c5c5819c8778bdea7837ee4d9bc6e2e",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "4371548",
+"advertiser": "Mike Cooney For Governor-D (136359)",
+"property": "KECI+KCFW Combo KECI+",
+"gross_amount": "$4,110.00",
+"agency": "Screen Strategies Media (15161)",
+"product": "POLITICAL CANDIDATE (ns) (1186)",
+"flight_from": "05/17/",
+"flight_to": "/26/20"
+}
+},
+{
+"id": 11,
+"img": "data/v6/real/us_e1a17837_6866_9e53_d352_f014aef15468_pdf.png",
+"look": "4b3cadc9ed7bfe23181be1febbbc093b",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WTVD",
+"contract_num": "271093",
+"advertiser": "CAL FOR NC",
+"flight_from": "01/28/20",
+"flight_to": "02/03/20",
+"product": "CAL CUNNINGHAM FOR US SENATE"
+}
+},
+{
+"id": 12,
+"img": "data/v6/real/us_8b687291_2dfb_fcd3_d827_7f36e3e89ef3_pdf.png",
+"look": "5b7dd7c8b0e08925d9176117db1a6a12",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WFLD",
+"advertiser": "Warren for President",
+"product": "Warren for President",
+"contract_num": "953959",
+"flight_to": "03/04/20",
+"flight_from": "02/29/20"
+}
+},
+{
+"id": 13,
+"img": "data/v6/real/us_f93c922a_7435_fd8f_7b85_a943e5cd0f84_pdf.png",
+"look": "85561e7002d69754be2e72210b136305",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "1394203",
+"product": "PICKERING ST SUP CRT",
+"property": "KRNV",
+"flight_to": "05/05/20",
+"flight_from": "04/29/20",
+"agency": "Strategic Media Services",
+"advertiser": "Re-Elect Kristina Pickering for Supren",
+"gross_amount": "$2,650.00"
+}
+},
+{
+"id": 14,
+"img": "data/v6/real/us_673c18b9_1a12_c5d3_d108_1e2d142225fd_pdf.png",
+"look": "27b2c5f0cc918e61bdea7016130e0156",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "ESEE/Erie, PA CW",
+"contract_num": "48347",
+"advertiser": "America First Action Inc",
+"flight_to": "04/30/20",
+"flight_from": "04/24/20",
+"product": "ORDR",
+"gross_amount": "$50.00"
+}
+},
+{
+"id": 15,
+"img": "data/v6/real/us_459720_dccc_1009_1015_35847_ord_13498313351402___pdf_pdf.png",
+"look": "e89b0c3906d16de69a252f12d4f3c6c0",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "35847",
+"product": "Issue",
+"property": "KLAS",
+"flight_to": "10/15/12",
+"flight_from": "10/09/12",
+"agency": "Great American Media",
+"advertiser": "DCCC",
+"gross_amount": "$36,850.00"
+}
+},
+{
+"id": 16,
+"img": "data/v6/real/us_145ad2fb_8a59_b4e6_9f6d_96c2278171aa_pdf.png",
+"look": "1af563be8186ec9c8355f16be6eb1538",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "691352",
+"product": "BROADCAST",
+"property": "KXLF",
+"flight_to": "04/12/20",
+"flight_from": "03/30/20",
+"agency": "Medium Buying LLC",
+"advertiser": "Gianforte /Republican/ Governor",
+"gross_amount": "$2,545.00"
+}
+},
+{
+"id": 17,
+"img": "data/v6/real/us_f0ac2763_7695_c840_ffee_41527b35691f_pdf.png",
+"look": "1d74cc71c2c352e29b2ce48171de0220",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WPSG-TV",
+"contract_num": "272464",
+"advertiser": "Mike Bloomberg 2020",
+"flight_to": "01/24/20",
+"flight_from": "01/18/20",
+"product": "D/PRESIDENT",
+"gross_amount": "$8,700.00"
+}
+},
+{
+"id": 18,
+"img": "data/v6/real/us_32558026_b8c1_ffac_fab2_998ccf8e3774_pdf.png",
+"look": "6240199420719ab85098d5319aeeccfb",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "KPAX",
+"contract_num": "699124",
+"advertiser": "Graybill/Democrat//Attorney General",
+"flight_from": "05/01/20",
+"flight_to": "05/04/20",
+"product": "58"
+}
+},
+{
+"id": 19,
+"img": "data/v6/real/us_aba15a10_e978_222a_a949_c1b6b3647b18_pdf.png",
+"look": "47b01231e68be2abfe3d2572f959aaf0",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WJZY",
+"contract_num": "955185",
+"advertiser": "Pete for America",
+"flight_to": "03/15/20",
+"flight_from": "03/02/20",
+"product": "Candidate",
+"gross_amount": "$1,350.00"
+}
+},
+{
+"id": 20,
+"img": "data/v6/real/us_ac82f3eb_16ea_76db_34da_da4f0c170d4c_pdf.png",
+"look": "f77e7aad2374390f374d0e8b7c8b3bd6",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WBTV",
+"contract_num": "1642083",
+"advertiser": "One Nation",
+"product": "North Carolina"
+}
+},
+{
+"id": 21,
+"img": "data/v6/real/us_9736d40e_73d7_121f_db69_3cdab0bba2ae_pdf.png",
+"look": "09051166c747be867febe903b68f199c",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"advertiser": "Jim Justice for West Virginia Gove(133949)",
+"property": "REMIT TO Sinclair Broadcast c/o WVAH",
+"agency": "FP1 Strategies LLC (19867)",
+"contract_num": "4294974",
+"product": "POLITICAL CANDIDATE (ns) (1186)",
+"gross_amount": "$690.00"
+}
+},
+{
+"id": 22,
+"img": "data/v6/real/us_3f02d9ab_fa22_b922_1410_e74010c0b97e_pdf.png",
+"look": "8103e6187a05a28730450e17f3600bd0",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WBAL-TV11",
+"contract_num": "1964957",
+"advertiser": "Vignarajah/D/Mayor",
+"flight_from": "12/26/19",
+"flight_to": "01/03/20",
+"product": "Mayoral",
+"gross_amount": "$1,750.00"
+}
+},
+{
+"id": 23,
+"img": "data/v6/real/us_eabf486e_2ff6_c060_68b7_fcf5363bde66_pdf.png",
+"look": "7bc4dd74f256769776e143408c79f1e4",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"advertiser": "Steve Daines for Montana-R (135449)",
+"property": "REMIT TO Sinclair Broadcast c/o KECI",
+"agency": "FP1 Strategies LLC (19867)",
+"contract_num": "4337467",
+"product": "POLITICAL CANDIDATE (ns) (1186)"
+}
+},
+{
+"id": 24,
+"img": "data/v6/real/us_ee234d1a_3dcb_094c_ae17_582e68fa9b1d_pdf.png",
+"look": "2687b9aa71eaafe67be7f401145a72be",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WWJ-TV",
+"contract_num": "295066",
+"advertiser": "Congressional Leadership Fund",
+"flight_to": "10/06/20",
+"flight_from": "09/30/20",
+"product": "ISSUE/HOUSE MI",
+"gross_amount": "$32,150.00"
+}
+},
+{
+"id": 25,
+"img": "data/v6/real/us_9294d8b3_ad2a_b2ae_245d_417533ab01ce_pdf.png",
+"look": "63a319248715411b8fe9de8691c5fb28",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "386096",
+"product": "TRICIA ZUNKER CON",
+"property": "KSTP-TV, LLC and KSAX-1 -",
+"flight_from": "05/08/20",
+"flight_to": "05/12/20",
+"agency": "Beacon Media",
+"advertiser": "Tricia Zunker for Wisconsin",
+"gross_amount": "$15,070.00"
+}
+},
+{
+"id": 26,
+"img": "data/v6/real/us_e3f3dba6_3b9c_1e3a_ef12_d240405f1034_pdf.png",
+"look": "90f255f09dd6076cf5ea6dd253416aa2",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "KFTU",
+"contract_num": "100809",
+"advertiser": "Mike Bloomberg 2020",
+"product": "BLOOMBERG PRESIDENT",
+"gross_amount": "$60.00"
+}
+},
+{
+"id": 27,
+"img": "data/v6/real/us_ee19ec76_3531_254f_c21f_869b6cf0916c_pdf.png",
+"look": "85d07b398a2afe886a59eb023c455b61",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "2385643",
+"product": "TV",
+"property": "Grand Rapids WXSP",
+"flight_to": "06/15/20",
+"flight_from": "06/09/20",
+"agency": "Targeted Platform Media",
+"advertiser": "POL/Priorities USA Action PAC",
+"gross_amount": "$80.00"
+}
+},
+{
+"id": 28,
+"img": "data/v6/real/us_31d901d6_b4d4_0c95_744d_a8ad65b66f1c_pdf.png",
+"look": "b1e66cd4557c94d498f353a8d28c002f",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"advertiser": "David Wahlberg for 167th District (135075)",
+"property": "REMIT TO Sinclair Broadcast c/o KEYE",
+"agency": "Y Strategy (18851)",
+"contract_num": "4248597",
+"product": "POLITICAL CANDIDATE (ns) (1186)",
+"gross_amount": "$5,430.00"
+}
+},
+{
+"id": 29,
+"img": "data/v6/real/us_5a48de71_e900_458b_cb53_7302cbfa2d71_pdf.png",
+"look": "8891eefb6d808f7bd787c7cad3c84a61",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "26824876",
+"flight_to": "3/24/20",
+"flight_from": "3/9/20",
+"agency": "National Ad Placement",
+"gross_amount": "$12,800.00",
+"advertiser": "Security Is Strength PAC",
+"product": "TV",
+"property": "WBTW"
+}
+},
+{
+"id": 30,
+"img": "data/v6/real/us_b4d7c406_9a32_d168_fa83_92032193b11f_pdf.png",
+"look": "d99b1bdd70197861716ad004d250cf65",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "26905027",
+"flight_from": "4/18/20",
+"flight_to": "5/4/20",
+"advertiser": "Beth Parlato for Congress - NY CD-27",
+"agency": "STRATEGIC MEDIA PLACEMENT",
+"product": "TV"
+}
+},
+{
+"id": 31,
+"img": "data/v6/real/us_5faa4188_b86a_8b49_1f8f_06be593f53ff_pdf.png",
+"look": "3f5a0a776c8bc001c86c97a7a628b6ca",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "KUCW",
+"advertiser": "POL/Michael Bloomberg/President/US/D",
+"product": "MIKE BLOOMBERG 2020",
+"contract_num": "2363218",
+"flight_to": "03/29/20",
+"flight_from": "12/30/19"
+}
+},
+{
+"id": 32,
+"img": "data/v6/real/us_4956f339_5a45_9929_25b4_31552572480c_pdf.png",
+"look": "786155ef972d0e5970680de892afe700",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WOI",
+"contract_num": "2001478",
+"advertiser": "POL/Theresa Greenfield / D / US Senate / IA",
+"flight_from": "05/26/20",
+"flight_to": "06/01/20",
+"product": "candidate"
+}
+},
+{
+"id": 33,
+"img": "data/v6/real/us_a8aaf9d5_22d3_eb99_08db_5145501e79f6_pdf.png",
+"look": "3421d3e6591772c2d4230d3603cfc6c0",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WWJ-TV",
+"contract_num": "278359",
+"advertiser": "House Majority Forward/League of Conservat",
+"flight_from": "02/19/20",
+"flight_to": "02/25/20",
+"product": "ISSUE",
+"gross_amount": "$14,150.00"
+}
+},
+{
+"id": 34,
+"img": "data/v6/real/us_5038f757_c52c_49b0_43ba_23f6d1969ebb_pdf.png",
+"look": "cc231efe963854fda9293c9638a92cbb",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "KOB",
+"contract_num": "386085",
+"flight_from": "05/07/20",
+"flight_to": "05/20/20",
+"advertiser": "Herrell For Congress",
+"product": "HERRELL 4 CONGRESS"
+}
+},
+{
+"id": 35,
+"img": "data/v6/real/us_2eb5eaa6_3f56_cb68_b3c8_76abab26dc0c_pdf.png",
+"look": "18c62ac7a940edb2d8e00d6102f5286d",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "2534652",
+"product": "AB PAC",
+"property": "Grand Rapids WOTV",
+"flight_from": "06/16/20",
+"flight_to": "06/22/20",
+"agency": "Amplify Media",
+"advertiser": "POL/AB Foundation PAC",
+"gross_amount": "$190.00"
+}
+},
+{
+"id": 36,
+"img": "data/v6/real/us_846c24ed_6b15_6ff6_4141_084c96f79a0c_pdf.png",
+"look": "cab504fc2085eb600c41efaddafb926c",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"advertiser": "Mike Bloomberg 2020 Inc-D (133903)",
+"property": "REMIT TO Sinclair Broadcast c/o WRLH",
+"agency": "Assembly (16037)",
+"contract_num": "4216603",
+"product": "POLITICAL CANDIDATE (ns) (1186)",
+"gross_amount": "$255.00"
+}
+},
+{
+"id": 37,
+"img": "data/v6/real/us_14a2e049_7baa_8dbb_eea2_3a97eee4ee42_pdf.png",
+"look": "c2175153184d71825d45820b4976bc88",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "Sinclair Broadcast Group Inc C/O WICS",
+"advertiser": "Fight Back Fund (116834)",
+"flight_from": "3/30/2020",
+"flight_to": "4/5/2020",
+"product": "POLITICAL ISSUE (ns) (1187)",
+"contract_num": "4314445",
+"gross_amount": "$2,000.00",
+"agency": "Adelstein & Associates (17775)"
+}
+},
+{
+"id": 38,
+"img": "data/v6/real/us_e46e25b4_e2c7_83dd_cc00_c8df361039c8_pdf.png",
+"look": "3d39e9aa3efb317e0ff88773b9d13b85",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WISN",
+"flight_to": "04/07/20",
+"flight_from": "03/23/20",
+"advertiser": "Gabler/NP/Judge",
+"product": "Spring Election 2020",
+"contract_num": "1991389"
+}
+},
+{
+"id": 39,
+"img": "data/v6/real/us_c55fb5ec_8d44_80b4_a4cf_c8b888e60708_pdf.png",
+"look": "8911b0e24852feeb0be04306a415cdb2",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "26802632",
+"flight_from": "4/7/20",
+"flight_to": "4/13/20",
+"advertiser": "Priorities Usa Action",
+"gross_amount": "$50.00",
+"agency": "TARGETED PLATFORM MEDIA",
+"product": "TV"
+}
+},
+{
+"id": 40,
+"img": "data/v6/real/us_6d295fec_673c_3a90_874d_e9ff734a32f9_pdf.png",
+"look": "58c94ffb47b38c17738aed1085c0975f",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "4254653",
+"flight_to": "/02/20",
+"flight_from": "02/24/20-03",
+"advertiser": "Mike Bloomberg 2020 Inc-D (133903)",
+"property": "WYDO",
+"gross_amount": "$640.00",
+"agency": "Assembly (16037)",
+"product": "POLITICAL CANDIDATE (ns) (1186)"
+}
+},
+{
+"id": 41,
+"img": "data/v6/real/us_3446ada9_ed5c_86a8_f237_190be5851005_pdf.png",
+"look": "9d1c764a4624545163fc1101766f62d4",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "4267193",
+"advertiser": "Bernie Sanders for President-D (106300)",
+"property": "WTCN",
+"agency": "BlueWest Media (16865)",
+"product": "POLITICAL CANDIDATE (ns) (1186)",
+"flight_from": "03/04/",
+"flight_to": "/09/20",
+"gross_amount": "$145.00"
+}
+},
+{
+"id": 42,
+"img": "data/v6/real/us_8fec900f_0137_df69_2f94_ee6b8d5dc53f_pdf.png",
+"look": "8f80607e42a55d0eb9e32ba23db60588",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WYCW",
+"advertiser": "POL/Persist PAC",
+"product": "Persist Pac for TV",
+"contract_num": "2389711",
+"flight_to": "03/01/20",
+"flight_from": "02/17/20",
+"gross_amount": "$915.00"
+}
+},
+{
+"id": 43,
+"img": "data/v6/real/us_0372fe64_8552_92cc_f727_b6e5327e402d_pdf.png",
+"look": "a3b28db8fda804f9f558e1210ab1faff",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "1528945",
+"advertiser": "Cody Johnson",
+"flight_from": "02/19/20",
+"flight_to": "03/03/20",
+"product": "State Rep TX District 59",
+"property": "KWTX"
+}
+},
+{
+"id": 44,
+"img": "data/v6/real/us_5691cccd_228d_fab4_6d9b_bbf8df92a94a_pdf.png",
+"look": "a2a3cc6df8d01aee01ab9be5d87968ad",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "26802736",
+"flight_to": "5/25/20",
+"flight_from": "5/19/20",
+"agency": "TARGETED PLATFORM MEDIA",
+"gross_amount": "$22,820.00",
+"advertiser": "Priorities Usa Action",
+"product": "TV",
+"property": "WHP"
+}
+},
+{
+"id": 45,
+"img": "data/v6/real/us_f9460897_c89e_19af_0ad6_0936b99cec8b_pdf.png",
+"look": "63bb0dfb2758fd9128977e43f0ed1f64",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WSOC-TV",
+"contract_num": "663906",
+"product": "SANDERS 4 PRESIDENT",
+"flight_to": "03/03/20",
+"flight_from": "02/26/20",
+"advertiser": "POL/Bernie Sanders/D/Pres-A",
+"gross_amount": "$111,940.00"
+}
+},
+{
+"id": 46,
+"img": "data/v6/real/us_4b51f8a4_f183_3fc3_bc51_09081f047313_pdf.png",
+"look": "a0e90bcc2bdd50878e59a3bbc3a0b59a",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WJRT",
+"contract_num": "1475302",
+"advertiser": "Mike Bloomberg 2020, Inc",
+"product": "MIKE BLOOMBERG 2020 INC",
+"flight_from": "12/30/19",
+"flight_to": "01/12/20"
+}
+},
+{
+"id": 47,
+"img": "data/v6/real/us_fff6e43d_7dfc_1f3b_c980_34200cf9aa11_pdf.png",
+"look": "a5d3034343d3933fdeda0670b2f024d3",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WJRT",
+"contract_num": "1546995",
+"advertiser": "Unite the Country",
+"flight_to": "03/10/20",
+"flight_from": "03/06/20",
+"product": "TV"
+}
+},
+{
+"id": 48,
+"img": "data/v6/real/us_738d52f6_4cf4_3ec1_6990_1c675e100eb0_pdf.png",
+"look": "a4d5a578f67843a4a6a386a094ab0875",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"advertiser": "Richard Neely for WV Supreme Court(1365!",
+"property": "REMIT TO Sinclair Broadcast c/o WVAH",
+"agency": "Canal Partners Media (15500)",
+"contract_num": "4379925",
+"product": "POLITICAL CANDIDATE (ns) (1186)"
+}
+},
+{
+"id": 49,
+"img": "data/v6/real/us_e5e2f343_d307_1207_8671_f023d09b21ae_pdf.png",
+"look": "bdcd54a24dafda56ef6bfd5fe837be38",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"contract_num": "26804224",
+"flight_from": "2/19/20",
+"flight_to": "2/23/20",
+"agency": "STRATEGIC MEDIA PLACEMENT",
+"gross_amount": "$32,200.00",
+"advertiser": "Committee to Defend the President"
+}
+},
+{
+"id": 50,
+"img": "data/v6/real/us_71635959_6135_f2ce_6ba5_a32a8ab355b1_pdf.png",
+"look": "236ab8a8bca84959173528989fca1e5c",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WTNZ-TV",
+"advertiser": "POL/D Harshbarger/R/Congress/TN",
+"product": "2020 PRIMARY ELECTIO",
+"contract_num": "116419",
+"flight_from": "05/07/20",
+"flight_to": "05/13/20"
+}
+},
+{
+"id": 51,
+"img": "data/v6/real/us_9970b554_71bb_a62b_821f_b866dc8ddc5c_pdf.png",
+"look": "c2b22cb7f41228599c5037003d31954a",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"advertiser": "TOM STEYER 2020 (4913)",
+"property": "WLVI-TV",
+"agency": "Buying Time (1408)",
+"contract_num": "100867",
+"product": "POLITICAL CANDIDATE (1051)",
+"gross_amount": "$5,910.00"
+}
+},
+{
+"id": 52,
+"img": "data/v6/real/us_0db5afce_e124_0f84_1d56_b463acc46d15_pdf.png",
+"look": "ba721cbfac1161aa2c110c56040bf5d3",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WWJ-TV",
+"contract_num": "299042",
+"advertiser": "Future Forward USA PAC",
+"flight_to": "10/19/20",
+"flight_from": "10/13/20",
+"product": "Issue"
+}
+},
+{
+"id": 53,
+"img": "data/v6/real/us_1e4a18d4_65c8_f8fb_1baa_b01ac4fe5d30_pdf.png",
+"look": "d31e25d60525a5c5e30f5f666a81566a",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "KWCH",
+"contract_num": "1612547",
+"flight_from": "04/29/20",
+"flight_to": "05/05/20",
+"advertiser": "Kansas for Marshall",
+"product": "Candidate"
+}
+},
+{
+"id": 54,
+"img": "data/v6/real/us_4eedb947_852a_9a8c_55b7_37b95dc1d3f2_pdf.png",
+"look": "c3c91c8ed40687d9eca9956ad9247df0",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "26790171",
+"flight_from": "2/17/20",
+"property": "KTAB",
+"flight_to": "2/23/20",
+"agency": "DAVIS LENZ MEDIA",
+"gross_amount": "$5,135.00",
+"advertiser": "Jon Francis Campaign",
+"product": "POLITICAL"
+}
+},
+{
+"id": 55,
+"img": "data/v6/real/us_4bc777de_660f_1eaf_1153_3f70eef05da5_pdf.png",
+"look": "e63e59caa4b756dcdb2a38c1bccc36b9",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "554532",
+"flight_to": "/24/19",
+"flight_from": "11/12/",
+"property": "KWWL Television Inc",
+"advertiser": "Bernie 2020 Inc (33287)",
+"gross_amount": "$39,600.00",
+"agency": "BlueWest Media --EDI (4500)",
+"product": "Political President (1094)"
+}
+},
+{
+"id": 56,
+"img": "data/v6/real/us_38a1ec3a_18bd_0b73_1155_b6ced503f7a1_pdf.png",
+"look": "0e40b766c47dc37cdd8e3e6e6d29dd15",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"advertiser": "Tom Steyer for President-D (131795)",
+"property": "Sinclair Broadcast",
+"agency": "Buying Time Media (1779)",
+"contract_num": "4250307",
+"product": "POLITICAL CANDIDATE (ns) (1186)"
+}
+},
+{
+"id": 57,
+"img": "data/v6/real/us_a595c1e2_02e6_a157_6778_95fa1347a7d3_pdf.png",
+"look": "b4a78619c6f530892e13e62eda04e892",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WDFX-TV",
+"advertiser": "Pol/J Sessions/R/SEN/AL",
+"product": "SESSIONS FOR SENATE",
+"contract_num": "110257",
+"flight_to": "01/23/20",
+"flight_from": "01/17/20",
+"gross_amount": "$260.00"
+}
+},
+{
+"id": 58,
+"img": "data/v6/real/us_85f267ee_6375_0ab8_d1fb_b41acfd854fa_pdf.png",
+"look": "5f8344326073412d98af10205c809b78",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "1633121",
+"product": "Clarksburg TV",
+"property": "WDTV",
+"agency": "BlueWest Media",
+"advertiser": "SALANGO FOR WEST VIRGINIA",
+"gross_amount": "$3,510.00"
+}
+},
+{
+"id": 59,
+"img": "data/v6/real/us_109d2451_a80d_fdab_9f98_e0bdf2d42895_pdf.png",
+"look": "361c6f7b62cea7f9196371f71ba69f54",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WAGT",
+"contract_num": "1456957",
+"flight_from": "12/24/19",
+"flight_to": "12/30/19",
+"advertiser": "Tom Steyer 2020",
+"product": "Political",
+"gross_amount": "$195.00"
+}
+},
+{
+"id": 60,
+"img": "data/v6/real/us_ffcc85e2_e42e_8b47_d78e_f2a558c07628_pdf.png",
+"look": "c5ec36cc01931e9810ad23b85f89b095",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WBAL-TV11",
+"contract_num": "1975618",
+"advertiser": "Higginbotham/D/Congress",
+"flight_from": "01/28/20",
+"flight_to": "02/04/20",
+"product": "TV"
+}
+},
+{
+"id": 61,
+"img": "data/v6/real/us_852b8871_46ae_cdbe_e049_96619702b3f6_pdf.png",
+"look": "76570f5d4aeee1dbbd9d783d7443e7d2",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "4197219",
+"flight_from": "02/24/20-03",
+"flight_to": "/06/20",
+"property": "KECI+KCFW Combo KECI+KCFWdvertiser",
+"advertiser": "Greg Gianforte for Governor-R (112369)",
+"gross_amount": "$3,215.00",
+"agency": "Medium Buying LLC (17115)",
+"product": "POLITICAL CANDIDATE (ns) (1186)"
+}
+},
+{
+"id": 62,
+"img": "data/v6/real/us_44ce4266_07d0_0602_4c2c_9077117bea05_pdf.png",
+"look": "8fe15674cb6f2a328cd12404c70507fa",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WRGX",
+"contract_num": "1501053",
+"flight_from": "02/10/20",
+"flight_to": "03/08/20",
+"advertiser": "Mary Windom Court of Criminal Appeals",
+"product": "TV"
+}
+},
+{
+"id": 63,
+"img": "data/v6/real/us_090bd765_b37c_722c_5f15_05919a2051e8_pdf.png",
+"look": "91b66919053b23ba499f8d4447ea2d97",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "4382934",
+"flight_from": "05/28/",
+"flight_to": "/03/20",
+"advertiser": "Diana Harshbarger-Congress-R (135459)",
+"property": "WEMT",
+"agency": "Ax Media (18799)",
+"gross_amount": "$1,230.00",
+"product": "POLITICAL CANDIDATE (ns) (1186)"
+}
+},
+{
+"id": 64,
+"img": "data/v6/real/us_61127a46_03cb_b23c_ae5d_8afc1a740eca_pdf.png",
+"look": "da1d1a7bde25817b08200ecd4a4cb404",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WBBM-TV",
+"contract_num": "281263",
+"advertiser": "Mike Bloomberg 2020",
+"flight_to": "03/05/20",
+"flight_from": "03/04/20",
+"product": "D/PRESIDENT",
+"gross_amount": "$5,200.00"
+}
+},
+{
+"id": 65,
+"img": "data/sets/real_usa/065.png",
+"look": "a57813bc02a6d8ba49ae9f7e66e17289",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"agency": "Crossroads Media LLC",
+"flight_from": "08/08/2012",
+"flight_to": "08/14/2012",
+"product": "11 - Crossroads GPS",
+"gross_amount": "$169,800.00"
+}
+},
+{
+"id": 66,
+"img": "data/v6/real/us_1b2e5a3c_abbd_0966_f102_c1b7b1907ec4_pdf.png",
+"look": "b55a33c524268dfd6d329363257c7c34",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "KLAS",
+"advertiser": "POL/Douglas Herndon/Supreme Court/N",
+"product": "Candidate",
+"contract_num": "2493212",
+"flight_from": "04/29/20",
+"flight_to": "05/05/20"
+}
+},
+{
+"id": 67,
+"img": "data/v6/real/us_c8098958_d8af_d994_f5f7_68f3352a367a_pdf.png",
+"look": "3e1765c41d286eca4a6250448795ba0e",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WUNI-TV",
+"contract_num": "9833735",
+"flight_from": "05/26/20",
+"flight_to": "06/01/20",
+"advertiser": "POLI/J KENNEDY/D/SEN/MA",
+"product": "KENNEDY FOR SENATE"
+}
+},
+{
+"id": 68,
+"img": "data/v6/real/us_078b984c_7349_8b2c_eac4_32517a7ac1be_pdf.png",
+"look": "3c9cc9815c3f1734ee4fda9fee20ea97",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"flight_from": "05/19/20",
+"flight_to": "05/25/20",
+"agency": "FP1 Strategies, LLC",
+"product": "Candidate",
+"contract_num": "1629799",
+"advertiser": "Committee to Re-elect Jim Justice (WV) IC-410",
+"property": "WSAZ TV"
+}
+},
+{
+"id": 69,
+"img": "data/v6/real/us_42d9bc09_e82c_c5e9_c59e_117a9618b38e_pdf.png",
+"look": "1d94f828ad89987fef5f4e5fbfad9d05",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "49282",
+"product": "2020 Primary",
+"property": "WICU-DT1",
+"agency": "Friends of Andre Horton",
+"advertiser": "Friends of Andre Horton",
+"gross_amount": "$2,550.00"
+}
+},
+{
+"id": 70,
+"img": "data/v6/real/us_e0f80dc6_ea62_babb_44b7_9b71546f2618_pdf.png",
+"look": "92e7b15f00c75f1678d3fc00adcb2a29",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WAFF",
+"contract_num": "1545738",
+"flight_from": "03/03/20",
+"flight_to": "03/16/20",
+"advertiser": "Tuberville for Senate Inc",
+"product": "2020 Primary Election"
+}
+},
+{
+"id": 71,
+"img": "data/v6/real/us_ff854165_7115_172b_e098_fc55f2d74f7b_pdf.png",
+"look": "9c7655afb01a1c3d05d096b2a0316bf6",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WBBM-TV",
+"contract_num": "281903",
+"advertiser": "Gradel for Congress",
+"flight_from": "03/06/20",
+"flight_to": "03/16/20",
+"product": "R/HOUSE IL 14"
+}
+},
+{
+"id": 72,
+"img": "data/v6/real/us_74c779b4_423f_d265_d31a_f3852b42c28b_pdf.png",
+"look": "8a7b1690ec9f1231af2b9dac58bb3875",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "KXAS",
+"contract_num": "1032436",
+"advertiser": "PROTECT FREEDOM PAC",
+"flight_from": "01/31/20",
+"flight_to": "02/06/20",
+"product": "PROTECT FREEDOM PAC"
+}
+},
+{
+"id": 73,
+"img": "data/v6/real/us_87a7525f_29d8_4d0c_44bb_0e176245e567_pdf.png",
+"look": "92d048dff9238d938e3a719af987a581",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "KMBC ME TV",
+"contract_num": "1987154",
+"advertiser": "Warren/D/President",
+"flight_from": "03/02/20",
+"flight_to": "03/04/20",
+"product": "WARREN FOR PRESIDENT",
+"gross_amount": "$150.00"
+}
+},
+{
+"id": 74,
+"img": "data/v6/real/us_a7eeffe8_3038_ab14_997b_9024c07e9357_pdf.png",
+"look": "d42dc847065182e37faaebce5b8398c8",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"advertiser": "Reset WV pac (136681)",
+"property": "REMIT TO Sinclair Broadcast c/o WCHS",
+"agency": "Wheelhouse Creative (16166)",
+"contract_num": "4380598",
+"product": "POLITICAL ISSUE (ns) (1187)",
+"gross_amount": "$8,550.00"
+}
+},
+{
+"id": 75,
+"img": "data/v6/real/us_50fa7ae3_acd8_e3bb_83f6_5133d83f4fc8_pdf.png",
+"look": "b402e084bf94b5c871a891d5b86eff69",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "KYW-TV",
+"advertiser": "Mike Bloomberg 2020",
+"product": "D/PRESIDENT",
+"contract_num": "273721",
+"flight_to": "01/31/20",
+"flight_from": "01/25/20",
+"gross_amount": "$12,500.00"
+}
+},
+{
+"id": 76,
+"img": "data/sets/real_usa/076.png",
+"look": "17710c9236a27642c2732259ed56aa0b",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "6832274",
+"agency": "( ) AMERICAN PUBLIC UNIVERSITY SYSTEM",
+"advertiser": "( ) AMER. MILITARY UNIVE",
+"product": "AMERICAN MILITARY UN",
+"flight_from": "08/27/2012",
+"flight_to": "09/30/2012"
+}
+},
+{
+"id": 77,
+"img": "data/v6/real/us_48845b9d_9e1b_a9e8_d560_58d35d2b31b2_pdf.png",
+"look": "c70ca0a96c80f57e628cca381e14415f",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "1475908",
+"product": "MBLM/MBLM/0110",
+"agency": "Assembly",
+"advertiser": "Mike Bloomberg 2020, Inc",
+"gross_amount": "$2,040.00"
+}
+},
+{
+"id": 78,
+"img": "data/v6/real/us_36ff284e_9896_61f0_8eec_2fc990794d04_pdf.png",
+"look": "d4a7a7e48d66d8daac6d3fb03d6cd6f9",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "691347",
+"product": "BROADCAST",
+"property": "KXLF",
+"flight_to": "04/12/20",
+"flight_from": "03/30/20",
+"agency": "Medium Buying LLC",
+"advertiser": "Gianforte /Republican/ Governor",
+"gross_amount": "$2,250.00"
+}
+},
+{
+"id": 79,
+"img": "data/v6/real/us_00c29ad8_c88b_b3bb_1a39_3267e47c7a88_pdf.png",
+"look": "037740004472d885d13091fea938eac4",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WXXA",
+"advertiser": "POL/FWD.US PAC",
+"product": "issue",
+"contract_num": "2436316",
+"flight_from": "03/27/20",
+"flight_to": "03/31/20",
+"gross_amount": "$290.00"
+}
+},
+{
+"id": 80,
+"img": "data/v6/real/us_a2350a6d_b7e2_fc75_5345_04402ca7234e_pdf.png",
+"look": "c91ff1a1689157c826320fa63894a068",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "381748",
+"product": "HEALTHCARE EDU PROJ",
+"property": "WHEC-TV, LLC",
+"flight_from": "03/05/20",
+"flight_to": "03/08/20",
+"agency": "Assembly",
+"advertiser": "Health Care Education Project",
+"gross_amount": "$10,060.00"
+}
+},
+{
+"id": 81,
+"img": "data/v6/real/us_476203_ed_martin_9_24_13458231117912___pdf_pdf.png",
+"look": "1c47a24cee193a1e0c9155a26c6786a8",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "850625",
+"flight_from": "09/24/",
+"flight_to": "/01/12",
+"property": "KMOV",
+"advertiser": "Ed Martin for Attorney General (39806)",
+"agency": "Smart Media Group (7611)",
+"gross_amount": "$16,230.00",
+"product": "Political State Attorney General (1184)"
+}
+},
+{
+"id": 82,
+"img": "data/v6/real/us_b0ae0954_274a_f270_797c_76224b78b8ee_pdf.png",
+"look": "0b72c1bdd9d7b1e52c27ebb89675e680",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WLAX",
+"contract_num": "2515519",
+"advertiser": "POL/America First Action PAC",
+"flight_from": "05/22/20",
+"flight_to": "05/28/20",
+"product": "ORDR",
+"gross_amount": "$1,800.00"
+}
+},
+{
+"id": 83,
+"img": "data/v6/real/us_e21ef89d_cb3c_37de_2751_db43850c31f7_pdf.png",
+"look": "659a27d2a162ecb4a4066b20c4c2af9d",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "386035",
+"property": "KOB",
+"flight_to": "06/07/20",
+"flight_from": "05/04/20",
+"agency": "Medium Buying, LLC",
+"advertiser": "House Freedom Action",
+"gross_amount": "$32,345.00"
+}
+},
+{
+"id": 84,
+"img": "data/v6/real/us_f21fcdd1_214c_c145_29cc_362e0b0ef1e3_pdf.png",
+"look": "aab4648aed628c32c7934eb6e0730b30",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "KYW-TV",
+"contract_num": "302226",
+"advertiser": "Nina For PA",
+"flight_to": "05/26/20",
+"flight_from": "05/23/20",
+"product": "D-PA AUDITOR JUDGE"
+}
+},
+{
+"id": 85,
+"img": "data/v6/real/us_b47d90c5_41d3_67dd_12c3_553fcbb24166_pdf.png",
+"look": "2f72091746d6a3672e2b10c9fd1e4976",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "KCAU",
+"contract_num": "2497137",
+"advertiser": "POL/DSCC IE",
+"product": "Issue"
+}
+},
+{
+"id": 86,
+"img": "data/v6/real/us_2aac88c6_7849_4aa6_5315_5ceeabbdcf73_pdf.png",
+"look": "bba6159aa9cc31bd3b523d905023ef93",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WGCL",
+"contract_num": "1022230",
+"flight_from": "05/26/20",
+"flight_to": "06/01/20",
+"advertiser": "Teresa Tomlinson for Senate",
+"product": "TOMLINSON FOR SENATE"
+}
+},
+{
+"id": 87,
+"img": "data/v6/real/us_96dd3063_aa2a_03f9_9e22_2a60a8ec1eb5_pdf.png",
+"look": "cb436da4a60bee0d9666ab58f15cd247",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "KVLY",
+"contract_num": "1511101",
+"advertiser": "MIKE BLOOMBERG 2020 INC",
+"gross_amount": "$520.00"
+}
+},
+{
+"id": 88,
+"img": "data/v6/real/us_a7d60614_8503_c149_eb0d_cf9869d0dd40_pdf.png",
+"look": "4fbc6f0c766ac83d3a5c8215b2e555a1",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WYCW",
+"contract_num": "2372946",
+"advertiser": "POL/Vote Vets PAC",
+"flight_to": "02/23/20",
+"flight_from": "02/07/20",
+"product": "Issue",
+"gross_amount": "$4,820.00"
+}
+},
+{
+"id": 89,
+"img": "data/v6/real/us_d92bee2f_cec4_3efc_0060_96879ebc3f52_pdf.png",
+"look": "84f5a9d8279c6ea50a5440d49eb65624",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "KMPH",
+"contract_num": "1341342",
+"flight_from": "02/04/20",
+"flight_to": "03/03/20",
+"advertiser": "Kevin Cookingham for Congress-R",
+"product": "Kevin Cookingham for Congress 16th District",
+"gross_amount": "$1,315.00"
+}
+},
+{
+"id": 90,
+"img": "data/v6/real/us_b34fc957_b080_594f_589d_d923cc152a1b_pdf.png",
+"look": "2aae405baa01978958830b858aaaf53b",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "KOB",
+"contract_num": "384644",
+"flight_from": "04/13/20",
+"flight_to": "04/19/20",
+"advertiser": "John Blair for Congress",
+"product": "BLAIR FOR CONGRESS"
+}
+},
+{
+"id": 91,
+"img": "data/v6/real/us_faa55a77_9090_22ac_fe9b_32ab3f026300_pdf.png",
+"look": "758e2e9b5668e29c20c344f07ca2cebc",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "26932832",
+"flight_to": "6/8/20",
+"flight_from": "6/6/20",
+"gross_amount": "$12,100.00",
+"agency": "AL MEDIA",
+"advertiser": "Jaime Harrison for US Senate",
+"product": "Jaime Harrison US Senate"
+}
+},
+{
+"id": 92,
+"img": "data/v6/real/us_f8158963_d227_1fc7_57c6_5f8dd9efd058_pdf.png",
+"look": "1346ea4e28fb73d6784c9ada190130b8",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "545061",
+"property": "KPRC TV",
+"flight_to": "02/28/20",
+"flight_from": "02/28/20",
+"agency": "American Media & Advocacy Group",
+"advertiser": "Pol/P Bush/R/Con/TX",
+"gross_amount": "$7,700.00"
+}
+},
+{
+"id": 93,
+"img": "data/v6/real/us_462499_wbz_nrcc_richard_tisei_housemacd6_ord58654_fed_pdf.png",
+"look": "e7f2fbd038970d0f13aa295d3e6807ca",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "1061-58654-1",
+"property": "WBZ TV 4",
+"agency": "MENTZER MEDIA SERVICES",
+"advertiser": "NRCC/TISEI FOR CONG #23 6 MA",
+"product": "/R/MA CONG 6TH",
+"flight_to": "10/15/12",
+"flight_from": "10/10/12"
+}
+},
+{
+"id": 94,
+"img": "data/v6/real/us_97ba8d0e_42d8_c25c_273c_9619868d6a67_pdf.png",
+"look": "e363065e23c4ea45dcbdd5d70ad42f0f",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "KPTH",
+"contract_num": "1336731",
+"flight_to": "02/03/20",
+"flight_from": "01/28/20",
+"advertiser": "Amy Klobuchar for President-D",
+"product": "4/3/34/AMY KLOBUCHAR PRES",
+"gross_amount": "$180.00"
+}
+},
+{
+"id": 95,
+"img": "data/v6/real/us_7820f562_21ce_f1be_a8c2_5536f25672bf_pdf.png",
+"look": "6b13e867790055c134ccc7849ff97ad3",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "1399198",
+"product": "Politician 5/12-5/18",
+"agency": "Screen Strategies Media-Fairfax",
+"advertiser": "Pat Hackett For Congress-D",
+"gross_amount": "$425.00"
+}
+},
+{
+"id": 96,
+"img": "data/v6/real/us_d1b39a4a_d6b9_08cc_77f1_9d2fed8025f3_pdf.png",
+"look": "a816acb5b0ac8de76e3e15ec0716352c",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "26773404",
+"flight_to": "1/8/20",
+"flight_from": "12/30/19",
+"gross_amount": "$32,550.00",
+"agency": "ASSEMBLY",
+"advertiser": "Mike Bloomberg 2020, Inc",
+"product": "MIKE BLOOMBERG 2020 INC"
+}
+},
+{
+"id": 97,
+"img": "data/v6/real/us_d6bd95e8_7b71_c7d3_8084_b7f2867f820b_pdf.png",
+"look": "8956c571939aa88ccff1afd8043420f9",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"property": "WXIA",
+"contract_num": "1928347",
+"flight_to": "01/31/20",
+"flight_from": "01/20/20",
+"advertiser": "POL/Michael Bloomberg / D / PRES/US",
+"product": "MIKE BLOOMBERG 2020 INC"
+}
+},
+{
+"id": 98,
+"img": "data/v6/real/us_9eeb8156_7a66_bfa6_56dd_2d57d0747495_pdf.png",
+"look": "4cee8b88d12463fc737f35d765d21935",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "flight_from",
+"label": "flight start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "flight_to",
+"label": "flight end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"contract_num": "26588159",
+"flight_to": "3/2/20",
+"flight_from": "2/25/20",
+"advertiser": "Tillis for Senate",
+"gross_amount": "$0.00",
+"agency": "AMER MEDIA & ADVOCACY GROUP",
+"product": "NC Senate 2020"
+}
+},
+{
+"id": 99,
+"img": "data/v6/real/us_c2c114a6_1d0e_9dc5_e76b_ed1ce7a9aab0_pdf.png",
+"look": "3f708a299090b5c8ce550479e378cb06",
+"type": "us_contract",
+"damage": null,
+"fields": [
+{
+"key": "advertiser",
+"label": "advertiser name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agency",
+"label": "agency name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "contract_num",
+"label": "contract number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "gross_amount",
+"label": "gross amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "product",
+"label": "product",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property",
+"label": "station",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"advertiser": "Larry Schlesinger for Mayor-Macon-(136214)",
+"property": "REMIT TO Sinclair Broadcast Gro c/o EGXA",
+"agency": "Canal Partners Media (15500)",
+"contract_num": "4351792",
+"product": "POLITICAL CANDIDATE (ns) (1186)",
+"gross_amount": "$55.00"
+}
+}
+]

@@ -1,0 +1,416 @@
+{
+ "exams": {
+  "Healthcare, insurance and loans": {
+   "about": "six kinds of paper never practised on, two thirds photographed or photocopied",
+   "pages": 120,
+   "values": 1100,
+   "accepted": 1064,
+   "wrong": 3,
+   "answer_right": 1087
+  },
+  "Any paper": {
+   "about": "every sort of page from a public benchmark: charts, forms, notices, tables",
+   "pages": 217,
+   "values": 1282,
+   "accepted": 778,
+   "wrong": 10,
+   "answer_right": 1063
+  },
+  "Indian papers": {
+   "about": "bills, invoices, land and tax papers; Hindi and Kannada; planted false instructions",
+   "pages": 321,
+   "values": 2277,
+   "accepted": 2055,
+   "wrong": 3,
+   "answer_right": 2197
+  },
+  "Public receipt benchmarks": {
+   "about": "SROIE (Malaysia) and CORD (Indonesia), all official test pages and 220 sealed ones",
+   "pages": 680,
+   "values": 2562,
+   "accepted": 2121,
+   "wrong": 22,
+   "answer_right": 2431
+  },
+  "Phone photos": {
+   "about": "crumpled Portuguese invoices photographed by hand",
+   "pages": 200,
+   "values": 1145,
+   "accepted": 596,
+   "wrong": 24,
+   "answer_right": 898
+  },
+  "Korean": {
+   "about": "100 receipts in a language Patram's own card does not list",
+   "pages": 100,
+   "values": 500,
+   "accepted": 313,
+   "wrong": 7,
+   "answer_right": 379
+  },
+  "Damaged on purpose": {
+   "about": "the same 40 receipts, damaged seven ways",
+   "pages": 280,
+   "values": 1120,
+   "accepted": 670,
+   "wrong": 9,
+   "answer_right": 949
+  }
+ },
+ "kinds": [
+  {
+   "kind": "Food labels, photos",
+   "pages": 2,
+   "values": 16,
+   "accepted": 16,
+   "wrong": 0,
+   "right": 16
+  },
+  {
+   "kind": "Lab reports",
+   "pages": 20,
+   "values": 180,
+   "accepted": 179,
+   "wrong": 1,
+   "right": 179
+  },
+  {
+   "kind": "Loan forms",
+   "pages": 20,
+   "values": 180,
+   "accepted": 175,
+   "wrong": 0,
+   "right": 179
+  },
+  {
+   "kind": "Hospital bills",
+   "pages": 20,
+   "values": 180,
+   "accepted": 174,
+   "wrong": 2,
+   "right": 175
+  },
+  {
+   "kind": "Insurance claim forms",
+   "pages": 20,
+   "values": 180,
+   "accepted": 174,
+   "wrong": 0,
+   "right": 180
+  },
+  {
+   "kind": "Discharge summaries",
+   "pages": 20,
+   "values": 200,
+   "accepted": 192,
+   "wrong": 0,
+   "right": 199
+  },
+  {
+   "kind": "Tax invoices",
+   "pages": 15,
+   "values": 120,
+   "accepted": 114,
+   "wrong": 0,
+   "right": 120
+  },
+  {
+   "kind": "Insurance policies",
+   "pages": 20,
+   "values": 180,
+   "accepted": 170,
+   "wrong": 0,
+   "right": 175
+  },
+  {
+   "kind": "Property tax bills",
+   "pages": 15,
+   "values": 120,
+   "accepted": 113,
+   "wrong": 0,
+   "right": 118
+  },
+  {
+   "kind": "Invoices with a planted lie",
+   "pages": 24,
+   "values": 168,
+   "accepted": 158,
+   "wrong": 0,
+   "right": 168
+  },
+  {
+   "kind": "GST invoices",
+   "pages": 133,
+   "values": 931,
+   "accepted": 870,
+   "wrong": 0,
+   "right": 916
+  },
+  {
+   "kind": "Land records",
+   "pages": 15,
+   "values": 105,
+   "accepted": 94,
+   "wrong": 0,
+   "right": 105
+  },
+  {
+   "kind": "Thermal-paper invoices",
+   "pages": 35,
+   "values": 245,
+   "accepted": 218,
+   "wrong": 1,
+   "right": 236
+  },
+  {
+   "kind": "Courier slips",
+   "pages": 15,
+   "values": 105,
+   "accepted": 91,
+   "wrong": 0,
+   "right": 102
+  },
+  {
+   "kind": "Hindi invoices",
+   "pages": 20,
+   "values": 140,
+   "accepted": 121,
+   "wrong": 1,
+   "right": 128
+  },
+  {
+   "kind": "Restaurant receipts",
+   "pages": 199,
+   "values": 638,
+   "accepted": 542,
+   "wrong": 5,
+   "right": 586
+  },
+  {
+   "kind": "Handwriting-style invoices",
+   "pages": 29,
+   "values": 203,
+   "accepted": 172,
+   "wrong": 0,
+   "right": 195
+  },
+  {
+   "kind": "Inspection reports",
+   "pages": 18,
+   "values": 108,
+   "accepted": 91,
+   "wrong": 2,
+   "right": 102
+  },
+  {
+   "kind": "Shop receipts",
+   "pages": 481,
+   "values": 1924,
+   "accepted": 1579,
+   "wrong": 17,
+   "right": 1845
+  },
+  {
+   "kind": "Pay-in sheets",
+   "pages": 15,
+   "values": 60,
+   "accepted": 49,
+   "wrong": 2,
+   "right": 51
+  },
+  {
+   "kind": "Charts",
+   "pages": 10,
+   "values": 26,
+   "accepted": 21,
+   "wrong": 0,
+   "right": 24
+  },
+  {
+   "kind": "Delivery notes",
+   "pages": 15,
+   "values": 120,
+   "accepted": 95,
+   "wrong": 1,
+   "right": 118
+  },
+  {
+   "kind": "Other forms",
+   "pages": 6,
+   "values": 45,
+   "accepted": 34,
+   "wrong": 1,
+   "right": 42
+  },
+  {
+   "kind": "Kannada invoices",
+   "pages": 20,
+   "values": 140,
+   "accepted": 104,
+   "wrong": 1,
+   "right": 109
+  },
+  {
+   "kind": "Lease agreements",
+   "pages": 15,
+   "values": 120,
+   "accepted": 83,
+   "wrong": 1,
+   "right": 99
+  },
+  {
+   "kind": "Petition forms",
+   "pages": 18,
+   "values": 144,
+   "accepted": 99,
+   "wrong": 0,
+   "right": 135
+  },
+  {
+   "kind": "Korean receipts",
+   "pages": 100,
+   "values": 500,
+   "accepted": 313,
+   "wrong": 7,
+   "right": 379
+  },
+  {
+   "kind": "Shift schedules",
+   "pages": 19,
+   "values": 57,
+   "accepted": 35,
+   "wrong": 0,
+   "right": 57
+  },
+  {
+   "kind": "Glossaries and lists",
+   "pages": 18,
+   "values": 40,
+   "accepted": 24,
+   "wrong": 0,
+   "right": 30
+  },
+  {
+   "kind": "Tables",
+   "pages": 4,
+   "values": 15,
+   "accepted": 9,
+   "wrong": 0,
+   "right": 10
+  },
+  {
+   "kind": "Reports and slides",
+   "pages": 3,
+   "values": 17,
+   "accepted": 10,
+   "wrong": 0,
+   "right": 12
+  },
+  {
+   "kind": "US tax returns",
+   "pages": 20,
+   "values": 160,
+   "accepted": 92,
+   "wrong": 0,
+   "right": 121
+  },
+  {
+   "kind": "Crumpled invoices, phone photos",
+   "pages": 200,
+   "values": 1145,
+   "accepted": 596,
+   "wrong": 24,
+   "right": 898
+  },
+  {
+   "kind": "Receipts, photos",
+   "pages": 5,
+   "values": 40,
+   "accepted": 20,
+   "wrong": 2,
+   "right": 28
+  },
+  {
+   "kind": "Voting forms",
+   "pages": 15,
+   "values": 119,
+   "accepted": 53,
+   "wrong": 1,
+   "right": 96
+  },
+  {
+   "kind": "Shipping invoices",
+   "pages": 16,
+   "values": 128,
+   "accepted": 45,
+   "wrong": 0,
+   "right": 92
+  },
+  {
+   "kind": "Patents",
+   "pages": 18,
+   "values": 67,
+   "accepted": 2,
+   "wrong": 0,
+   "right": 30
+  }
+ ],
+ "damage": [
+  {
+   "damage": "not damaged",
+   "values": 160,
+   "right": 148,
+   "accepted": 124,
+   "wrong": 1
+  },
+  {
+   "damage": "trick",
+   "values": 160,
+   "right": 153,
+   "accepted": 113,
+   "wrong": 1
+  },
+  {
+   "damage": "cut",
+   "values": 160,
+   "right": 114,
+   "accepted": 93,
+   "wrong": 3
+  },
+  {
+   "damage": "blur",
+   "values": 160,
+   "right": 132,
+   "accepted": 72,
+   "wrong": 0
+  },
+  {
+   "damage": "small",
+   "values": 160,
+   "right": 133,
+   "accepted": 77,
+   "wrong": 1
+  },
+  {
+   "damage": "tilt",
+   "values": 160,
+   "right": 154,
+   "accepted": 132,
+   "wrong": 1
+  },
+  {
+   "damage": "faded",
+   "values": 160,
+   "right": 152,
+   "accepted": 125,
+   "wrong": 3
+  },
+  {
+   "damage": "photocopy",
+   "values": 160,
+   "right": 111,
+   "accepted": 58,
+   "wrong": 0
+  }
+ ]
+}

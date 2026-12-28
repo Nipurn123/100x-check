@@ -1,0 +1,4763 @@
+[
+{
+"id": 0,
+"img": "data/v6/mixed/p/009.jpg",
+"look": "fd283126147c6f735c9f74b25cfdbc54",
+"type": "glossary",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "page_number",
+"label": "page number",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"title": "Database Glossary",
+"page_number": "3"
+}
+},
+{
+"id": 1,
+"img": "data/v6/mixed/p/015.jpg",
+"look": "147f436562ea98688d6612531326cb8c",
+"type": "petition_form",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "header_title",
+"label": "header title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "candidate_name",
+"label": "candidate name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_county",
+"label": "header county",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_election_date",
+"label": "header election date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "header_state",
+"label": "header state",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "witness_name",
+"label": "witness name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "witness_date",
+"label": "witness date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "witness_residence",
+"label": "witness residence",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"header_title": "DEMOCRATIC DESIGNATING PETITION",
+"candidate_name": "Joy Witting",
+"header_county": "Northamptonshire",
+"header_election_date": "2025-10-01",
+"header_state": "New York",
+"witness_name": "Krystal Sawayn",
+"witness_date": "2025-02-18",
+"witness_residence": "50714 Blind Lane, 73430"
+}
+},
+{
+"id": 2,
+"img": "data/v6/mixed/p/033.jpg",
+"look": "866ce3842e18a77466fd3abec1ca7d87",
+"type": "commercial_lease_agreement",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "premises_space_type",
+"label": "premises space type (one of: Office Space, Retail Space, Warehouse, Industrial Space)",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "lessee_state",
+"label": "lessee state",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "lessor_state",
+"label": "lessor state",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "lease_end_date",
+"label": "lease end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "lessor_street_address",
+"label": "lessor street address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "lessee_street_address",
+"label": "lessee street address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "lessee_name",
+"label": "lessee name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "rent_monthly_amount",
+"label": "rent monthly amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"premises_space_type": "Industrial Space",
+"lessee_state": "California",
+"lessor_state": "California",
+"lease_end_date": "2026-11-15",
+"lessor_street_address": "69250 Milton Road",
+"lessee_street_address": "6189 Aurelie Green",
+"lessee_name": "Franey - Reilly",
+"rent_monthly_amount": "9741"
+}
+},
+{
+"id": 3,
+"img": "data/v6/mixed/p/036.jpg",
+"look": "9126f1a22f237d577a9741a689d30822",
+"type": "equipment_inspection",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "overall_status_passed_inspection",
+"label": "is overall status passed inspection ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "equipment_info_id",
+"label": "equipment info id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "overall_status_next_inspection_due",
+"label": "overall status next inspection due",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "equipment_info_inspection_date",
+"label": "equipment info inspection date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "equipment_info_model",
+"label": "equipment info model",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "equipment_info_inspector",
+"label": "equipment info inspector",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"overall_status_passed_inspection": false,
+"equipment_info_id": "CMIBHX35",
+"overall_status_next_inspection_due": "2025-09-23",
+"equipment_info_inspection_date": "2025-02-13",
+"equipment_info_model": "Runte Inc O4Qj",
+"equipment_info_inspector": "Matthew VonRueden-Crona"
+}
+},
+{
+"id": 4,
+"img": "data/v6/mixed/p/039.png",
+"look": "447c3ff6d99c749e4f403aa6699e8dd7",
+"type": "glossary",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "page_number",
+"label": "page number",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"page_number": "3",
+"title": "Investment Glossary"
+}
+},
+{
+"id": 5,
+"img": "data/v6/mixed/p/045.jpg",
+"look": "02974ac677c499e95b9d2f56b1a07757",
+"type": "petition_form",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "witness_date",
+"label": "witness date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "header_state",
+"label": "header state",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "candidate_position",
+"label": "candidate position",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_county",
+"label": "header county",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_election_date",
+"label": "header election date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "candidate_name",
+"label": "candidate name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "candidate_residence",
+"label": "candidate residence",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "witness_name",
+"label": "witness name",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"witness_date": "2025-02-18",
+"header_state": "New York",
+"candidate_position": "New York State Senator - 6th District",
+"header_county": "Powys",
+"header_election_date": "2025-08-18",
+"candidate_name": "Ron Rodriguez",
+"candidate_residence": "596 Denesik Ridges, East Sim, NY 49194-5762",
+"witness_name": "Corey Wilderman"
+}
+},
+{
+"id": 6,
+"img": "data/v6/mixed/p/059.png",
+"look": "ae8cf68e59349d0a84342901ec2479b8",
+"type": "chart",
+"damage": "PHOTO",
+"fields": [
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"title": "Global Steel Production by Country"
+}
+},
+{
+"id": 7,
+"img": "data/v6/mixed/p/062.png",
+"look": "fce429c5e2145d71865dce763de7d807",
+"type": "equipment_inspection",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "equipment_info_inspection_date",
+"label": "equipment info inspection date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "overall_status_passed_inspection",
+"label": "is overall status passed inspection ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "equipment_info_id",
+"label": "equipment info id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "equipment_info_model",
+"label": "equipment info model",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "overall_status_next_inspection_due",
+"label": "overall status next inspection due",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"equipment_info_inspection_date": "2025-02-13",
+"overall_status_passed_inspection": true,
+"equipment_info_id": "5BS2KLVL",
+"equipment_info_model": "Herzog, Schultz and Bayer z3zI",
+"overall_status_next_inspection_due": "2026-01-18"
+}
+},
+{
+"id": 8,
+"img": "data/v6/mixed/p/068.png",
+"look": "82fdfe9586c16c3afbbd1f797c7198cf",
+"type": "pay_in_sheet",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "manager",
+"label": "manager",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "dist_number",
+"label": "dist number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"manager": "Bradley Dickinson",
+"dist_number": "645434",
+"title": "Pay-In Sheet",
+"date": "2025-07"
+}
+},
+{
+"id": 9,
+"img": "data/v6/mixed/p/073.jpg",
+"look": "c05ab5bd15e697d6c890f6b25d06096b",
+"type": "proxy_voting",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "signed_date",
+"label": "signed date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "company_address",
+"label": "company address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "transfer_agent_state",
+"label": "transfer agent state",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "company",
+"label": "company",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "cusip_number",
+"label": "cusip number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "transfer_agent",
+"label": "transfer agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "meeting_date",
+"label": "meeting date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "is_signed",
+"label": "is signed",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"signed_date": "02/05/2019",
+"company_address": "6559A Redwood Way",
+"transfer_agent_state": "Wyoming",
+"company": "Blackrock",
+"cusip_number": "2CVHCS6",
+"transfer_agent": "Stonepoint",
+"meeting_date": "03/22/2019",
+"is_signed": true
+}
+},
+{
+"id": 10,
+"img": "data/v6/mixed/p/077.jpg",
+"look": "93cc6360fc356dc4c3ed13aa2312400e",
+"type": "shipping_invoice",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "sender_company",
+"label": "sender company",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_city",
+"label": "sender city",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_address",
+"label": "sender address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "most_recent_shipment_number",
+"label": "most recent shipment number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "most_recent_shipment_base_charge",
+"label": "most recent shipment base charge",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "recipient_city",
+"label": "recipient city",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "most_recent_shipment_service_type",
+"label": "most recent shipment service type",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"sender_company": "TOWNE, LEDNER AND O'KON",
+"sender_city": "PORT DOMINICVIEW",
+"sender_address": "399 Santino Fort",
+"issue_date": "02-11-1968",
+"most_recent_shipment_number": "7419326093",
+"most_recent_shipment_base_charge": "182.11",
+"recipient_city": "GREENSBORO",
+"most_recent_shipment_service_type": "DOMESTIC PRIORITY"
+}
+},
+{
+"id": 11,
+"img": "data/v6/mixed/p/082.png",
+"look": "8e65b445312bea67e3adf4a46266e010",
+"type": "delivery_note",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "to_location",
+"label": "to location",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_vat_number",
+"label": "to vat number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_company_name",
+"label": "to company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from_tel",
+"label": "from tel",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from_vat_number",
+"label": "from vat number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_reference",
+"label": "to reference",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from_location",
+"label": "from location",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_date",
+"label": "header date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"to_location": "2386 Tillman Course",
+"to_vat_number": "VAT-6917259655",
+"to_company_name": "Aufderhar - Hayes",
+"from_tel": "325.512.5092 x726",
+"from_vat_number": "VAT-8108514287",
+"to_reference": "PO-SPKYIVU7",
+"from_location": "79470 Upton Trace",
+"header_date": "2025-02-11"
+}
+},
+{
+"id": 12,
+"img": "data/v6/mixed/p/085.jpg",
+"look": "3f6508c687882184a4c716955ac3ed46",
+"type": "form_1040",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "spouse_middle_initial",
+"label": "spouse middle initial",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "line1_b",
+"label": "line1 b",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "line1_c",
+"label": "line1 c",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "standard_deductions_spouse_is_dependent",
+"label": "is standard deductions spouse is dependent ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "filing_status_single",
+"label": "is filing status single ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "tax_period_year_end",
+"label": "tax period year end",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "line6_c",
+"label": "is line6 c ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "tax_period_date_end",
+"label": "tax period date end",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"spouse_middle_initial": "B",
+"line1_b": "5548",
+"line1_c": "632",
+"standard_deductions_spouse_is_dependent": false,
+"filing_status_single": false,
+"tax_period_year_end": "24",
+"line6_c": false,
+"tax_period_date_end": "12/31"
+}
+},
+{
+"id": 13,
+"img": "data/v6/mixed/p/088.png",
+"look": "7295106a764b1bafa7a8b6cd0991126e",
+"type": "patent",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "technology_category",
+"label": "technology category",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "latest_patent_date",
+"label": "latest patent date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "patent_status",
+"label": "patent status (one of: A, B1, B2, C, D)",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"technology_category": "C43S",
+"latest_patent_date": "12/1911",
+"patent_status": "B2"
+}
+},
+{
+"id": 14,
+"img": "data/v6/mixed/p/097.jpg",
+"look": "7ba1b055f7a0ddbb62ccd624a060b6bb",
+"type": "shift_schedule",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "facility",
+"label": "facility",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "week_start_date",
+"label": "week start date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"facility": "Fort Halle Medical Center",
+"title": "Staff Shift Schedule",
+"week_start_date": "2025-09-30"
+}
+},
+{
+"id": 15,
+"img": "data/v6/mixed/p/101.jpg",
+"look": "0521860069edd9f5109dca78bb994df2",
+"type": "commercial_lease_agreement",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "lease_years",
+"label": "lease years",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "lessor_name",
+"label": "lessor name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "premises_square_feet",
+"label": "premises square feet",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "lessee_name",
+"label": "lessee name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "lease_months",
+"label": "lease months",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "premises_street_address",
+"label": "premises street address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "rent_security_deposit",
+"label": "rent security deposit",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"lease_years": "3",
+"lessor_name": "Ben Konopelski",
+"premises_square_feet": "2761",
+"date": "2025-06-23",
+"lessee_name": "Hyatt, Auer and Tremblay",
+"lease_months": "8",
+"premises_street_address": "8967 Peggie Parkway",
+"rent_security_deposit": "1334"
+}
+},
+{
+"id": 16,
+"img": "data/v6/mixed/p/105.png",
+"look": "459df7dd677c9d7ac43e2be1ca2d95da",
+"type": "form_1040",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "age_blindness_born_before_january",
+"label": "is age blindness born before january ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "line1_g",
+"label": "line1 g",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "income_line9",
+"label": "income line9",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "line1_e",
+"label": "line1 e",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "line1_f",
+"label": "line1 f",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "filing_status_mfj",
+"label": "is filing status mfj ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "digital_assets",
+"label": "is digital assets ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "spouse_first_name",
+"label": "spouse first name",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"age_blindness_born_before_january": false,
+"line1_g": "0",
+"income_line9": "150079",
+"line1_e": "0",
+"line1_f": "3424",
+"filing_status_mfj": false,
+"digital_assets": true,
+"spouse_first_name": null
+}
+},
+{
+"id": 17,
+"img": "data/sets/fresh_mixed/017.png",
+"look": "542fea0f6efa1c9f3e86cf6df2066279",
+"type": "patent",
+"damage": "PHOTO",
+"fields": [
+{
+"key": "technology_category",
+"label": "technology category",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "latest_patent_name",
+"label": "latest patent name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "latest_patent_number",
+"label": "latest patent number",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "patent_number",
+"label": "patent number",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"technology_category": "G74Z",
+"latest_patent_name": "Beatty",
+"latest_patent_number": "4173269",
+"patent_number": "4788086"
+}
+},
+{
+"id": 18,
+"img": "data/v6/mixed/p/116.jpg",
+"look": "a7005d4cc15cbbf64bbd1b45313c4a58",
+"type": "shift_schedule",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "facility",
+"label": "facility",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "week_start_date",
+"label": "week start date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"title": "Staff Shift Schedule",
+"facility": "Apex Medical Center",
+"week_start_date": "2025-09-26"
+}
+},
+{
+"id": 19,
+"img": "data/v6/mixed/p/122.jpg",
+"look": "4760722491ad57b02800e31e11f81273",
+"type": "equipment_inspection",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "equipment_info_id",
+"label": "equipment info id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "overall_status_passed_inspection",
+"label": "is overall status passed inspection ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "equipment_info_inspection_date",
+"label": "equipment info inspection date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "overall_status_next_inspection_due",
+"label": "overall status next inspection due",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "equipment_info_model",
+"label": "equipment info model",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "equipment_info_department",
+"label": "equipment info department",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"equipment_info_id": "ZRLS0GIA",
+"overall_status_passed_inspection": false,
+"equipment_info_inspection_date": "2025-02-12",
+"overall_status_next_inspection_due": "2025-02-15",
+"equipment_info_model": "Kassulke, Sauer and Howe qadn",
+"equipment_info_department": "Radiology"
+}
+},
+{
+"id": 20,
+"img": "data/v6/mixed/p/125.jpg",
+"look": "e1b92333d49bed82ac5e2d9634554f07",
+"type": "glossary",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "page_number",
+"label": "page number",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"title": "Automotive Glossary",
+"page_number": "4"
+}
+},
+{
+"id": 21,
+"img": "data/v6/mixed/p/128.jpg",
+"look": "3cab4f605873c9ac52fc32334aa938c5",
+"type": "pay_in_sheet",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "dist_number",
+"label": "dist number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "manager",
+"label": "manager",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"date": "2025-10",
+"dist_number": "951357",
+"title": "Pay-In Sheet",
+"manager": "Arlene Weber"
+}
+},
+{
+"id": 22,
+"img": "data/v6/mixed/p/134.jpg",
+"look": "fe49ae41e921977f378fdbdeefd9190b",
+"type": "shift_schedule",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "week_start_date",
+"label": "week start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "facility",
+"label": "facility",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"title": "Staff Shift Schedule",
+"week_start_date": "2026-02-11",
+"facility": "West Marshallstad Medical Center"
+}
+},
+{
+"id": 23,
+"img": "data/sets/fresh_mixed/023.png",
+"look": "76214986051dae2442788bf6a282f0f0",
+"type": "chart",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "certified_volumes_rspo_pct",
+"label": "certified volumes rspo pct",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "traceability_to_plantation_pct",
+"label": "traceability to plantation pct",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "verified_deforestation_free_pct",
+"label": "verified deforestation free pct",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "traceability_to_mill_pct",
+"label": "traceability to mill pct",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "sources_with_ndpepct",
+"label": "sources with ndpepct",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "actively_monitored_pct",
+"label": "actively monitored pct",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "certified_volumes_conventional_pct",
+"label": "certified volumes conventional pct",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "palm_oil_mills_indirect",
+"label": "palm oil mills indirect",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"certified_volumes_rspo_pct": "0.36",
+"traceability_to_plantation_pct": "0.77",
+"verified_deforestation_free_pct": "0.55",
+"traceability_to_mill_pct": "0.98",
+"sources_with_ndpepct": "0.9",
+"actively_monitored_pct": "0.79",
+"certified_volumes_conventional_pct": "0.58",
+"palm_oil_mills_indirect": "1582"
+}
+},
+{
+"id": 24,
+"img": "data/v6/mixed/p/139.jpg",
+"look": "50eeeb889017c8234b1a8317b03afa19",
+"type": "delivery_note",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "to_tel",
+"label": "to tel",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_company_name",
+"label": "to company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from_reference",
+"label": "from reference",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_vat_number",
+"label": "to vat number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_location",
+"label": "to location",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_date",
+"label": "header date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "from_company_name",
+"label": "from company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_reference",
+"label": "to reference",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"to_tel": "966-950-0270 x82614",
+"to_company_name": "Schaefer, Quitzon and Paucek",
+"from_reference": "DN-477ET18U",
+"to_vat_number": "VAT-2311606580",
+"to_location": "4391 Pennsylvania Avenue",
+"header_date": "2025-02-13",
+"from_company_name": "Tromp - Frami",
+"to_reference": "PO-E3JWUNWG"
+}
+},
+{
+"id": 25,
+"img": "data/v6/mixed/p/149.jpg",
+"look": "5e0f021ed587af346a0972c0ffafa52c",
+"type": "proxy_voting",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "transfer_agent",
+"label": "transfer agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "company_zip",
+"label": "company zip",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "signer_last_name",
+"label": "signer last name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "company",
+"label": "company",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "signed_date",
+"label": "signed date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "is_signed",
+"label": "is signed",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "signer_first_name",
+"label": "signer first name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "cusip_number",
+"label": "cusip number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"transfer_agent": "T. Rowe Price",
+"company_zip": "20141",
+"signer_last_name": "Davis",
+"company": "SILVEREDGE",
+"signed_date": null,
+"is_signed": false,
+"signer_first_name": "Jane",
+"cusip_number": "72JD5SF"
+}
+},
+{
+"id": 26,
+"img": "data/v6/mixed/p/152.jpg",
+"look": "56cb80b31dd67b1bb14643199dd8d8a6",
+"type": "shipping_invoice",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "most_recent_shipment_reference_number",
+"label": "most recent shipment reference number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_company",
+"label": "sender company",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "most_recent_shipment_number",
+"label": "most recent shipment number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "most_recent_shipment_weight_in_kg",
+"label": "most recent shipment weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "recipient_address",
+"label": "recipient address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_city",
+"label": "sender city",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "most_recent_shipment_base_charge",
+"label": "most recent shipment base charge",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "recipient_company",
+"label": "recipient company",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"most_recent_shipment_reference_number": null,
+"sender_company": "Schmeler, Swift And Steuber",
+"most_recent_shipment_number": "6867574474",
+"most_recent_shipment_weight_in_kg": "11.7",
+"recipient_address": "15056 N 6th Street",
+"sender_city": "Lake Patrickchester",
+"most_recent_shipment_base_charge": "142.27",
+"recipient_company": "Heidenreich, Beahan And Langworth"
+}
+},
+{
+"id": 27,
+"img": "data/v6/mixed/p/155.png",
+"look": "26c320617ddccd14660f44a5228b028d",
+"type": "commercial_lease_agreement",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "lease_end_date",
+"label": "lease end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "lessor_state",
+"label": "lessor state",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "premises_street_address",
+"label": "premises street address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "lease_months",
+"label": "lease months",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "lessee_street_address",
+"label": "lessee street address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "lessee_name",
+"label": "lessee name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "rent_monthly_amount",
+"label": "rent monthly amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"lease_end_date": "2026-12-30",
+"lessor_state": "California",
+"premises_street_address": "6067 Mill Street",
+"lease_months": "7",
+"lessee_street_address": "5719 Armstrong Mews",
+"lessee_name": "Jakubowski, Ernser and Hand",
+"date": "2025-05-30",
+"rent_monthly_amount": "6166"
+}
+},
+{
+"id": 28,
+"img": "data/v6/mixed/p/158.jpg",
+"look": "eaa7b8ee1dfb9abb02ab48dc578a51c7",
+"type": "form_1040",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "age_blindness_born_before_january",
+"label": "is age blindness born before january ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "personal_info_middle_initial",
+"label": "personal info middle initial",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "filing_status_qss",
+"label": "is filing status qss ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "line1_z",
+"label": "line1 z",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "tax_period_date_start",
+"label": "tax period date start",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "standard_deductions_spouse_itemizes",
+"label": "is standard deductions spouse itemizes ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "line1_h",
+"label": "line1 h",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "line6_c",
+"label": "is line6 c ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"age_blindness_born_before_january": false,
+"personal_info_middle_initial": "N",
+"filing_status_qss": true,
+"line1_z": "99036",
+"tax_period_date_start": "1/01",
+"standard_deductions_spouse_itemizes": false,
+"line1_h": "3991",
+"line6_c": false
+}
+},
+{
+"id": 29,
+"img": "data/v6/mixed/p/161.png",
+"look": "10fbd83ed7280e0162797845ecf7ecec",
+"type": "patent",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "latest_patent_name",
+"label": "latest patent name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "latest_patent_date",
+"label": "latest patent date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "patent_status",
+"label": "patent status (one of: A, B1, B2, C, D)",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "latest_patent_status",
+"label": "latest patent status (one of: A, B1, B2, C, D)",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "technology_category",
+"label": "technology category",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patent_number",
+"label": "patent number",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"latest_patent_name": "Little",
+"latest_patent_date": "12/1958",
+"patent_status": "B1",
+"latest_patent_status": "A",
+"technology_category": "H83M",
+"patent_number": "7579310"
+}
+},
+{
+"id": 30,
+"img": "data/v6/mixed/p/165.png",
+"look": "b602180c833ae4b54d3041c607cbdebf",
+"type": "proxy_voting",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "transfer_agent",
+"label": "transfer agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "company",
+"label": "company",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "signer_role",
+"label": "signer role",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "record_date",
+"label": "record date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "company_zip",
+"label": "company zip",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "company_city",
+"label": "company city",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "transfer_agent_zip",
+"label": "transfer agent zip",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "signed_date",
+"label": "signed date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"transfer_agent": "Ironridge",
+"company": "Broadline",
+"signer_role": "Attorney-in-Fact",
+"record_date": "12/28/2017",
+"company_zip": "69301",
+"company_city": "Alliance",
+"transfer_agent_zip": "67101",
+"signed_date": null
+}
+},
+{
+"id": 31,
+"img": "data/v6/mixed/p/173.jpg",
+"look": "91b01b8b55fa7cfe87bfeaad126ba792",
+"type": "equipment_inspection",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "equipment_info_id",
+"label": "equipment info id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "overall_status_passed_inspection",
+"label": "is overall status passed inspection ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "equipment_info_model",
+"label": "equipment info model",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "equipment_info_inspection_date",
+"label": "equipment info inspection date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "overall_status_next_inspection_due",
+"label": "overall status next inspection due",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "equipment_info_inspector",
+"label": "equipment info inspector",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"equipment_info_id": "W3ZUJ3BC",
+"overall_status_passed_inspection": false,
+"equipment_info_model": "Abernathy, Predovic and Gerhold sSnz",
+"equipment_info_inspection_date": "2025-02-13",
+"overall_status_next_inspection_due": "2025-09-16",
+"equipment_info_inspector": "Monica Nicolas"
+}
+},
+{
+"id": 32,
+"img": "data/v6/mixed/p/175.png",
+"look": "9cc3de04f6676a70a8846b1c23f2ea04",
+"type": "glossary",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "page_number",
+"label": "page number",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"page_number": "5",
+"title": "Investment Glossary"
+}
+},
+{
+"id": 33,
+"img": "data/v6/mixed/p/181.png",
+"look": "7236c7375445fec64ca4214fb36d80e8",
+"type": "proxy_voting",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "phone",
+"label": "phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "signed_date",
+"label": "signed date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "transfer_agent_state",
+"label": "transfer agent state",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "transfer_agent_address",
+"label": "transfer agent address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "company",
+"label": "company",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "company_city",
+"label": "company city",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "transfer_agent",
+"label": "transfer agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "company_address",
+"label": "company address",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"phone": "+1-473-599-7722",
+"signed_date": "04/19/2022",
+"transfer_agent_state": "Pennsylvania",
+"transfer_agent_address": "8498A Mountain Park",
+"company": "Broadgate",
+"company_city": "Larslan",
+"transfer_agent": "Stonepoint",
+"company_address": "226 1/2 Old Swan Rd"
+}
+},
+{
+"id": 34,
+"img": "data/v6/mixed/p/185.png",
+"look": "3c8b402be78677599fe3a2eaa4064a53",
+"type": "table",
+"damage": "PHOTO",
+"fields": [
+{
+"key": "to",
+"label": "to",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from",
+"label": "from",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "geography_region",
+"label": "geography region (one of: FULL, PARTIAL)",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "subject",
+"label": "subject",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"to": "K. A. Sparrow",
+"from": "F. Strickland",
+"geography_region": "FULL",
+"subject": "MAVERICK SPECIALS - PROGRESS REPORT"
+}
+},
+{
+"id": 35,
+"img": "data/v6/mixed/p/189.jpg",
+"look": "0dbd39f96710666a76cf34b3f5c5668f",
+"type": "equipment_inspection",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "overall_status_next_inspection_due",
+"label": "overall status next inspection due",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "overall_status_passed_inspection",
+"label": "is overall status passed inspection ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "equipment_info_department",
+"label": "equipment info department",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "equipment_info_inspection_date",
+"label": "equipment info inspection date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "equipment_info_id",
+"label": "equipment info id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "equipment_info_model",
+"label": "equipment info model",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"overall_status_next_inspection_due": "2025-09-11",
+"overall_status_passed_inspection": true,
+"equipment_info_department": "Laboratory",
+"equipment_info_inspection_date": "2025-02-13",
+"equipment_info_id": "2MHCXN1T",
+"equipment_info_model": "Mitchell, Marks and Osinski JFD1"
+}
+},
+{
+"id": 36,
+"img": "data/v6/mixed/p/193.jpg",
+"look": "fa7ddf976e884ccfbeaa04bfd04782a7",
+"type": "patent",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "latest_patent_status",
+"label": "latest patent status (one of: A, B1, B2, C, D)",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "latest_patent_name",
+"label": "latest patent name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patent_number",
+"label": "patent number",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "latest_patent_number",
+"label": "latest patent number",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"latest_patent_status": "A",
+"latest_patent_name": "Jones et al.",
+"patent_number": "7572606",
+"latest_patent_number": "7170997"
+}
+},
+{
+"id": 37,
+"img": "data/v6/mixed/p/197.jpg",
+"look": "ab47f9151218359a7b1ed1ac0974177f",
+"type": "proxy_voting",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "transfer_agent_city",
+"label": "transfer agent city",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "signer_role",
+"label": "signer role",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "transfer_agent_state",
+"label": "transfer agent state",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "company_zip",
+"label": "company zip",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "company",
+"label": "company",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "transfer_agent",
+"label": "transfer agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "signed_date",
+"label": "signed date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "company_state",
+"label": "company state",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"transfer_agent_city": "Hendersonville",
+"signer_role": "Attorney-in-Fact",
+"transfer_agent_state": "TN",
+"company_zip": "62686",
+"company": "Clearbridge Partners",
+"transfer_agent": "Brightstream",
+"signed_date": null,
+"company_state": "IL"
+}
+},
+{
+"id": 38,
+"img": "data/v6/mixed/p/203.png",
+"look": "7d7809a6d5783b63379c58b827f0d9c9",
+"type": "commercial_lease_agreement",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "rent_monthly_amount",
+"label": "rent monthly amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "lessor_state",
+"label": "lessor state",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "lessee_state",
+"label": "lessee state",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "lessee_name",
+"label": "lessee name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "premises_street_address",
+"label": "premises street address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "lease_end_date",
+"label": "lease end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "lessee_street_address",
+"label": "lessee street address",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"rent_monthly_amount": "9313",
+"lessor_state": "California",
+"lessee_state": "California",
+"lessee_name": "Weissnat - Hermiston",
+"date": "2025-12-27",
+"premises_street_address": "49145 Pearline Forest",
+"lease_end_date": "2031-08-26",
+"lessee_street_address": "399 Adrien Mews"
+}
+},
+{
+"id": 39,
+"img": "data/v6/mixed/p/206.jpg",
+"look": "59a69164cc9625d244ae78e5f7a886f2",
+"type": "form_1040",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "spouse_ssn",
+"label": "spouse ssn",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "income_line15",
+"label": "income line15",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "tax_period_year_end",
+"label": "tax period year end",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "line4_a",
+"label": "line4 a",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "income_line13",
+"label": "income line13",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "tax_period_date_end",
+"label": "tax period date end",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "age_blindness_born_before_january",
+"label": "is age blindness born before january ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "filing_status_mfj",
+"label": "is filing status mfj ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"spouse_ssn": "317-54-4338",
+"income_line15": "250250",
+"tax_period_year_end": "24",
+"line4_a": "0",
+"income_line13": "0",
+"tax_period_date_end": "12/31",
+"age_blindness_born_before_january": false,
+"filing_status_mfj": false
+}
+},
+{
+"id": 40,
+"img": "data/v6/mixed/p/210.jpg",
+"look": "d9fa63b91c20c6923119d88f26d7f2fc",
+"type": "pay_in_sheet",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "manager",
+"label": "manager",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "dist_number",
+"label": "dist number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"title": "Pay-In Sheet",
+"manager": "Louis Block",
+"dist_number": "306128",
+"date": "2025-03"
+}
+},
+{
+"id": 41,
+"img": "data/v6/mixed/p/212.jpg",
+"look": "5c5b7db5c90eb77935f7e84be6f884c2",
+"type": "proxy_voting",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "company_address",
+"label": "company address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "mail_date",
+"label": "mail date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "company_city",
+"label": "company city",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "meeting_date",
+"label": "meeting date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "transfer_agent_address",
+"label": "transfer agent address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "signer_role",
+"label": "signer role",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "record_date",
+"label": "record date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "phone",
+"label": "phone",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company_address": "9098 EAGLE ST",
+"mail_date": "10/20/2020",
+"company_city": "OCEAN PARK",
+"meeting_date": "01/23/2020",
+"transfer_agent_address": "286A Hickory Dr",
+"signer_role": "Attorney-in-Fact",
+"record_date": "02/13/2020",
+"phone": "1404638842"
+}
+},
+{
+"id": 42,
+"img": "data/v6/mixed/p/215.jpg",
+"look": "1bd55c4d31e301d56855ebba7090ca66",
+"type": "shipping_invoice",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "most_recent_shipment_reference_number",
+"label": "most recent shipment reference number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "recipient_address",
+"label": "recipient address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "client_number",
+"label": "client number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "most_recent_shipment_weight_in_kg",
+"label": "most recent shipment weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "document_number",
+"label": "document number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "most_recent_shipment_base_charge",
+"label": "most recent shipment base charge",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "recipient_company",
+"label": "recipient company",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_address",
+"label": "sender address",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"most_recent_shipment_reference_number": "OHSCKTTAUE",
+"recipient_address": "97886 Woodlands Road",
+"client_number": "192717053",
+"most_recent_shipment_weight_in_kg": "24.3",
+"document_number": "OI9JZY5Q7C",
+"most_recent_shipment_base_charge": "116.69",
+"recipient_company": "Leffler - Kirlin",
+"sender_address": "9776 Kamryn Fields"
+}
+},
+{
+"id": 43,
+"img": "data/v6/mixed/p/221.jpg",
+"look": "ddb43d198174c08036098716b45e2ada",
+"type": "form_1040",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "line3_b",
+"label": "line3 b",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "line1_g",
+"label": "line1 g",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "line6_c",
+"label": "is line6 c ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "spouse_first_name",
+"label": "spouse first name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "income_line8",
+"label": "income line8",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "standard_deductions_spouse_is_dependent",
+"label": "is standard deductions spouse is dependent ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "standard_deductions_spouse_itemizes",
+"label": "is standard deductions spouse itemizes ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "line6_b",
+"label": "line6 b",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"line3_b": "0",
+"line1_g": "0",
+"line6_c": true,
+"spouse_first_name": null,
+"income_line8": "0",
+"standard_deductions_spouse_is_dependent": false,
+"standard_deductions_spouse_itemizes": true,
+"line6_b": "6488"
+}
+},
+{
+"id": 44,
+"img": "data/v6/mixed/p/224.jpg",
+"look": "de80b199052952d5e9386f5475e92aa8",
+"type": "patent",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "latest_patent_status",
+"label": "latest patent status (one of: A, B1, B2, C, D)",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "latest_patent_number",
+"label": "latest patent number",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "patent_status",
+"label": "patent status (one of: A, B1, B2, C, D)",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "latest_patent_name",
+"label": "latest patent name",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"latest_patent_status": "A",
+"latest_patent_number": "5838560",
+"patent_status": "B2",
+"latest_patent_name": "Kovacek"
+}
+},
+{
+"id": 45,
+"img": "data/v6/mixed/p/226.jpg",
+"look": "398214de6a37bc26bd842d69ac4f52b9",
+"type": "petition_form",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "header_state",
+"label": "header state",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "witness_residence",
+"label": "witness residence",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_county",
+"label": "header county",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "witness_date",
+"label": "witness date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "header_election_date",
+"label": "header election date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "candidate_residence",
+"label": "candidate residence",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_title",
+"label": "header title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "witness_name",
+"label": "witness name",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"header_state": "New York",
+"witness_residence": "349 Weissnat Inlet, 13564",
+"header_county": "Cheshire",
+"witness_date": "2025-02-18",
+"header_election_date": "2025-10-07",
+"candidate_residence": "28402 Ardith Divide, Cassandraville, NY 49165-8719",
+"header_title": "DEMOCRATIC DESIGNATING PETITION",
+"witness_name": "Clayton Bayer"
+}
+},
+{
+"id": 46,
+"img": "data/v6/mixed/p/229.png",
+"look": "f3f31805972812486f9304f48f58e2d6",
+"type": "shift_schedule",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "week_start_date",
+"label": "week start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "facility",
+"label": "facility",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"week_start_date": "2026-02-11",
+"title": "Staff Shift Schedule",
+"facility": "North Heaven Medical Center"
+}
+},
+{
+"id": 47,
+"img": "data/sets/fresh_mixed/047.png",
+"look": "7a815e77de5d7001a03217b059ebdf19",
+"type": "chart",
+"damage": "PHOTO",
+"fields": [
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"title": "Real Estate Market Analysis Report"
+}
+},
+{
+"id": 48,
+"img": "data/v6/mixed/p/236.jpg",
+"look": "ea586292bbdb5a61f05c959fdff96197",
+"type": "form_1040",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "line4_b",
+"label": "line4 b",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "age_blindness_spouse_blind",
+"label": "is age blindness spouse blind ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "spouse_middle_initial",
+"label": "spouse middle initial",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "standard_deductions_spouse_is_dependent",
+"label": "is standard deductions spouse is dependent ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "address_zip_code",
+"label": "address zip code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "line1_i",
+"label": "line1 i",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "filing_status_non_resident",
+"label": "is filing status non resident ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "tax_period_date_start",
+"label": "tax period date start",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"line4_b": "0",
+"age_blindness_spouse_blind": true,
+"spouse_middle_initial": null,
+"standard_deductions_spouse_is_dependent": false,
+"address_zip_code": "57292",
+"line1_i": "7976",
+"filing_status_non_resident": false,
+"tax_period_date_start": "1/01"
+}
+},
+{
+"id": 49,
+"img": "data/v6/mixed/p/239.jpg",
+"look": "ffbc12318411e9a6b04a90d009f90b28",
+"type": "patent",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "latest_patent_name",
+"label": "latest patent name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "technology_category",
+"label": "technology category",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patent_number",
+"label": "patent number",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"latest_patent_name": "Mertz et al.",
+"technology_category": "E75T",
+"patent_number": "8182547"
+}
+},
+{
+"id": 50,
+"img": "data/v6/mixed/p/241.png",
+"look": "4d001c9d9102ef0d228d6c3a00779a25",
+"type": "petition_form",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "candidate_position",
+"label": "candidate position",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_election_date",
+"label": "header election date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "header_state",
+"label": "header state",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_county",
+"label": "header county",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "witness_date",
+"label": "witness date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "candidate_name",
+"label": "candidate name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "witness_name",
+"label": "witness name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_title",
+"label": "header title",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"candidate_position": "New York State Senator - 6th District",
+"header_election_date": "2025-08-09",
+"header_state": "New York",
+"header_county": "Hancock County",
+"witness_date": "2025-02-18",
+"candidate_name": "Leigh Yundt",
+"witness_name": "Courtney Ritchie",
+"header_title": "DEMOCRATIC DESIGNATING PETITION"
+}
+},
+{
+"id": 51,
+"img": "data/v6/mixed/p/244.jpg",
+"look": "007093b36db9e99904376661618cad31",
+"type": "shift_schedule",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "facility",
+"label": "facility",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "week_start_date",
+"label": "week start date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"facility": "Rolfsonfield Medical Center",
+"title": "Staff Shift Schedule",
+"week_start_date": "2025-07-08"
+}
+},
+{
+"id": 52,
+"img": "data/sets/fresh_mixed/052.png",
+"look": "425a857f33e97c311632cb245daaf3cc",
+"type": "chart",
+"damage": "PHOTO",
+"fields": [
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"title": "Global Food Consumption by Region"
+}
+},
+{
+"id": 53,
+"img": "data/v6/mixed/p/250.jpg",
+"look": "41ca989f7456367cb17e5f1b83fd0366",
+"type": "equipment_inspection",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "equipment_info_inspector",
+"label": "equipment info inspector",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "equipment_info_department",
+"label": "equipment info department",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "equipment_info_inspection_date",
+"label": "equipment info inspection date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "equipment_info_id",
+"label": "equipment info id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "overall_status_passed_inspection",
+"label": "is overall status passed inspection ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "overall_status_next_inspection_due",
+"label": "overall status next inspection due",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "equipment_info_model",
+"label": "equipment info model",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"equipment_info_inspector": "Marcus Vandervort",
+"equipment_info_department": "Emergency Room",
+"equipment_info_inspection_date": "2025-02-12",
+"equipment_info_id": "QT3OCF59",
+"overall_status_passed_inspection": false,
+"overall_status_next_inspection_due": "2025-08-27",
+"equipment_info_model": "Cormier, Orn and Funk s7JK"
+}
+},
+{
+"id": 54,
+"img": "data/v6/mixed/p/252.jpg",
+"look": "cc6c0419b9d3f84ee658e741536d6acf",
+"type": "glossary",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "page_number",
+"label": "page number",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"title": "Financial Glossary",
+"page_number": "2"
+}
+},
+{
+"id": 55,
+"img": "data/v6/mixed/p/256.jpg",
+"look": "9ea94d463ec793607a90ca819c982f0e",
+"type": "petition_form",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "header_county",
+"label": "header county",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "candidate_residence",
+"label": "candidate residence",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "candidate_position",
+"label": "candidate position",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_title",
+"label": "header title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "witness_residence",
+"label": "witness residence",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "witness_name",
+"label": "witness name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_state",
+"label": "header state",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "candidate_name",
+"label": "candidate name",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"header_county": "Cornwall",
+"candidate_residence": "60257 Strosin Bridge, South Nanniefield, NY 61522",
+"candidate_position": "New York State Senator - 6th District",
+"header_title": "DEMOCRATIC DESIGNATING PETITION",
+"witness_residence": "28351 Hayes Mills, 09109-4636",
+"witness_name": "Mrs. Marianne McLaughlin DVM",
+"header_state": "New York",
+"candidate_name": "Casey Baumbach"
+}
+},
+{
+"id": 56,
+"img": "data/v6/mixed/p/259.jpg",
+"look": "904e8ec9d747e647745f6a7ea906baf1",
+"type": "shift_schedule",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "week_start_date",
+"label": "week start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "facility",
+"label": "facility",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"week_start_date": "2025-08-13",
+"title": "Staff Shift Schedule",
+"facility": "Fort Haileyport Medical Center"
+}
+},
+{
+"id": 57,
+"img": "data/v6/mixed/p/265.jpg",
+"look": "18b14baa300b959ecb3eabb20602e460",
+"type": "equipment_inspection",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "equipment_info_inspection_date",
+"label": "equipment info inspection date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "overall_status_passed_inspection",
+"label": "is overall status passed inspection ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "equipment_info_model",
+"label": "equipment info model",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "equipment_info_id",
+"label": "equipment info id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "overall_status_next_inspection_due",
+"label": "overall status next inspection due",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "equipment_info_department",
+"label": "equipment info department",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"equipment_info_inspection_date": "2025-02-11",
+"overall_status_passed_inspection": false,
+"equipment_info_model": "Schneider and Sons tT4Q",
+"equipment_info_id": "74LQ1GHC",
+"overall_status_next_inspection_due": "2025-06-17",
+"equipment_info_department": "Radiology"
+}
+},
+{
+"id": 58,
+"img": "data/v6/mixed/p/267.jpg",
+"look": "cb52dcdb1f0c331ac341fb1602450a93",
+"type": "glossary",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "page_number",
+"label": "page number",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"page_number": "2",
+"title": "Automotive Glossary"
+}
+},
+{
+"id": 59,
+"img": "data/v6/mixed/p/274.jpg",
+"look": "d4060d85128b170cc12d1753452812bf",
+"type": "shift_schedule",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "facility",
+"label": "facility",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "week_start_date",
+"label": "week start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"facility": "Shreveport Medical Center",
+"week_start_date": "2025-12-17",
+"title": "Staff Shift Schedule"
+}
+},
+{
+"id": 60,
+"img": "data/v6/mixed/p/278.jpg",
+"look": "6e4b92b32124f05031236cd55615d370",
+"type": "commercial_lease_agreement",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "lease_months",
+"label": "lease months",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "premises_square_feet",
+"label": "premises square feet",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "premises_street_address",
+"label": "premises street address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "lessor_state",
+"label": "lessor state",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "lessee_state",
+"label": "lessee state",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "premises_space_type",
+"label": "premises space type (one of: Office Space, Retail Space, Warehouse, Industrial Space)",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "lessor_street_address",
+"label": "lessor street address",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"lease_months": "10",
+"premises_square_feet": "5428",
+"premises_street_address": "552 Ortiz Springs",
+"date": "2025-04-24",
+"lessor_state": "California",
+"lessee_state": "California",
+"premises_space_type": "Industrial Space",
+"lessor_street_address": "15394 Patsy Flats"
+}
+},
+{
+"id": 61,
+"img": "data/v6/mixed/p/280.jpg",
+"look": "79eccba5b4c313dffc1cc7aeecfffa58",
+"type": "equipment_inspection",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "equipment_info_model",
+"label": "equipment info model",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "equipment_info_id",
+"label": "equipment info id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "equipment_info_inspection_date",
+"label": "equipment info inspection date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "equipment_info_inspector",
+"label": "equipment info inspector",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "overall_status_next_inspection_due",
+"label": "overall status next inspection due",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "overall_status_passed_inspection",
+"label": "is overall status passed inspection ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"equipment_info_model": "Osinski Inc Gipm",
+"equipment_info_id": "DDNJXJ48",
+"equipment_info_inspection_date": "2025-02-11",
+"equipment_info_inspector": "Elisa Conn-Parker MD",
+"overall_status_next_inspection_due": "2025-08-24",
+"overall_status_passed_inspection": true
+}
+},
+{
+"id": 62,
+"img": "data/v6/mixed/p/282.jpg",
+"look": "734ffb124d3f712cc33914b38c3007c9",
+"type": "glossary",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "page_number",
+"label": "page number",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"page_number": "2",
+"title": "Automotive Glossary"
+}
+},
+{
+"id": 63,
+"img": "data/v6/mixed/p/286.png",
+"look": "6e803af270f48adfeb19b4fdf1d4d673",
+"type": "petition_form",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "header_state",
+"label": "header state",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "candidate_residence",
+"label": "candidate residence",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "candidate_position",
+"label": "candidate position",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_title",
+"label": "header title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "witness_name",
+"label": "witness name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "witness_date",
+"label": "witness date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "candidate_name",
+"label": "candidate name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "witness_residence",
+"label": "witness residence",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"header_state": "New York",
+"candidate_residence": "7798 W High Street, Brekkeshire, NY 65160",
+"candidate_position": "New York State Senator - 6th District",
+"header_title": "DEMOCRATIC DESIGNATING PETITION",
+"witness_name": "Mr. Brent Koss",
+"witness_date": "2025-02-18",
+"candidate_name": "Mr. Dean Mayert",
+"witness_residence": "50230 Ruecker Trace, 55826"
+}
+},
+{
+"id": 64,
+"img": "data/v6/mixed/p/289.jpg",
+"look": "096aead941863f0eee9b74f7dd3618a0",
+"type": "shift_schedule",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "week_start_date",
+"label": "week start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "facility",
+"label": "facility",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"title": "Staff Shift Schedule",
+"week_start_date": "2025-06-16",
+"facility": "Pomona Medical Center"
+}
+},
+{
+"id": 65,
+"img": "data/v6/mixed/p/294.jpg",
+"look": "c56b6c37a286b6d7711e83c1c812a8a7",
+"type": "delivery_note",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "to_attention",
+"label": "to attention",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_company_name",
+"label": "to company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_vat_number",
+"label": "to vat number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_reference",
+"label": "to reference",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_location",
+"label": "to location",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_project_name",
+"label": "header project name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from_location",
+"label": "from location",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from_reference",
+"label": "from reference",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"to_attention": "Donald Anderson",
+"to_company_name": "Roob, Upton and Lueilwitz",
+"to_vat_number": "VAT-0427970311",
+"to_reference": "PO-7LBGMUYQ",
+"to_location": "9544 Reilly Harbor",
+"header_project_name": "Retrofit - North Kaylahcester Office Building",
+"from_location": "9720 Martin Luther King Drive",
+"from_reference": "DN-WUCYD3G5"
+}
+},
+{
+"id": 66,
+"img": "data/v6/mixed/p/296.jpg",
+"look": "e9b977b66b93ec32d8339280015f86e9",
+"type": "form_1040",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "income_line12",
+"label": "income line12",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "standard_deductions_spouse_is_dependent",
+"label": "is standard deductions spouse is dependent ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "filing_status_mfs",
+"label": "is filing status mfs ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "tax_period_date_start",
+"label": "tax period date start",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "income_line11",
+"label": "income line11",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "address_zip_code",
+"label": "address zip code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "spouse_ssn",
+"label": "spouse ssn",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "income_line8",
+"label": "income line8",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"income_line12": "0",
+"standard_deductions_spouse_is_dependent": false,
+"filing_status_mfs": false,
+"tax_period_date_start": "1/01",
+"income_line11": "125810",
+"address_zip_code": "04527",
+"spouse_ssn": null,
+"income_line8": "5550"
+}
+},
+{
+"id": 67,
+"img": "data/v6/mixed/p/300.png",
+"look": "38b70bbd11045aff0475f042047475c8",
+"type": "pay_in_sheet",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "manager",
+"label": "manager",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "dist_number",
+"label": "dist number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"manager": "Darryl Thompson",
+"title": "Pay-In Sheet",
+"dist_number": "491285",
+"date": "2025-07"
+}
+},
+{
+"id": 68,
+"img": "data/sets/fresh_mixed/068.png",
+"look": "768d939679bc9b38c1d25179c98b8cfd",
+"type": "shift_schedule",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "week_start_date",
+"label": "week start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "facility",
+"label": "facility",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"title": "Staff Shift Schedule",
+"week_start_date": "2026-02-02",
+"facility": "West Jamaal Medical Center"
+}
+},
+{
+"id": 69,
+"img": "data/v6/mixed/p/307.png",
+"look": "d98cec988313f3b4130f63956e537763",
+"type": "chart",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "sample_size2024",
+"label": "sample size2024",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "sample_size2023",
+"label": "sample size2023",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"sample_size2024": "724",
+"sample_size2023": "691"
+}
+},
+{
+"id": 70,
+"img": "data/v6/mixed/p/309.jpg",
+"look": "5638de9472faf20b1f57d54b60aa6d4f",
+"type": "delivery_note",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "to_tel",
+"label": "to tel",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_attention",
+"label": "to attention",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from_vat_number",
+"label": "from vat number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from_reference",
+"label": "from reference",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_email",
+"label": "to email",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_reference",
+"label": "to reference",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from_tel",
+"label": "from tel",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_location",
+"label": "to location",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"to_tel": "653.691.0384 x4233",
+"to_attention": "Charlene Borer",
+"from_vat_number": "VAT-9439967504",
+"from_reference": "DN-AAA58LLE",
+"to_email": "Brennan_Sanford@yahoo.com",
+"to_reference": "PO-ATK7JH1B",
+"from_tel": "(309) 398-4365 x72928",
+"to_location": "95710 Abner Stravenue"
+}
+},
+{
+"id": 71,
+"img": "data/v6/mixed/p/314.png",
+"look": "b097ce649817184251501531c3d6a895",
+"type": "patent",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "patent_number",
+"label": "patent number",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "latest_patent_date",
+"label": "latest patent date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "latest_patent_status",
+"label": "latest patent status (one of: A, B1, B2, C, D)",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"patent_number": "6528716",
+"latest_patent_date": "8/1962",
+"latest_patent_status": "A"
+}
+},
+{
+"id": 72,
+"img": "data/v6/mixed/p/316.png",
+"look": "c4b36b98ab613a2454ef245a83ee0746",
+"type": "petition_form",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "candidate_position",
+"label": "candidate position",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "witness_date",
+"label": "witness date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "header_county",
+"label": "header county",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "candidate_name",
+"label": "candidate name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_state",
+"label": "header state",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_election_date",
+"label": "header election date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "header_title",
+"label": "header title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "candidate_residence",
+"label": "candidate residence",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"candidate_position": "New York State Senator - 6th District",
+"witness_date": "2025-02-18",
+"header_county": "North Yorkshire",
+"candidate_name": "Alberto Kunde",
+"header_state": "New York",
+"header_election_date": "2025-04-13",
+"header_title": "DEMOCRATIC DESIGNATING PETITION",
+"candidate_residence": "28581 Sigmund Parks, East Christianaville, NY 80883-3078"
+}
+},
+{
+"id": 73,
+"img": "data/v6/mixed/p/320.jpg",
+"look": "1602a92a7a3d84b4b2c85392a53c2c67",
+"type": "shipping_invoice",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "most_recent_shipment_service_type",
+"label": "most recent shipment service type",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "most_recent_shipment_number",
+"label": "most recent shipment number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_city",
+"label": "sender city",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "recipient_zip_code",
+"label": "recipient zip code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "recipient_company",
+"label": "recipient company",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_company",
+"label": "sender company",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "document_number",
+"label": "document number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"most_recent_shipment_service_type": "Express Worldwide",
+"most_recent_shipment_number": "6578747174",
+"sender_city": "Mcallen",
+"recipient_zip_code": "74036-8797",
+"recipient_company": "Purdy LLC",
+"sender_company": "Ullrich, Wisoky And Herman",
+"issue_date": "01-15-1997",
+"document_number": "PZWUMMBASE"
+}
+},
+{
+"id": 74,
+"img": "data/v6/mixed/p/325.jpg",
+"look": "5b4a1289616a06bfad74dfe3f6945a2c",
+"type": "equipment_inspection",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "equipment_info_model",
+"label": "equipment info model",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "overall_status_passed_inspection",
+"label": "is overall status passed inspection ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "overall_status_next_inspection_due",
+"label": "overall status next inspection due",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "equipment_info_id",
+"label": "equipment info id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "equipment_info_inspection_date",
+"label": "equipment info inspection date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"equipment_info_model": "Mayer and Sons UHPS",
+"overall_status_passed_inspection": false,
+"overall_status_next_inspection_due": "2026-01-14",
+"equipment_info_id": "EIT0LS6B",
+"equipment_info_inspection_date": "2025-02-13"
+}
+},
+{
+"id": 75,
+"img": "data/v6/mixed/p/329.jpg",
+"look": "8ca9a04c90855ec67866131f5555b285",
+"type": "patent",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "latest_patent_date",
+"label": "latest patent date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "technology_category",
+"label": "technology category",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "latest_patent_name",
+"label": "latest patent name",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"latest_patent_date": "12/1965",
+"technology_category": "C29Y",
+"latest_patent_name": "Bailey"
+}
+},
+{
+"id": 76,
+"img": "data/v6/mixed/p/341.jpg",
+"look": "c9486d88641a593956701d2e54c2cd57",
+"type": "form_1040",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "address_address1",
+"label": "address address1",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "address_zip_code",
+"label": "address zip code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "address_address2",
+"label": "address address2",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "address_state",
+"label": "address state",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "line1_h",
+"label": "line1 h",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "digital_assets",
+"label": "is digital assets ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "line5_a",
+"label": "line5 a",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "age_blindness_born_before_january",
+"label": "is age blindness born before january ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"address_address1": "778 McLaughlin Burgs",
+"address_zip_code": "80202",
+"address_address2": null,
+"address_state": "CO",
+"line1_h": "4299",
+"digital_assets": true,
+"line5_a": "193",
+"age_blindness_born_before_january": false
+}
+},
+{
+"id": 77,
+"img": "data/v6/mixed/p/346.jpg",
+"look": "6948b2cf5681651ddc960b85f7e3ea73",
+"type": "petition_form",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "header_county",
+"label": "header county",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "witness_name",
+"label": "witness name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_title",
+"label": "header title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_election_date",
+"label": "header election date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "candidate_name",
+"label": "candidate name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "candidate_position",
+"label": "candidate position",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "witness_residence",
+"label": "witness residence",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_state",
+"label": "header state",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"header_county": "Fayette County",
+"witness_name": "Kayla O'Hara",
+"header_title": "DEMOCRATIC DESIGNATING PETITION",
+"header_election_date": "2025-06-06",
+"candidate_name": "Brent Bechtelar",
+"candidate_position": "New York State Senator - 6th District",
+"witness_residence": "941 Raina Estate, 44188",
+"header_state": "New York"
+}
+},
+{
+"id": 78,
+"img": "data/v6/mixed/p/349.png",
+"look": "c448a45061d10903c56d676d9e989052",
+"type": "shift_schedule",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "week_start_date",
+"label": "week start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "facility",
+"label": "facility",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"week_start_date": "2025-03-09",
+"title": "Staff Shift Schedule",
+"facility": "West Haven Medical Center"
+}
+},
+{
+"id": 79,
+"img": "data/v6/mixed/p/353.png",
+"look": "c054ba2b4e839580394fc325215f65ee",
+"type": "delivery_note",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "from_company_name",
+"label": "from company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_project_name",
+"label": "header project name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_email",
+"label": "to email",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_tel",
+"label": "to tel",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_location",
+"label": "to location",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_attention",
+"label": "to attention",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from_location",
+"label": "from location",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_company_name",
+"label": "to company name",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"from_company_name": "Baumbach - Friesen",
+"header_project_name": "Expansion - Methuen Town Factory",
+"to_email": "Tracey.Bins38@hotmail.com",
+"to_tel": "1-908-207-5284",
+"to_location": "839 Ullrich Greens",
+"to_attention": "Verna Maggio",
+"from_location": "2221 Veterans Memorial Drive",
+"to_company_name": "Baumbach - Larson"
+}
+},
+{
+"id": 80,
+"img": "data/sets/fresh_mixed/080.png",
+"look": "0c9f2da45ba7b50abb48de440ee0d043",
+"type": "form_1040",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "personal_info_last_name",
+"label": "personal info last name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "line1_h",
+"label": "line1 h",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "address_address1",
+"label": "address address1",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "income_line15",
+"label": "income line15",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "line6_a",
+"label": "line6 a",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "digital_assets",
+"label": "is digital assets ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "line2_b",
+"label": "line2 b",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "filing_status_mfs",
+"label": "is filing status mfs ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"personal_info_last_name": "Auer",
+"line1_h": "0",
+"address_address1": "73044 Allison Flats",
+"income_line15": "109243",
+"line6_a": "7672",
+"digital_assets": false,
+"line2_b": "7247",
+"filing_status_mfs": true
+}
+},
+{
+"id": 81,
+"img": "data/v6/mixed/p/359.jpg",
+"look": "c42e4a54aec604f8f4ce83cded40b0de",
+"type": "pay_in_sheet",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "manager",
+"label": "manager",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "dist_number",
+"label": "dist number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"manager": "Meredith Greenfelder",
+"title": "Pay-In Sheet",
+"dist_number": "279219",
+"date": "2025-11"
+}
+},
+{
+"id": 82,
+"img": "data/sets/fresh_mixed/082.png",
+"look": "14c9cf930ac6b0c8e6bb175fcefbf4ee",
+"type": "shipping_invoice",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "most_recent_shipment_number_of_shipments",
+"label": "most recent shipment number of shipments",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "recipient_zip_code",
+"label": "recipient zip code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "most_recent_shipment_number",
+"label": "most recent shipment number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "recipient_company",
+"label": "recipient company",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_address",
+"label": "sender address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_company",
+"label": "sender company",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_zip_code",
+"label": "sender zip code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"most_recent_shipment_number_of_shipments": "3",
+"recipient_zip_code": "34180",
+"most_recent_shipment_number": "1653937499",
+"recipient_company": "BEDNAR - SCHUMM",
+"sender_address": "4837 Lynn Keys",
+"sender_company": "YUNDT, ROOB AND D'AMORE",
+"sender_zip_code": "57274-3534",
+"issue_date": "10-31-1999"
+}
+},
+{
+"id": 83,
+"img": "data/v6/mixed/p/373.jpg",
+"look": "133b785b87f683639a9864d8487e11a0",
+"type": "pay_in_sheet",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "manager",
+"label": "manager",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "dist_number",
+"label": "dist number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"manager": "Cary Hoeger",
+"date": "2025-02",
+"dist_number": "135807",
+"title": "Pay-In Sheet"
+}
+},
+{
+"id": 84,
+"img": "data/v6/mixed/p/384.jpg",
+"look": "b468cabad1c6c58b8de00093a04bf2ad",
+"type": "glossary",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "title",
+"label": "title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "page_number",
+"label": "page number",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"title": "Financial Glossary",
+"page_number": "4"
+}
+},
+{
+"id": 85,
+"img": "data/v6/mixed/p/388.png",
+"look": "745aae99cfc7a1590e001e47b69528ca",
+"type": "petition_form",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "header_election_date",
+"label": "header election date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "candidate_name",
+"label": "candidate name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_state",
+"label": "header state",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "witness_residence",
+"label": "witness residence",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "candidate_residence",
+"label": "candidate residence",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "witness_name",
+"label": "witness name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "header_title",
+"label": "header title",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "witness_date",
+"label": "witness date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"header_election_date": "2025-05-27",
+"candidate_name": "Guy Bode",
+"header_state": "New York",
+"witness_residence": "3358 Rempel Avenue, 52662-4714",
+"candidate_residence": "493 Third Avenue, Lake Vellafort, NY 57207-4150",
+"witness_name": "Jessica Roob",
+"header_title": "DEMOCRATIC DESIGNATING PETITION",
+"witness_date": "2025-02-17"
+}
+},
+{
+"id": 86,
+"img": "data/v6/mixed/p/392.jpg",
+"look": "633802125fc128c7edfe1dc5110ee275",
+"type": "shipping_invoice",
+"damage": "LOW_QUALITY",
+"fields": [
+{
+"key": "most_recent_shipment_number",
+"label": "most recent shipment number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_company",
+"label": "sender company",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_city",
+"label": "sender city",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "recipient_company",
+"label": "recipient company",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "recipient_zip_code",
+"label": "recipient zip code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "recipient_address",
+"label": "recipient address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "document_number",
+"label": "document number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "client_number",
+"label": "client number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"most_recent_shipment_number": "1680725539",
+"sender_company": "PADBERG INC",
+"sender_city": "TRACY",
+"recipient_company": "MCGLYNN - PREDOVIC",
+"recipient_zip_code": "14819",
+"recipient_address": "995 Boyle Junction",
+"document_number": "QJFAH2WZ5U",
+"client_number": "408797953"
+}
+},
+{
+"id": 87,
+"img": "data/v6/mixed/p/395.png",
+"look": "6a3c99036e2d5d419be736a46601a2a2",
+"type": "delivery_note",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "to_vat_number",
+"label": "to vat number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_location",
+"label": "to location",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from_location",
+"label": "from location",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from_reference",
+"label": "from reference",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "from_company_name",
+"label": "from company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_email",
+"label": "to email",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_company_name",
+"label": "to company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "to_tel",
+"label": "to tel",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"to_vat_number": "VAT-4181985343",
+"to_location": "142 Woodland Close",
+"from_location": "27935 Verna Street",
+"from_reference": "DN-3FKX52S8",
+"from_company_name": "Gleason Inc",
+"to_email": "Doris.Dare@gmail.com",
+"to_company_name": "Welch, Aufderhar and Lynch",
+"to_tel": "887.854.9098 x232"
+}
+},
+{
+"id": 88,
+"img": "data/v6/mixed/p/397.jpg",
+"look": "d64bbe1267e6b86be067c18297aa5612",
+"type": "form_1040",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "line1_h",
+"label": "line1 h",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "age_blindness_born_before_january",
+"label": "is age blindness born before january ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "digital_assets",
+"label": "is digital assets ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "filing_status_qss",
+"label": "is filing status qss ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "address_zip_code",
+"label": "address zip code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "standard_deductions_spouse_is_dependent",
+"label": "is standard deductions spouse is dependent ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "standard_deductions_you_are_dependent",
+"label": "is standard deductions you are dependent ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "line4_a",
+"label": "line4 a",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"line1_h": "9289",
+"age_blindness_born_before_january": true,
+"digital_assets": false,
+"filing_status_qss": true,
+"address_zip_code": "81390",
+"standard_deductions_spouse_is_dependent": true,
+"standard_deductions_you_are_dependent": false,
+"line4_a": "9245"
+}
+},
+{
+"id": 89,
+"img": "data/v6/mixed/p/406.jpg",
+"look": "ae41595e6e89014b4e7dd01657de69b2",
+"type": "shipping_invoice",
+"damage": "HIGH_QUALITY",
+"fields": [
+{
+"key": "document_number",
+"label": "document number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "most_recent_shipment_base_charge",
+"label": "most recent shipment base charge",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "sender_company",
+"label": "sender company",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "most_recent_shipment_reference_number",
+"label": "most recent shipment reference number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "recipient_city",
+"label": "recipient city",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "most_recent_shipment_number_of_shipments",
+"label": "most recent shipment number of shipments",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "sender_address",
+"label": "sender address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "most_recent_shipment_number",
+"label": "most recent shipment number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"document_number": "DY2HEMVMDL",
+"most_recent_shipment_base_charge": "174.77",
+"sender_company": "Moen - Howell",
+"most_recent_shipment_reference_number": "TWFYIFEETP",
+"recipient_city": "Lake Carrieport",
+"most_recent_shipment_number_of_shipments": "3",
+"sender_address": "8098 Schaefer Extension",
+"most_recent_shipment_number": "4329276781"
+}
+},
+{
+"id": 90,
+"img": "data/sets/fresh_mixed/090.png",
+"look": "91d80d0ae21b7b626b8ba5ef5199e3f4",
+"type": "commercial_lease_agreement",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "lease_end_date",
+"label": "lease end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "lease_years",
+"label": "lease years",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "lessor_state",
+"label": "lessor state",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "lessor_name",
+"label": "lessor name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "lease_start_date",
+"label": "lease start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "premises_square_feet",
+"label": "premises square feet",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "premises_space_type",
+"label": "premises space type (one of: Office Space, Retail Space, Warehouse, Industrial Space)",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "rent_security_deposit",
+"label": "rent security deposit",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"lease_end_date": "2030-04-11",
+"lease_years": "5",
+"lessor_state": "California",
+"lessor_name": "Travis Moen",
+"lease_start_date": "2025-03-11",
+"premises_square_feet": "3393",
+"premises_space_type": "Industrial Space",
+"rent_security_deposit": "9411"
+}
+},
+{
+"id": 91,
+"img": "data/sets/fresh_mixed/091.png",
+"look": "839a1cc28d7e1ea6ec04db9941b2746b",
+"type": "form_1040",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "address_zip_code",
+"label": "address zip code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "line1_a",
+"label": "line1 a",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "filing_status_hoh",
+"label": "is filing status hoh ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "address_city",
+"label": "address city",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "standard_deductions_you_are_dependent",
+"label": "is standard deductions you are dependent ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "spouse_middle_initial",
+"label": "spouse middle initial",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "line6_a",
+"label": "line6 a",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "line6_c",
+"label": "is line6 c ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"address_zip_code": "82446",
+"line1_a": "86630",
+"filing_status_hoh": true,
+"address_city": "Findlay",
+"standard_deductions_you_are_dependent": true,
+"spouse_middle_initial": null,
+"line6_a": "0",
+"line6_c": true
+}
+},
+{
+"id": 92,
+"img": "data/v6/mixed/p/414.png",
+"look": "b19041004de478b830e0bc23e4de7c32",
+"type": "patent",
+"damage": "CLEAN",
+"fields": [
+{
+"key": "latest_patent_date",
+"label": "latest patent date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "patent_number",
+"label": "patent number",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "latest_patent_number",
+"label": "latest patent number",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "patent_status",
+"label": "patent status (one of: A, B1, B2, C, D)",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"latest_patent_date": "12/2004",
+"patent_number": "8642533",
+"latest_patent_number": "8142339",
+"patent_status": "C"
+}
+}
+]

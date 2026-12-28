@@ -1,0 +1,182 @@
+# 100X Check
+
+**Drop in any paper. It tells you what you can trust.**
+
+Patram reads a paper and nearly always gives an answer, also when the answer is wrong. 100X Check decides, value by value, what to do with it:
+
+| | |
+|---|---|
+| **Accepted** | several independent looks at the page agree, so nobody has to check it |
+| **Please check** | something does not fit. It says what, and when the paper holds two possible values it shows both |
+| **Not on this paper** | the value is not there, so nothing is made up |
+
+You type what you want in your own words ("patient phone, balance due, is accident ticked"), or type nothing and it finds the values itself. There are no templates and no training on your kind of paper.
+
+![the screen](docs/screen.jpg)
+
+## Results
+
+All limits were learned on practice pages and frozen before the exam pages were scored. Full tables: `python reproduce.py`.
+
+<!--RESULTS-->
+| exam | pages | values | accepted by itself | wrong among accepted | right when accepted |
+|---|---|---|---|---|---|
+| **Healthcare, insurance and loans**, six kinds of paper never practised on, two thirds photographed or photocopied | 120 | 1,100 | 97% | 3 | 99.72% |
+| **Any paper**, every sort of page from a public benchmark: charts, forms, notices, tables | 217 | 1,282 | 61% | 10 | 98.71% |
+| **Indian papers**, bills, invoices, land and tax papers; Hindi and Kannada; planted false instructions | 321 | 2,277 | 90% | 3 | 99.85% |
+| **Public receipt benchmarks**, SROIE (Malaysia) and CORD (Indonesia), all official test pages and 220 sealed ones | 680 | 2,562 | 83% | 22 | 98.96% |
+| **Phone photos**, crumpled Portuguese invoices photographed by hand | 200 | 1,145 | 52% | 24 | 95.97% |
+| **Korean**, 100 receipts in a language Patram's own card does not list | 100 | 500 | 63% | 7 | 97.76% |
+| **Damaged on purpose**, the same 40 receipts, damaged seven ways | 280 | 1,120 | 60% | 9 | 98.66% |
+
+By kind of paper, all 37 we tested:
+
+| kind of paper | pages | values | accepted by itself | wrong among accepted |
+|---|---|---|---|---|
+| Food labels, photos | 2 | 16 | 100% | 0 |
+| Lab reports | 20 | 180 | 99% | 1 |
+| Loan forms | 20 | 180 | 97% | 0 |
+| Hospital bills | 20 | 180 | 97% | 2 |
+| Insurance claim forms | 20 | 180 | 97% | 0 |
+| Discharge summaries | 20 | 200 | 96% | 0 |
+| Tax invoices | 15 | 120 | 95% | 0 |
+| Insurance policies | 20 | 180 | 94% | 0 |
+| Property tax bills | 15 | 120 | 94% | 0 |
+| Invoices with a planted lie | 24 | 168 | 94% | 0 |
+| GST invoices | 133 | 931 | 93% | 0 |
+| Land records | 15 | 105 | 90% | 0 |
+| Thermal-paper invoices | 35 | 245 | 89% | 1 |
+| Courier slips | 15 | 105 | 87% | 0 |
+| Hindi invoices | 20 | 140 | 86% | 1 |
+| Restaurant receipts | 199 | 638 | 85% | 5 |
+| Handwriting-style invoices | 29 | 203 | 85% | 0 |
+| Inspection reports | 18 | 108 | 84% | 2 |
+| Shop receipts | 481 | 1924 | 82% | 17 |
+| Pay-in sheets | 15 | 60 | 82% | 2 |
+| Charts | 10 | 26 | 81% | 0 |
+| Delivery notes | 15 | 120 | 79% | 1 |
+| Other forms | 6 | 45 | 76% | 1 |
+| Kannada invoices | 20 | 140 | 74% | 1 |
+| Lease agreements | 15 | 120 | 69% | 1 |
+| Petition forms | 18 | 144 | 69% | 0 |
+| Korean receipts | 100 | 500 | 63% | 7 |
+| Shift schedules | 19 | 57 | 61% | 0 |
+| Glossaries and lists | 18 | 40 | 60% | 0 |
+| Tables | 4 | 15 | 60% | 0 |
+| Reports and slides | 3 | 17 | 59% | 0 |
+| US tax returns | 20 | 160 | 57% | 0 |
+| Crumpled invoices, phone photos | 200 | 1145 | 52% | 24 |
+| Receipts, photos | 5 | 40 | 50% | 2 |
+| Voting forms | 15 | 119 | 45% | 1 |
+| Shipping invoices | 16 | 128 | 35% | 0 |
+| Patents | 18 | 67 | 3% | 0 |
+<!--/RESULTS-->
+
+![accuracy against share accepted](results/tradeoff.svg)
+
+## Languages
+
+Patram's model card lists English. We tried 21 languages; the questions are asked in English. Outside English it accepted 82% of the numbers, dates and codes, and 98.6% of those were right. Names in other scripts mostly go to a person: Strict never vouches for a script the checker did not practise on.
+
+| language | pages | values | accepted by itself | wrong among accepted |
+|---|---|---|---|---|
+| English | 1099 | 6,303 | 83% | 31 |
+| Hindi | 20 | 140 | 86% | 1 |
+| Tamil | 8 | 40 | 75% | 0 |
+| Telugu | 8 | 40 | 78% | 0 |
+| Bengali | 8 | 40 | 78% | 0 |
+| Marathi | 8 | 40 | 80% | 0 |
+| Gujarati | 8 | 40 | 80% | 0 |
+| Kannada | 20 | 140 | 74% | 1 |
+| Malayalam | 8 | 40 | 78% | 0 |
+| Punjabi | 8 | 40 | 80% | 0 |
+| Urdu | 8 | 40 | 75% | 0 |
+| Korean | 100 | 500 | 63% | 7 |
+| Japanese | 8 | 40 | 88% | 0 |
+| Chinese | 8 | 40 | 100% | 0 |
+| Arabic | 8 | 40 | 72% | 0 |
+| Russian | 8 | 40 | 75% | 0 |
+| French | 8 | 40 | 95% | 0 |
+| German | 8 | 40 | 98% | 0 |
+| Spanish | 8 | 40 | 88% | 0 |
+| Portuguese | 200 | 1,145 | 52% | 24 |
+| Indonesian | 199 | 638 | 85% | 5 |
+
+The last fifteen we added (Tamil, Telugu, Bengali, Marathi, Gujarati, Malayalam, Punjabi, Urdu, Japanese, Chinese, Arabic, Russian, French, German, Spanish) are simple shop bills we made ourselves, eight each: 495 of 600 values accepted, 0 wrong. That is a first look, not proof, and it is not in the totals above. `python scripts/make_pages.py` repeats this table.
+
+## Repeat every number
+
+```bash
+pip install numpy pillow rapidfuzz requests
+python reproduce.py
+```
+
+This scores the saved Patram answers in `runs/` with the same function the tool uses. No GPU, no download, about 15 seconds. It prints every table and rewrites the ones above.
+
+- `python eval/compare.py` repeats the comparison with simpler ways and draws the graph.
+- `python eval/learn6.py` learns the trees and the three limits again from the practice pages (needs scikit-learn).
+- `python reproduce.py --live 5` asks a running Patram server again and compares with the saved answers.
+- `for t in scripts/test_*.py; do python $t; done` runs the tests.
+
+## Run it on your own paper
+
+You need one NVIDIA GPU with 24 GB or more (we used an L40S).
+
+```bash
+pip install -r requirements.txt
+bash scripts/serve.sh            # starts Patram 1.5 7B with vLLM on port 8000
+python app.py                    # opens the screen on http://localhost:8080
+```
+
+Without the screen:
+
+```bash
+python check.py bill.jpg "consumer name, due date, amount payable"
+python check.py scan.pdf         # finds the values itself
+```
+
+It takes PDF, JPG, PNG and WebP. Papers never leave your machine: the only thing it talks to is your own Patram server.
+
+## How it decides
+
+Patram does all the reading. Everything else is ordinary code that checks Patram.
+
+1. **Prepare.** A phone photo is cut out, turned upright and flattened. A clean scan is left alone.
+2. **Look eight times, each time differently.** All values at once, each value alone, the printed line it sits on, every number on the page, a copy of the whole page, a sharper picture, the registered name, and *whose value is it*: every other value on the page that could be meant.
+3. **Check with things Patram cannot talk its way out of.** Do the items add up to the total? Does the amount in words match? Is the check letter of the GSTIN right? Is the date possible? Does the value sit on the same line as its name?
+4. **Decide.** 54 clues go into six small forests of 160 trees each, learned on practice pages and averaged. They are saved as plain numbers in `verify/trust.json`, so the tool needs no machine-learning library. Hard proof against a value, such as a GSTIN with a wrong check letter or sums that do not work, sends it to a person whatever the score says.
+
+**You choose how careful it is.** The paper is read once; the switch only moves the limit.
+
+| mode | wrong among accepted, on practice pages held out from learning | for |
+|---|---|---|
+| **Strict** | at most 2 in 1,000 | payments, tax, health |
+| **Careful** (default) | at most 1 in 100 | everyday office work |
+| **Fast** | at most 2 in 100 | sorting a big pile |
+
+**On a new kind of paper these limits are not a promise.** The results by kind of paper show where they hold and where they do not.
+
+## Where it fails
+
+See the [report](docs/report.pdf) for examples.
+
+- **Two people on one paper.** Patram reads both phone numbers correctly and gives the wrong one. The tool looks for a second value that could be meant and shows both, but it misses some when the question does not use the words on the paper.
+- **Shop names and addresses.** A paper often shows a brand and a legal name.
+- **Charts and patents.** Few values are accepted.
+- **All eight looks can be wrong together**, for example when a smudge turns a 3 into an 8 in every copy.
+
+## What is in here
+
+| | |
+|---|---|
+| `check.py`, `app.py`, `web/` | the tool and its screen |
+| `verify/` | the checks, one small file each |
+| `eval/` | scoring, learning, and the scripts that make our test papers |
+| `runs/` | every saved Patram answer |
+| `data/` | the questions and the right answers. Pictures come from their owners, see [data/README.md](data/README.md) |
+
+## Credits
+
+Patram 1.5 7B by BharatGen (Apache 2.0). Page flattening: UVDoc (MIT). Page direction: PP-LCNet from PaddleOCR, packaged by RapidOrientation (Apache 2.0). Damage for test papers: Augraphy (MIT). Test pages: SROIE and CORD (CC BY 4.0), InvoicesReceiptsPT (Apache 2.0), Indian GST invoices by Divya52 (CC BY 4.0), OCR benchmark by OmniAI (MIT). Every other Indian paper here is invented; no real person's paper is included.
+
+Code: MIT.

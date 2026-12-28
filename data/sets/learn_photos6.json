@@ -1,0 +1,5302 @@
+[
+{
+"id": 0,
+"img": "data/sets/learn_photos6/000.png",
+"look": "13642e2037cc3b5f4d7e4f8ee97d2c7a",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "botaminuto",
+"date": "2018-08-19",
+"address": "centro comercial amoreiras, loja 5041 1070 lisboa",
+"total": "4.80",
+"iva_amount": "0.90",
+"invoice_number": "FTR 6/12364"
+}
+},
+{
+"id": 1,
+"img": "data/sets/learn_photos6/001.png",
+"look": "88006d2619d35a123fdec9910b243166",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "note",
+"date": "29/06/2018",
+"address": "praca dos restauradores n 58 1250-998 lisboa",
+"total": "3,19",
+"iva_amount": "0,60",
+"invoice_number": "FS DDH002/227873"
+}
+},
+{
+"id": 2,
+"img": "data/sets/learn_photos6/002.png",
+"look": "70de97a284a6068443e1a7e5f13df72f",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": null,
+"date": "2019-02-05",
+"address": null,
+"total": "62,20",
+"iva_amount": "11,63",
+"invoice_number": "N.31"
+}
+},
+{
+"id": 3,
+"img": "data/sets/learn_photos6/003.png",
+"look": "b8945bcda23ab33a7b278eeaf29b88d4",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": null,
+"date": "2019-05-16",
+"address": null,
+"total": "135.00",
+"iva_amount": "4.29",
+"invoice_number": "FR 19NG/6537"
+}
+},
+{
+"id": 4,
+"img": "data/sets/learn_photos6/004.png",
+"look": "b423b9a05b434acde1a186cd60120d70",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "casa das chaves",
+"date": "2019-05-03",
+"address": "r. bartolomeu dias, lote 16, lj.3 8200-096 albufeira",
+"total": "12,00",
+"iva_amount": "2,24",
+"invoice_number": "19FS 001/1284"
+}
+},
+{
+"id": 5,
+"img": "data/sets/learn_photos6/005.png",
+"look": "48125cf50034acb4cb6561a7637be9da",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "botaminuto",
+"date": "2018-11-16",
+"address": "centro comercial amoreiras, loja 5041 1070 lisboa",
+"total": "34.60",
+"iva_amount": "6.47",
+"invoice_number": "FTR 6/17926"
+}
+},
+{
+"id": 6,
+"img": "data/sets/learn_photos6/006.png",
+"look": "a0839a2d0794543e8ba0ee7f05bd52ec",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "pingo doce",
+"date": "2019-08-25",
+"address": "r actor antónio silva, n7, 1649-033",
+"total": "1,80",
+"iva_amount": "0,10",
+"invoice_number": "FT 34400041901010621/002975"
+}
+},
+{
+"id": 7,
+"img": "data/sets/learn_photos6/007.png",
+"look": "0c60c7be5abeb1ba00930794a5efe94c",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "brisa - concessão rodoviária s.a.",
+"date": "2019-05-13",
+"address": "quinta da torre da aguilha 2785-599 são domingos de rana",
+"total": "22,20",
+"iva_amount": null,
+"invoice_number": "FS 01281161902/0065754"
+}
+},
+{
+"id": 8,
+"img": "data/sets/learn_photos6/008.png",
+"look": "71d8a5e97d0b3a3907db3d695bcbff25",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "decathlon coimbra",
+"date": "2021-05-06",
+"address": "monte cabreira 1-1a 2610-017 amadora",
+"total": "36,80",
+"iva_amount": "6.88",
+"invoice_number": null
+}
+},
+{
+"id": 9,
+"img": "data/sets/learn_photos6/009.png",
+"look": "9c2611391e3237f1642a4f519e3999db",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "continente",
+"date": "14/07/2018",
+"address": "urbanizacao quinta da baleia lote 2 2655-378 ericeira",
+"total": "43,15",
+"iva_amount": "8,07",
+"invoice_number": "FS 005/030395"
+}
+},
+{
+"id": 10,
+"img": "data/sets/learn_photos6/010.png",
+"look": "aec7105c3b432355d2336937d7c71d18",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "metropolitano de lisboa, e.p.e",
+"date": "2019-12-06",
+"address": "avenida fontes pereira de melo n28 1069-095 lisboa",
+"total": "5",
+"iva_amount": null,
+"invoice_number": "FS 01081900/0084237"
+}
+},
+{
+"id": 11,
+"img": "data/sets/learn_photos6/011.png",
+"look": "1adb55d3b399d365fcaa2019d35e54a8",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "bp",
+"date": "2019-07-25",
+"address": "av. engº duarte pacheco 1070-100 lisboa",
+"total": "76,85",
+"iva_amount": "14,37",
+"invoice_number": "FS 27406_004/363327"
+}
+},
+{
+"id": 12,
+"img": "data/sets/learn_photos6/012.png",
+"look": "48b74d9aaf85d3cb0f569e93f720256c",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": null,
+"date": "2018-03-24",
+"address": "av jose malhoa n 16-1099-091 lisboa",
+"total": "36,69",
+"iva_amount": "6,86",
+"invoice_number": "FS 4366TPV1/180010116"
+}
+},
+{
+"id": 13,
+"img": "data/sets/learn_photos6/013.png",
+"look": "399f69420d7c7db419a737f6b89bf027",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "metro kids company",
+"date": "13-11-2020",
+"address": "c. c. alma shopping , loja nº 232",
+"total": "14",
+"iva_amount": "2.62",
+"invoice_number": "TVL 20140200/24566"
+}
+},
+{
+"id": 14,
+"img": "data/sets/learn_photos6/014.png",
+"look": "d541b7bf4fd686709cd45974fdcf4328",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "auchan",
+"date": "2019-11-24",
+"address": "trav. teixeira junior, 1 1300-553 lisboa",
+"total": "29.99",
+"iva_amount": "5.61",
+"invoice_number": "1240722019110000/127772"
+}
+},
+{
+"id": 15,
+"img": "data/sets/learn_photos6/015.png",
+"look": "1c34c3852d48742c50de904d9e911f96",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "pingo doce",
+"date": "2019-11-09",
+"address": "r actor antonio silva, n7, 1649-033 lisboa",
+"total": "12.17",
+"iva_amount": "1.72",
+"invoice_number": "FT 04420071902222312/000709"
+}
+},
+{
+"id": 16,
+"img": "data/sets/learn_photos6/016.png",
+"look": "7ffd152241cf0ab8e0d11b33bd1386fd",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "p.d. combustiveis lda",
+"date": "24/07/2019",
+"address": "8200 ferreiras",
+"total": "40.48",
+"iva_amount": "7.57",
+"invoice_number": "FT 61155100032019/00019826"
+}
+},
+{
+"id": 17,
+"img": "data/sets/learn_photos6/017.png",
+"look": "a8b9eb1e56c032d9c0f561d960f3b688",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": null,
+"date": null,
+"address": null,
+"total": "12.30",
+"iva_amount": "2.30",
+"invoice_number": "A / 3171"
+}
+},
+{
+"id": 18,
+"img": "data/sets/learn_photos6/018.png",
+"look": "8724159242a9f5403a56fa9b5132fd6c",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": null,
+"date": "2020-12-22",
+"address": "avenida fontes pereira de melo , n949 29 esq - 1050-120 lisboa",
+"total": "15,99",
+"iva_amount": "299",
+"invoice_number": "FS 001715012020/019008"
+}
+},
+{
+"id": 19,
+"img": "data/sets/learn_photos6/019.png",
+"look": "5cc8487464d03bc2889ffca27d4cba2a",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "botaminuto",
+"date": "2018-06-26",
+"address": "centro comercial amoreiras, loja 5041 1070 lisboa",
+"total": "17.30",
+"iva_amount": "3.24",
+"invoice_number": "FTR 6/9292"
+}
+},
+{
+"id": 20,
+"img": "data/sets/learn_photos6/020.png",
+"look": "323aeb7d52b37651d016084cd99856f3",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "100% açores",
+"date": "2021/03/06",
+"address": "rua carlos seixas , n º 123a r/c 3030-177 coimbra",
+"total": "8.00",
+"iva_amount": "1.50",
+"invoice_number": "A / 614"
+}
+},
+{
+"id": 21,
+"img": "data/sets/learn_photos6/021.png",
+"look": "1e6e17ea216b831971fb1a34e59f99ed",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "bp",
+"date": "2017-11-11",
+"address": "av mosenhor bastos 2520-206 peniche",
+"total": "24,76",
+"iva_amount": "4,63",
+"invoice_number": "FS 27060_003/086415"
+}
+},
+{
+"id": 22,
+"img": "data/sets/learn_photos6/022.png",
+"look": "e8792d41ba13996984732d437f021966",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "galp",
+"date": "2019-04-30",
+"address": "rua correia teles 20 b 1350-099lisboa",
+"total": "40,00",
+"iva_amount": "7.48",
+"invoice_number": "012010004110FAAA00000112722019/000004470"
+}
+},
+{
+"id": 23,
+"img": "data/sets/learn_photos6/023.png",
+"look": "c160b902c61dfe9392fe7b6947ff02d9",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "infraestruturas de portugal, sa",
+"date": "2018-05-23",
+"address": "praça da portagem 2809-013 almada",
+"total": "2,90",
+"iva_amount": null,
+"invoice_number": "FS 21011011802/0020903"
+}
+},
+{
+"id": 24,
+"img": "data/sets/learn_photos6/024.png",
+"look": "86da4f5b762d34d07d1b5d81b62faf1a",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "pingo doce",
+"date": "27-07-2019",
+"address": "r actor antónio silva, n7, 1649-033 lisboa",
+"total": "13,06",
+"iva_amount": "1,25",
+"invoice_number": "FS 04400031907201225/001698"
+}
+},
+{
+"id": 25,
+"img": "data/sets/learn_photos6/025.png",
+"look": "d3dd32c763d33ff6cb66b1f1cfb9b000",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "botaminuto",
+"date": "2018-06-26",
+"address": "comercial amoreiras, loja 5041 lisboa",
+"total": "14.20",
+"iva_amount": "2.66",
+"invoice_number": "FTR 6/9295"
+}
+},
+{
+"id": 26,
+"img": "data/sets/learn_photos6/026.png",
+"look": "3524fc262b51647f68cff431146d2f34",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "f. raminhos & filhos, lda",
+"date": "2019-07-26",
+"address": "do comercio n.62 8700 olhao",
+"total": "15,10",
+"iva_amount": "2,82",
+"invoice_number": "VD002.001994"
+}
+},
+{
+"id": 27,
+"img": "data/sets/learn_photos6/027.png",
+"look": "a5970feaa65586d5ffaa98150606b091",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "botaminuto",
+"date": "2018-06-29",
+"address": "centro comercial amoreiras, loja 5041 1070 lisboa",
+"total": "7.20",
+"iva_amount": "1.35",
+"invoice_number": "FTR 6/9443"
+}
+},
+{
+"id": 28,
+"img": "data/sets/learn_photos6/028.png",
+"look": "1fbcf6778bbe5eb08f9d5ddd82ceaa86",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "el corte ingles",
+"date": "05-05-2019",
+"address": "avenida antonio augusto de aguiar",
+"total": "69,90",
+"iva_amount": "13,07",
+"invoice_number": "FC 014019376A/000156"
+}
+},
+{
+"id": 29,
+"img": "data/sets/learn_photos6/029.png",
+"look": "5fb927503d06b26c4e7c0bb134aa173e",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "galp",
+"date": "24-09-19",
+"address": "qt s. jose dos quartos, apartado 2 2601-906castanhei",
+"total": "80.00",
+"iva_amount": "14.96",
+"invoice_number": "022010004669FAAA00000113462019/000025084"
+}
+},
+{
+"id": 30,
+"img": "data/sets/learn_photos6/030.png",
+"look": "c2db31396282b0f209de1e1798f33625",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "autovidreira, lda",
+"date": "2019-03-18",
+"address": "rua poço dos negros 1200-336 lisboa",
+"total": "19,00",
+"iva_amount": "3,55",
+"invoice_number": "FS N.121"
+}
+},
+{
+"id": 31,
+"img": "data/sets/learn_photos6/031.png",
+"look": "d5db97e4f1ebbe28c35f5640972171b6",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "botaminuto",
+"date": "2019-10-10",
+"address": "r. alfredo silva lt 18 arm1 2765-656 s.d.r",
+"total": "15.9",
+"iva_amount": "2.97",
+"invoice_number": "FTR 6/16341"
+}
+},
+{
+"id": 32,
+"img": "data/sets/learn_photos6/032.png",
+"look": "11ea9fe510fab55e10a3601b3a63c4a9",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": null,
+"date": "17/10/2019",
+"address": "quinta da mogueta sobreiro-mafra",
+"total": "40.00",
+"iva_amount": "7.48",
+"invoice_number": "FT 63342100052019/00007678"
+}
+},
+{
+"id": 33,
+"img": "data/sets/learn_photos6/033.png",
+"look": "f9e1264e0cb9e7cc44784df540c693ca",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "ferragens ideal da boavista, lda",
+"date": "2019-01-11",
+"address": "rua da boavista n-172 1200-070 lx",
+"total": "13,00",
+"iva_amount": "2,43",
+"invoice_number": "19FT 002/46"
+}
+},
+{
+"id": 34,
+"img": "data/sets/learn_photos6/034.png",
+"look": "5ab9d91da73220a73afef10a7a6449d8",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "cyber clube ericeira",
+"date": "2018-07-26",
+"address": "praça da republica 11 2655-347 ericeira",
+"total": "1,50",
+"iva_amount": "0,281",
+"invoice_number": "FSC 009/30724"
+}
+},
+{
+"id": 35,
+"img": "data/sets/learn_photos6/035.png",
+"look": "e9b0075ce8ba420a83565f875e77d2c9",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "100% açores",
+"date": "2021/03/03",
+"address": "rua carlos seixas , n º 123a r/c 3030-177 coimbra",
+"total": "17.38",
+"iva_amount": "3.25",
+"invoice_number": "A / 556"
+}
+},
+{
+"id": 36,
+"img": "data/sets/learn_photos6/036.png",
+"look": "9642a8de183412e9eabd7b6db87fe6f8",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "galp",
+"date": "2019/03/01",
+"address": "rua tomas fonseca",
+"total": "15.28",
+"iva_amount": "2.86",
+"invoice_number": "FR 1155475201911AVG/314"
+}
+},
+{
+"id": 37,
+"img": "data/sets/learn_photos6/037.png",
+"look": "50e18be26bd66f1dec9ff3a052641512",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "brisa - concessão rodoviária s.a.",
+"date": "2017-08-20",
+"address": "quinta da torre da aguilha edificio brisa 2785-599 sao domingos de rana",
+"total": "9,15",
+"iva_amount": null,
+"invoice_number": "FS 66141011702/0019388"
+}
+},
+{
+"id": 38,
+"img": "data/sets/learn_photos6/038.png",
+"look": "5f3f6c916c83cb304077a522b081431e",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "pingo doce",
+"date": "2019-09-26",
+"address": "r actor antónio silva, n7, 1649-033 lisboa",
+"total": "5,93",
+"iva_amount": "1,11",
+"invoice_number": "FT 04860041901010621/005402"
+}
+},
+{
+"id": 39,
+"img": "data/sets/learn_photos6/039.png",
+"look": "383d39c0014efa111871a4cb0da9e9d3",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "costa & costa lda",
+"date": "2019/05/14",
+"address": "rua joao das regras n.1 - b 1100-293 lisboa",
+"total": "1,05",
+"iva_amount": "0,20",
+"invoice_number": "A/47837"
+}
+},
+{
+"id": 40,
+"img": "data/sets/learn_photos6/040.png",
+"look": "55d7cc243e7a9859c7d1f84d688b7b4f",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "elencojasmim lda",
+"date": "2019-11-25",
+"address": "rua comandante germano dias 10 2780-247 oeiras",
+"total": "15.45",
+"iva_amount": "2.89",
+"invoice_number": "FAC 101/00023869"
+}
+},
+{
+"id": 41,
+"img": "data/sets/learn_photos6/041.png",
+"look": "715288a99c87643a03a3eba86633df5a",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "bp",
+"date": "2019-09-09",
+"address": "av. alm gago coutinho 1000-016 lisboa",
+"total": "6,00",
+"iva_amount": "1,12",
+"invoice_number": "FS 570061003/009451"
+}
+},
+{
+"id": 42,
+"img": "data/sets/learn_photos6/042.png",
+"look": "88fa23fed015de00db8d699d75536ccb",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "zara home",
+"date": "2021-01-12",
+"address": "almegue pla de st clara 3040-389 coimbra avenida fontes pereira de melo , n249 29 esq - 1050-120 lisboa",
+"total": "28,95",
+"iva_amount": "542",
+"invoice_number": "FS 001718012020/017597"
+}
+},
+{
+"id": 43,
+"img": "data/sets/learn_photos6/043.png",
+"look": "fe0edd3a5efe9252c01408cebd85dafc",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "ferragens g lemos lda",
+"date": "16-09-2019",
+"address": "rua da madalena 101 107 1100-319 lisboa",
+"total": "2.75",
+"iva_amount": "0.51",
+"invoice_number": "POS19V12/1916566"
+}
+},
+{
+"id": 44,
+"img": "data/sets/learn_photos6/044.png",
+"look": "b32e03325ff812cf427d57e2dc2b4ac7",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "fnac",
+"date": "2019-09-15",
+"address": "r prof carlos alberto mota pinto,n.9 6b 1070 - 374 lisboa",
+"total": "129,99",
+"iva_amount": "24,31",
+"invoice_number": "0010182019090000/016477"
+}
+},
+{
+"id": 45,
+"img": "data/sets/learn_photos6/045.png",
+"look": "ac4744115d883ba51f04110eec941a00",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "nova gama gourmet sa",
+"date": "2021-04-10",
+"address": "bairro norton de matos , 56 a 58 3030-017 coimbra",
+"total": "3.70",
+"iva_amount": "0.17",
+"invoice_number": "FS 305/232388"
+}
+},
+{
+"id": 46,
+"img": "data/sets/learn_photos6/046.png",
+"look": "0d6ca60d01206124eed84f0abada801d",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "brisa - concessão rodoviária s.a.",
+"date": "2019-05-13",
+"address": "quinta da torre da aguilha 2785-599 são domingos de rana",
+"total": "20,95",
+"iva_amount": null,
+"invoice_number": "FS 02221061902/0008207"
+}
+},
+{
+"id": 47,
+"img": "data/sets/learn_photos6/047.png",
+"look": "5da808ddbf21c79977033e87187565fd",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "lidl",
+"date": "01.11.17",
+"address": "barranco do rodrigo v7 portimão",
+"total": "14.81",
+"iva_amount": null,
+"invoice_number": "VD 033000517/002241"
+}
+},
+{
+"id": 48,
+"img": "data/sets/learn_photos6/048.png",
+"look": "0a176ccdead668237e1c65cb04bb9452",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "aki",
+"date": "13/04/2018",
+"address": "quinta das pevides 2640-408 mafra",
+"total": "50,56",
+"iva_amount": "9,45",
+"invoice_number": "FT 05549311/0052880"
+}
+},
+{
+"id": 49,
+"img": "data/sets/learn_photos6/049.png",
+"look": "55461c22b336481a45dcd8e334c21912",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "maria do rosário da graça roque fernandes",
+"date": "2018-08-06",
+"address": "r dr cesar raul da costa andrade lote 2655-242 ericeira",
+"total": "5,94",
+"iva_amount": "1,11",
+"invoice_number": "4720/2018"
+}
+},
+{
+"id": 50,
+"img": "data/sets/learn_photos6/050.png",
+"look": "3dbc02b4f394fc5a902927e11f6b647e",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "rogerio pais, lda",
+"date": "2019-02-07",
+"address": "avenida almirante reis, 9-e 1150-007 lisboa",
+"total": "5.30",
+"iva_amount": "0,99",
+"invoice_number": "FS 1A1901/1152"
+}
+},
+{
+"id": 51,
+"img": "data/sets/learn_photos6/051.png",
+"look": "da8c506b397527ee85a6286dc0349c7a",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "a vida portuguesa",
+"date": "2019-01-19",
+"address": "rua ivens 2 1200-227 lisboa",
+"total": "38,40",
+"iva_amount": "7,18",
+"invoice_number": "2019A15/1900275"
+}
+},
+{
+"id": 52,
+"img": "data/sets/learn_photos6/052.png",
+"look": "b1e292c4b0724d17811b1bc09d6fc32e",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "botaminuto",
+"date": "2018-11-10",
+"address": "centro comercial amoreiras, loja 5041 1070 lisboa",
+"total": "7.20",
+"iva_amount": "1.35",
+"invoice_number": "FTR 6/17522"
+}
+},
+{
+"id": 53,
+"img": "data/sets/learn_photos6/053.png",
+"look": "7c56883b33f98037d588dc37c26589af",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "botaminuto",
+"date": "2019-11-26",
+"address": "r. alfredo silva lj 18 arm1 2785-656 s. d. r.",
+"total": "61.50",
+"iva_amount": "11.50",
+"invoice_number": "FTR 6/19328"
+}
+},
+{
+"id": 54,
+"img": "data/sets/learn_photos6/054.png",
+"look": "c8ca5b23efebbee9d2df510a0be1f29f",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "garagem auto lis",
+"date": "15/01/2018",
+"address": "rua da palma 273 1100-391 lisboa",
+"total": "9.70",
+"iva_amount": "1.81",
+"invoice_number": "PO 001/1809336"
+}
+},
+{
+"id": 55,
+"img": "data/sets/learn_photos6/055.png",
+"look": "e2377250847a54750dace9904d9135dc",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "easy style",
+"date": "2019-05-29",
+"address": "rua fernao lopes no 2 1000-132 lisboa",
+"total": "12.00",
+"iva_amount": "2.24",
+"invoice_number": "FAC 1101/00004180"
+}
+},
+{
+"id": 56,
+"img": "data/sets/learn_photos6/056.png",
+"look": "1d6eb1f71c711c76b8b116fa0f82f786",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "brisa - concessão rodoviária s.a.",
+"date": "2019-03-24",
+"address": "quinta da torre da aguilha edificio brisa 2785-599 sao domingos de rana",
+"total": "1,35",
+"iva_amount": null,
+"invoice_number": "FS 05021051902/0059628"
+}
+},
+{
+"id": 57,
+"img": "data/sets/learn_photos6/057.png",
+"look": "b5821ab2f30eb7ec4ce38d884e901676",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "paulo e. p. soares",
+"date": "2017-10-30",
+"address": "av. de ceuta",
+"total": "60,00",
+"iva_amount": "11,22",
+"invoice_number": "FR 27032 006/003163"
+}
+},
+{
+"id": 58,
+"img": "data/sets/learn_photos6/058.png",
+"look": "f9c466771018cb849ebf3edfabbb61e1",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "h3",
+"date": "2019-10-28",
+"address": "r tierno galvan n10 torre3 p3 301a303 1070-274 lisboa",
+"total": "7.50",
+"iva_amount": "0.95",
+"invoice_number": "FS 120/243274"
+}
+},
+{
+"id": 59,
+"img": "data/sets/learn_photos6/059.png",
+"look": "4576c157aee86a523cf37e17fd56e7e2",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "brisa - concessão rodoviária s.a.",
+"date": "2018-06-06",
+"address": "quinta da torre da aguilha - edificio brisa 2785-599 são domingos de rana",
+"total": "0,35",
+"iva_amount": null,
+"invoice_number": "FS 05011031802/0109368"
+}
+},
+{
+"id": 60,
+"img": "data/sets/learn_photos6/060.png",
+"look": "da3d3e48da347d52387c7f4043526aa8",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "oz energia",
+"date": "2019-09-30",
+"address": "av duque de avila n 79 100",
+"total": "11,01",
+"iva_amount": "2,06",
+"invoice_number": "POST 50031/49313"
+}
+},
+{
+"id": 61,
+"img": "data/sets/learn_photos6/061.png",
+"look": "c9249ab97e705b79293e3e3c63f1a568",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "china town",
+"date": "2018-8-14",
+"address": "lg pocinhos n4 cv pq resid s sebastiao lt3 2655-833ericeira",
+"total": "10.40",
+"iva_amount": "1.94",
+"invoice_number": "FT 1/201700009608"
+}
+},
+{
+"id": 62,
+"img": "data/sets/learn_photos6/062.png",
+"look": "d81e17253b15d4a8c8f813fdc7b2205b",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "siletrica",
+"date": "2017-11-14",
+"address": "rua da madalena 176 1100-324 lisboa",
+"total": "9,84",
+"iva_amount": "0,00",
+"invoice_number": "FS A/11564"
+}
+},
+{
+"id": 63,
+"img": "data/sets/learn_photos6/063.png",
+"look": "c73e95bb8e7d1c67ea49ea7162c3bc32",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "botaminuto",
+"date": "2019-03-02",
+"address": "centro comercial amoreiras, lj 5041 1070 lisboa",
+"total": "34.60",
+"iva_amount": "6.47",
+"invoice_number": "FTR 6/3899"
+}
+},
+{
+"id": 64,
+"img": "data/sets/learn_photos6/064.png",
+"look": "a23aa54c999041ddd6d025520f3ffdc2",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "flor de val eguas",
+"date": "2019-06-03",
+"address": "almancil",
+"total": "8.50",
+"iva_amount": "0.24",
+"invoice_number": "FR B19/43"
+}
+},
+{
+"id": 65,
+"img": "data/sets/learn_photos6/065.png",
+"look": "6103a43ab73b9f0364c6b5eb3e061cb4",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "artisanii - loja de campo de ourique",
+"date": "2019-04-12",
+"address": "av. alvares cabral, 65b 1250-017 lisboa",
+"total": "14,50",
+"iva_amount": "2,71",
+"invoice_number": "FT 10A1901Z1/2209"
+}
+},
+{
+"id": 66,
+"img": "data/sets/learn_photos6/066.png",
+"look": "8b22dcd9ec7d8d188e055ad1b3f66368",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "rogerio pais, lda",
+"date": "2019-05-15",
+"address": "avenida almirante reis, 9-e 1150-007 lisboa",
+"total": "82,40",
+"iva_amount": "15,41",
+"invoice_number": "FS 1A1901/3839"
+}
+},
+{
+"id": 67,
+"img": "data/sets/learn_photos6/067.png",
+"look": "d6ccf5ce6a6e1d534695949578162a7a",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": null,
+"date": "2019-02-26",
+"address": null,
+"total": "22,40",
+"iva_amount": "1,27",
+"invoice_number": "FT 2545/6066"
+}
+},
+{
+"id": 68,
+"img": "data/sets/learn_photos6/068.png",
+"look": "e4da1cc60d90e9e490c4b471c6185317",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "worten",
+"date": "13/02/2019",
+"address": "edificio amoreiras plaza, rua maria ulrich 1 1070-169 lisboa",
+"total": "29,99",
+"iva_amount": "5,61",
+"invoice_number": "FS HRX003/036250"
+}
+},
+{
+"id": 69,
+"img": "data/sets/learn_photos6/069.png",
+"look": "d089e9efcd60adacef29968d40e09f5e",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "pa arroios",
+"date": "2019-02-01",
+"address": "lisboa",
+"total": "10,84",
+"iva_amount": null,
+"invoice_number": "00960710"
+}
+},
+{
+"id": 70,
+"img": "data/sets/learn_photos6/070.png",
+"look": "7b0f23334318e25ec8e79b8964f36cec",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "continente",
+"date": "31/08/2018",
+"address": "urbanizacao quinta da baleia lote 2 2655-378 ericeira",
+"total": "24,31",
+"iva_amount": "4,55",
+"invoice_number": "FS GKE007/033219"
+}
+},
+{
+"id": 71,
+"img": "data/sets/learn_photos6/071.png",
+"look": "c87ae7c7c8d2c6e806fe5e1eacda104c",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "elencojasmim lda",
+"date": "2019-02-16",
+"address": "rua comandante germano dias 10 2780-247 oeiras",
+"total": "4.00",
+"iva_amount": "0.75",
+"invoice_number": "FAC 101/00020180"
+}
+},
+{
+"id": 72,
+"img": "data/sets/learn_photos6/072.png",
+"look": "4085ab7a4786c856cf5ce536779a8381",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "flor de val eguas",
+"date": "2019-06-03",
+"address": "almancil",
+"total": "8.5",
+"iva_amount": "0.24",
+"invoice_number": "FR B19/43"
+}
+},
+{
+"id": 73,
+"img": "data/sets/learn_photos6/073.png",
+"look": "aa77940c90fda01804709f21ddd94b19",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "galp",
+"date": "12-08-18",
+"address": "rua correia teles 20 b 1350-099lisboa",
+"total": "5.72",
+"iva_amount": "1.07",
+"invoice_number": "012010004110F AAB00000112722018/000008093"
+}
+},
+{
+"id": 74,
+"img": "data/sets/learn_photos6/074.png",
+"look": "82c9e75e86e08ffcc1ae3ee8844f13e9",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "galp",
+"date": "2019-01-31",
+"address": "rua tomas da fonseca torre c 2 1600-209lisboa",
+"total": "96,50",
+"iva_amount": "18.04",
+"invoice_number": "010004335FAAA00000114422019/000000210"
+}
+},
+{
+"id": 75,
+"img": "data/sets/learn_photos6/075.png",
+"look": "93408439d0647934176e3d50117498a7",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "retrosaria zora",
+"date": "2017-11-05",
+"address": "c c odivelas parque lj 1146 est paia 2675-000",
+"total": "1.80",
+"iva_amount": "0.34",
+"invoice_number": "FS 002/241001"
+}
+},
+{
+"id": 76,
+"img": "data/sets/learn_photos6/076.png",
+"look": "df0aa08a9ccf601f226145c7e320b7cf",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "outlet do bairro",
+"date": "2019-01-15",
+"address": "rua almeida e sousa, 21 1350-006",
+"total": "6.50",
+"iva_amount": "1.22",
+"invoice_number": "003/388"
+}
+},
+{
+"id": 77,
+"img": "data/sets/learn_photos6/077.png",
+"look": "fb0a2f661018ff595b56f381646e1c47",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "maria da glória cab.",
+"date": "2021-01-05",
+"address": "centro comercial primavera , lj . av . calouste gulbenkian , lote 5 3004-503 coimbra",
+"total": "12,40",
+"iva_amount": "2,32",
+"invoice_number": "FS A / 43052"
+}
+},
+{
+"id": 78,
+"img": "data/sets/learn_photos6/078.png",
+"look": "25cb256c5eefc29ed909d863c71953e2",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "pingo doce",
+"date": "2019-06-18",
+"address": "r actor antonio silva, n7, 1649-033 lisboa",
+"total": "19,96",
+"iva_amount": "3,73",
+"invoice_number": "FT 07610031901010621/000072"
+}
+},
+{
+"id": 79,
+"img": "data/sets/learn_photos6/079.png",
+"look": "5c4095e46f38c1b43d9e701d8eea0232",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "dia portugal",
+"date": "2019-08-08",
+"address": "qta fonte edf alvares cabral 02770-190 paco arcos",
+"total": "1,98",
+"iva_amount": "0,11",
+"invoice_number": "FT 021140220190102/00007068"
+}
+},
+{
+"id": 80,
+"img": "data/sets/learn_photos6/080.png",
+"look": "8979d420a25b2d37ed378030ea9feed8",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "auchan",
+"date": "2019-10-18",
+"address": "trav. teixeira junior, 1 1300-553 lisboa",
+"total": "2,10",
+"iva_amount": "0,39",
+"invoice_number": "00240202019100000/095093"
+}
+},
+{
+"id": 81,
+"img": "data/sets/learn_photos6/081.png",
+"look": "2c805dfbed8e472cc2037e5a1eba33af",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "casa travanca capucho",
+"date": "2019-09-27",
+"address": "rua da atalaia no113 1200-039 lisboa",
+"total": "1,60",
+"iva_amount": "0,30",
+"invoice_number": "19FT 001/4194"
+}
+},
+{
+"id": 82,
+"img": "data/sets/learn_photos6/082.png",
+"look": "add4e684feb7574a8f31adee2a6c8414",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "jin & jin lda.",
+"date": "2019/10/11",
+"address": "rua condes de monsanto 2b c 1100-159 lisboa",
+"total": "16,49",
+"iva_amount": "3,08",
+"invoice_number": "A/243848"
+}
+},
+{
+"id": 83,
+"img": "data/sets/learn_photos6/083.png",
+"look": "26a03181f168a82031db284d1bac7fd2",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "restaurante ramires",
+"date": "2019-03-25",
+"address": "rua 25 de abril, n 14 8200-433 guia",
+"total": "31.00",
+"iva_amount": "0.68",
+"invoice_number": "FR A191/890"
+}
+},
+{
+"id": 84,
+"img": "data/sets/learn_photos6/084.png",
+"look": "bdb942a8b873b98d385e93c3e1b9537f",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "botaminuto",
+"date": "2018-11-11",
+"address": "centro comercial amoreiras, loja 5041 1070 lisboa",
+"total": "40.20",
+"iva_amount": "7.52",
+"invoice_number": "FTR 6/17585"
+}
+},
+{
+"id": 85,
+"img": "data/sets/learn_photos6/085.png",
+"look": "4ff269b6f8829b8c22cfa030e77e9872",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "restaurante gina",
+"date": "2019-03-26",
+"address": null,
+"total": "45.00",
+"iva_amount": "1.30",
+"invoice_number": "FR 19LRG/513"
+}
+},
+{
+"id": 86,
+"img": "data/sets/learn_photos6/086.png",
+"look": "50dbac2f0fc25b91238fb7e39afd2cf1",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "propel",
+"date": "01/03/2019",
+"address": "a2 km 193/sub-lanco castro verde 7701 almodovar",
+"total": "20.32",
+"iva_amount": "3.80",
+"invoice_number": "FT 63376100012019/00001440"
+}
+},
+{
+"id": 87,
+"img": "data/sets/learn_photos6/087.png",
+"look": "394f101c232f13cac8b24f5d6b12e49b",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "loulé - mar shopping",
+"date": "2019-03-30",
+"address": "r. actor antonio silva, n7, 1649-033 lisboa",
+"total": "16,34",
+"iva_amount": "3,06",
+"invoice_number": "06470071901010617/000174"
+}
+},
+{
+"id": 88,
+"img": "data/sets/learn_photos6/088.png",
+"look": "86ec3fd9c26c6955dd69a698190aac3a",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "jin & jin lda.",
+"date": "2019/09/13",
+"address": "rua condes de monsanto 2b c 1100-159 lisboa",
+"total": "30,00",
+"iva_amount": "5,61",
+"invoice_number": "A/234580"
+}
+},
+{
+"id": 89,
+"img": "data/sets/learn_photos6/089.png",
+"look": "21cb2136f6555a574fcd4a7f14ca0b06",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "livraria almedina arco",
+"date": "17/12/2020",
+"address": "arco de almedina , 15 3004-509 coimbra",
+"total": "31,26",
+"iva_amount": "0,59",
+"invoice_number": "081F / 5A643"
+}
+},
+{
+"id": 90,
+"img": "data/sets/learn_photos6/090.png",
+"look": "a44265f0d1564a7668ace6840c49d37c",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "botaminuto",
+"date": "2019-03-02",
+"address": "centro comercial amoreiras, lj 5041 1070 lisboa",
+"total": "2.60",
+"iva_amount": "0.49",
+"invoice_number": "FTR 6/3901"
+}
+},
+{
+"id": 91,
+"img": "data/sets/learn_photos6/091.png",
+"look": "f05ddd6b0662a1f78ae100ee1b8f2e10",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "loulé mar shopping",
+"date": "2019-03-30",
+"address": "r. actor antonio silva, n7, 1649-033 lisboa",
+"total": "16,34",
+"iva_amount": "3,06",
+"invoice_number": "06470071901010617/000174"
+}
+},
+{
+"id": 92,
+"img": "data/sets/learn_photos6/092.png",
+"look": "cb2d43e08390d85c69e3addc6162dfae",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "botaminuto",
+"date": "2019-02-05",
+"address": "centro comercial amoreiras, loja 5041 1070 lisboa",
+"total": "7.80",
+"iva_amount": "1.46",
+"invoice_number": "FTR 6/2408"
+}
+},
+{
+"id": 93,
+"img": "data/sets/learn_photos6/093.png",
+"look": "60d1c84e6651a97ce866fdd05027eed2",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "saisanskar, lda",
+"date": "2019/11/26",
+"address": "rua de sao jose n. 105 1150-322 lisboa",
+"total": "48,35",
+"iva_amount": "0,37",
+"invoice_number": "A1/256"
+}
+},
+{
+"id": 94,
+"img": "data/sets/learn_photos6/094.png",
+"look": "8fb5c057b525c3ed4f78b6ac66ea53af",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "franco & barbosa lda",
+"date": "2017-11-24",
+"address": "calçada da ajuda, 133 1300-008",
+"total": "9.00",
+"iva_amount": "1.68",
+"invoice_number": "FT 002/51"
+}
+},
+{
+"id": 95,
+"img": "data/sets/learn_photos6/095.png",
+"look": "f7b1922cce0305270b811a50316e6ae4",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "altis grand hotel",
+"date": "2019-10-03",
+"address": "rua castilho, 11 1269-072 lisboa",
+"total": "120.00",
+"iva_amount": "13.32",
+"invoice_number": "FTBIS 1020060/179"
+}
+},
+{
+"id": 96,
+"img": "data/sets/learn_photos6/096.png",
+"look": "2db1f9dee0bf14852093b927ea1d42df",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "maria da glória cab.",
+"date": "2020-06-24",
+"address": "centro comercial primavera , lj . av . calouste gulbenkian , lote 5 3004-503 coimbra",
+"total": "66,00",
+"iva_amount": "12,34",
+"invoice_number": "FS A / 41147"
+}
+},
+{
+"id": 97,
+"img": "data/sets/learn_photos6/097.png",
+"look": "25feacb727652915de4f78f8d8551213",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "jmtd - ferragens do combro lda",
+"date": "07/05/2019",
+"address": "calçada do combro nº3 1200-110 lisboa",
+"total": "10,00",
+"iva_amount": "1,87",
+"invoice_number": "A/30993"
+}
+},
+{
+"id": 98,
+"img": "data/sets/learn_photos6/098.png",
+"look": "91f6e2b3e083179dfedff59cf9757f0a",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "flying tiger",
+"date": "2017-11-11",
+"address": "av antonio bernardo cabral 277-219 oeiras",
+"total": "4,00",
+"iva_amount": "0,75",
+"invoice_number": "FR 17123/45"
+}
+},
+{
+"id": 99,
+"img": "data/sets/learn_photos6/099.png",
+"look": "d70042b67e9388fc19bc24bc8d37b37b",
+"type": "pt",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "seller address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "iva_amount",
+"label": "IVA tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"company": "edimel-materiais edificacao lda",
+"date": "2019/01/09",
+"address": "lisboa",
+"total": "7,50",
+"iva_amount": null,
+"invoice_number": "00484560"
+}
+}
+]

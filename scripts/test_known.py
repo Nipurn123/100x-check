@@ -1,0 +1,9 @@
+import sys; sys.path.insert(0,'.')
+from verify.known import *
+# an invented number: no such business
+g="08QQQQQ0000Q1Z"; g+=gstin_check(g); assert gstin_ok(g) is True; bad=[g[:i]+c+g[i+1:] for i in range(15) for c in ("8" if g[i].isdigit() else "R") if c!=g[i]]; print("one wrong character caught:",sum(gstin_ok(b) is False for b in bad),"of",len(bad)); assert gstin_ok("12345") is None
+assert same_business("ZARA HOME (PORTUGAL), S.A.","Zara Home"); assert same_business("KING'S CONFECTIONERY S/B 273500-U (KSB)","KING'S CONFECTIONERY S/B"); assert not same_business("SANYU SUPPLY SDN BHD","SANYU STATIONERY SHOP"); assert not same_business("Domino's Pizza","Dommal Food Services Sdn Bhd"); assert same_business("Annapurna Traders Pvt. Ltd.","ANNAPURNA TRADERS PRIVATE LIMITED"); assert not same_business("राम Stores Pvt Ltd","श्याम Stores Pvt Ltd")
+print(clean_address("Estrada Nacional116, Km1 Edificio Intermarche Contr. 514183623 2655-139 Ericeira")); print(clean_address("Marques e Mascarenhas, Unip. Lda\nC. C. CoimbraShopping, Loja 238\n3030-193 Coimbra",["Marques e Mascarenhas"])); print(clean_address("No 8, Jalan 7/118B, Desa Tun Razak 56000 Kuala Lumpur, Malaysia",["POPULAR BOOK CO"])); print(clean_address("12, MG Road, Pune 411001, Ph: 020 2612 3456",[]))
+
+for t,n in (("Rupees Two Lakh Forty Thousand Eight Hundred Sixty Only",240860),("Rupees One Hundred Twenty-Nine Thousand Four Hundred Ninety Seven Only",129497),("Five Thousand and Paise Fifty Only",5000.5),("Rupees Twelve Crore Three Lakh Five Only",120300005),("Rupees Nine Hundred Ninety Nine and Fifty Paise Only",999.5)): assert words_to_number(t)==n,(t,words_to_number(t))
+assert words_to_number("the quick brown fox") is None; assert amounts_in_words("Total 2,937.00\nAmount in words: Rupees Two Thousand Nine Hundred Thirty Seven Only")=={2937}; print("amounts in words: all good")

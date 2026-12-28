@@ -1,0 +1,3812 @@
+[
+{
+"id": 0,
+"img": "data/docs/practice/marksheet_00.png",
+"look": "da2e9e08cab5eeca7d5d37a085566e04",
+"type": "marksheet",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "roll_number",
+"label": "roll number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_birth",
+"label": "date of birth",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "fathers_name",
+"label": "father's name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_marks",
+"label": "total marks",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_social_science",
+"label": "marks in Social Science",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_sanskrit",
+"label": "marks in Sanskrit",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Rohan Iyer",
+"roll_number": null,
+"date_of_birth": "2010-08-13",
+"fathers_name": "Sneha Sharma",
+"total_marks": 350,
+"marks_in_social_science": 54,
+"marks_in_sanskrit": 91
+}
+},
+{
+"id": 1,
+"img": "data/sets/learn_indian/001.png",
+"look": "187e884359b8b4ea2643fc46e41861aa",
+"type": "marksheet",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "roll_number",
+"label": "roll number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_birth",
+"label": "date of birth",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "fathers_name",
+"label": "father's name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_marks",
+"label": "total marks",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_english",
+"label": "marks in English",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_mathematics",
+"label": "marks in Mathematics",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Pooja Joshi",
+"roll_number": "1499154",
+"date_of_birth": "2006-02-19",
+"fathers_name": "Lakshmi Khan",
+"total_marks": 320,
+"marks_in_english": 89,
+"marks_in_mathematics": 83
+}
+},
+{
+"id": 2,
+"img": "data/docs/practice/marksheet_02.png",
+"look": "b259a1733fd50e3cc4a61b57f6888076",
+"type": "marksheet",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "roll_number",
+"label": "roll number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_birth",
+"label": "date of birth",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "fathers_name",
+"label": "father's name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_marks",
+"label": "total marks",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_mathematics",
+"label": "marks in Mathematics",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_science",
+"label": "marks in Science",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Rohan Singh",
+"roll_number": "2695275",
+"date_of_birth": "2006-08-02",
+"fathers_name": "Tenzin Reddy",
+"total_marks": 324,
+"marks_in_mathematics": 74,
+"marks_in_science": 70
+}
+},
+{
+"id": 3,
+"img": "data/docs/practice/marksheet_03.png",
+"look": "b47cbeaeb8dea038d3c9e93a0e0ff264",
+"type": "marksheet",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "roll_number",
+"label": "roll number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_birth",
+"label": "date of birth",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "fathers_name",
+"label": "father's name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_marks",
+"label": "total marks",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_mathematics",
+"label": "marks in Mathematics",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_social_science",
+"label": "marks in Social Science",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Arjun Sharma",
+"roll_number": null,
+"date_of_birth": "2012-07-10",
+"fathers_name": "Kavya Iyer",
+"total_marks": 271,
+"marks_in_mathematics": 54,
+"marks_in_social_science": 43
+}
+},
+{
+"id": 4,
+"img": "data/sets/learn_indian/004.png",
+"look": "b2b3ad9e055be143041f2488c4ea18e4",
+"type": "marksheet",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "roll_number",
+"label": "roll number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_birth",
+"label": "date of birth",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "fathers_name",
+"label": "father's name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_marks",
+"label": "total marks",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_social_science",
+"label": "marks in Social Science",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_hindi",
+"label": "marks in Hindi",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Vikram Kulkarni",
+"roll_number": "9095278",
+"date_of_birth": null,
+"fathers_name": "Ishaan Khan",
+"total_marks": 297,
+"marks_in_social_science": 70,
+"marks_in_hindi": 62
+}
+},
+{
+"id": 5,
+"img": "data/docs/practice/marksheet_05.png",
+"look": "4f9a57e92c4010f473e3a6a1792d947e",
+"type": "marksheet",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "roll_number",
+"label": "roll number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_birth",
+"label": "date of birth",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "fathers_name",
+"label": "father's name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_marks",
+"label": "total marks",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_mathematics",
+"label": "marks in Mathematics",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_social_science",
+"label": "marks in Social Science",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Ritu Singh",
+"roll_number": "2014276",
+"date_of_birth": "2006-05-06",
+"fathers_name": "Gurpreet Patel",
+"total_marks": 254,
+"marks_in_mathematics": 66,
+"marks_in_social_science": 57
+}
+},
+{
+"id": 6,
+"img": "data/docs/practice/marksheet_06.png",
+"look": "4f645c1f603c4d4d18855c58ec7723f8",
+"type": "marksheet",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "roll_number",
+"label": "roll number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_birth",
+"label": "date of birth",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "fathers_name",
+"label": "father's name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_marks",
+"label": "total marks",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_english",
+"label": "marks in English",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_mathematics",
+"label": "marks in Mathematics",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Ritu Bose",
+"roll_number": "1745997",
+"date_of_birth": "2011-12-24",
+"fathers_name": null,
+"total_marks": 312,
+"marks_in_english": 92,
+"marks_in_mathematics": 70
+}
+},
+{
+"id": 7,
+"img": "data/sets/learn_indian/007.png",
+"look": "8ddadeb29b3b16b1c0c583afded42f2e",
+"type": "marksheet",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "roll_number",
+"label": "roll number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_birth",
+"label": "date of birth",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "fathers_name",
+"label": "father's name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_marks",
+"label": "total marks",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_social_science",
+"label": "marks in Social Science",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_sanskrit",
+"label": "marks in Sanskrit",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Ritu Yadav",
+"roll_number": "8761513",
+"date_of_birth": "2012-02-18",
+"fathers_name": "Aarav Joshi",
+"total_marks": 307,
+"marks_in_social_science": 45,
+"marks_in_sanskrit": 84
+}
+},
+{
+"id": 8,
+"img": "data/docs/practice/marksheet_08.png",
+"look": "1f147bd10b7abd68ede4be5b7e0dbf57",
+"type": "marksheet",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "roll_number",
+"label": "roll number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_birth",
+"label": "date of birth",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "fathers_name",
+"label": "father's name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_marks",
+"label": "total marks",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_computer",
+"label": "marks in Computer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_social_science",
+"label": "marks in Social Science",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Arjun Das",
+"roll_number": "8229223",
+"date_of_birth": "2012-04-26",
+"fathers_name": "Vikram Kulkarni",
+"total_marks": 368,
+"marks_in_computer": 74,
+"marks_in_social_science": 94
+}
+},
+{
+"id": 9,
+"img": "data/docs/practice/marksheet_09.png",
+"look": "473bdb160c42f7fc1f7887a888dee68b",
+"type": "marksheet",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "roll_number",
+"label": "roll number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_birth",
+"label": "date of birth",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "fathers_name",
+"label": "father's name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_marks",
+"label": "total marks",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_science",
+"label": "marks in Science",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_hindi",
+"label": "marks in Hindi",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": null,
+"roll_number": "2252909",
+"date_of_birth": "2012-05-02",
+"fathers_name": "Ishaan Nair",
+"total_marks": 383,
+"marks_in_science": 58,
+"marks_in_hindi": 79
+}
+},
+{
+"id": 10,
+"img": "data/sets/learn_indian/010.png",
+"look": "f8a8613f02d7950580365737792dd42c",
+"type": "marksheet",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "roll_number",
+"label": "roll number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_birth",
+"label": "date of birth",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "fathers_name",
+"label": "father's name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_marks",
+"label": "total marks",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_science",
+"label": "marks in Science",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_social_science",
+"label": "marks in Social Science",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Sneha Sharma",
+"roll_number": "8922193",
+"date_of_birth": "2010-01-23",
+"fathers_name": "Sneha Singh",
+"total_marks": 317,
+"marks_in_science": 99,
+"marks_in_social_science": 40
+}
+},
+{
+"id": 11,
+"img": "data/docs/practice/marksheet_11.png",
+"look": "00b3120153d35bca25430fd67dfed090",
+"type": "marksheet",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "roll_number",
+"label": "roll number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_birth",
+"label": "date of birth",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "fathers_name",
+"label": "father's name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_marks",
+"label": "total marks",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_computer",
+"label": "marks in Computer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_mathematics",
+"label": "marks in Mathematics",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": null,
+"roll_number": "5064983",
+"date_of_birth": "2009-05-03",
+"fathers_name": "Farhan Nair",
+"total_marks": 388,
+"marks_in_computer": 74,
+"marks_in_mathematics": 72
+}
+},
+{
+"id": 12,
+"img": "data/docs/practice/marksheet_12.png",
+"look": "e9a77c13439576417d087bdcb0014b30",
+"type": "marksheet",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "roll_number",
+"label": "roll number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_birth",
+"label": "date of birth",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "fathers_name",
+"label": "father's name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_marks",
+"label": "total marks",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_science",
+"label": "marks in Science",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_hindi",
+"label": "marks in Hindi",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Ritu Pillai",
+"roll_number": "2443234",
+"date_of_birth": "2012-08-08",
+"fathers_name": null,
+"total_marks": 364,
+"marks_in_science": 99,
+"marks_in_hindi": 48
+}
+},
+{
+"id": 13,
+"img": "data/docs/practice/marksheet_13.png",
+"look": "39fb8dea49710b3f848a98f073b159d5",
+"type": "marksheet",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "roll_number",
+"label": "roll number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_birth",
+"label": "date of birth",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "fathers_name",
+"label": "father's name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_marks",
+"label": "total marks",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_hindi",
+"label": "marks in Hindi",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_mathematics",
+"label": "marks in Mathematics",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Meera Pillai",
+"roll_number": "2564006",
+"date_of_birth": "2011-02-06",
+"fathers_name": null,
+"total_marks": 279,
+"marks_in_hindi": 79,
+"marks_in_mathematics": 99
+}
+},
+{
+"id": 14,
+"img": "data/docs/practice/marksheet_14.png",
+"look": "61bb51d755e71d4da55214d415425b6c",
+"type": "marksheet",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "roll_number",
+"label": "roll number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_birth",
+"label": "date of birth",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "fathers_name",
+"label": "father's name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_marks",
+"label": "total marks",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_hindi",
+"label": "marks in Hindi",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "marks_in_mathematics",
+"label": "marks in Mathematics",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Divya Gupta",
+"roll_number": "6961734",
+"date_of_birth": "2007-08-20",
+"fathers_name": "Meera Pillai",
+"total_marks": 220,
+"marks_in_hindi": 33,
+"marks_in_mathematics": 55
+}
+},
+{
+"id": 15,
+"img": "data/docs/practice/power_00.png",
+"look": "93add74ea84d1ac49fea86133d8709b4",
+"type": "power",
+"damage": null,
+"fields": [
+{
+"key": "consumer_name",
+"label": "consumer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consumer_number",
+"label": "consumer number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "units_consumed",
+"label": "units consumed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "present_meter_reading",
+"label": "present meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "previous_meter_reading",
+"label": "previous meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_amount_payable",
+"label": "total amount payable",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "due_date",
+"label": "due date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "mobile_number",
+"label": "mobile number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"consumer_name": "Vikram Patel",
+"consumer_number": "8776073703",
+"units_consumed": 690,
+"present_meter_reading": 22035,
+"previous_meter_reading": 21345,
+"total_amount_payable": 4214.75,
+"due_date": "2026-04-21",
+"mobile_number": "7595333123"
+}
+},
+{
+"id": 16,
+"img": "data/sets/learn_indian/016.png",
+"look": "d1e64eed64fc21acbe939ffdc985c909",
+"type": "power",
+"damage": null,
+"fields": [
+{
+"key": "consumer_name",
+"label": "consumer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consumer_number",
+"label": "consumer number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "units_consumed",
+"label": "units consumed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "present_meter_reading",
+"label": "present meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "previous_meter_reading",
+"label": "previous meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_amount_payable",
+"label": "total amount payable",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "due_date",
+"label": "due date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "mobile_number",
+"label": "mobile number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"consumer_name": "Meera Gupta",
+"consumer_number": null,
+"units_consumed": 472,
+"present_meter_reading": 11046,
+"previous_meter_reading": 10574,
+"total_amount_payable": 3748.76,
+"due_date": "2025-06-22",
+"mobile_number": "7008989723"
+}
+},
+{
+"id": 17,
+"img": "data/docs/practice/power_02.png",
+"look": "084755e21642a0e9c594c9ef90a45318",
+"type": "power",
+"damage": null,
+"fields": [
+{
+"key": "consumer_name",
+"label": "consumer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consumer_number",
+"label": "consumer number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "units_consumed",
+"label": "units consumed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "present_meter_reading",
+"label": "present meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "previous_meter_reading",
+"label": "previous meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_amount_payable",
+"label": "total amount payable",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "due_date",
+"label": "due date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "mobile_number",
+"label": "mobile number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"consumer_name": null,
+"consumer_number": "1860157271",
+"units_consumed": 843,
+"present_meter_reading": 7385,
+"previous_meter_reading": 6542,
+"total_amount_payable": 5018.33,
+"due_date": "2024-07-12",
+"mobile_number": "8755639218"
+}
+},
+{
+"id": 18,
+"img": "data/docs/practice/power_03.png",
+"look": "04affc9300ec0657c6eb1dcc69ed80df",
+"type": "power",
+"damage": null,
+"fields": [
+{
+"key": "consumer_name",
+"label": "consumer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consumer_number",
+"label": "consumer number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "units_consumed",
+"label": "units consumed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "present_meter_reading",
+"label": "present meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "previous_meter_reading",
+"label": "previous meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_amount_payable",
+"label": "total amount payable",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "due_date",
+"label": "due date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "mobile_number",
+"label": "mobile number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"consumer_name": "Sneha Kulkarni",
+"consumer_number": "1793784824",
+"units_consumed": 822,
+"present_meter_reading": 8632,
+"previous_meter_reading": 7810,
+"total_amount_payable": 6238.01,
+"due_date": null,
+"mobile_number": "8471059034"
+}
+},
+{
+"id": 19,
+"img": "data/docs/practice/power_04.png",
+"look": "ad8f46f149302461ccae1568eeea898d",
+"type": "power",
+"damage": null,
+"fields": [
+{
+"key": "consumer_name",
+"label": "consumer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consumer_number",
+"label": "consumer number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "units_consumed",
+"label": "units consumed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "present_meter_reading",
+"label": "present meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "previous_meter_reading",
+"label": "previous meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_amount_payable",
+"label": "total amount payable",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "due_date",
+"label": "due date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "mobile_number",
+"label": "mobile number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"consumer_name": "Lakshmi Verma",
+"consumer_number": "4269781182",
+"units_consumed": 464,
+"present_meter_reading": 29424,
+"previous_meter_reading": 28960,
+"total_amount_payable": 3569.12,
+"due_date": "2025-05-08",
+"mobile_number": "9601444588"
+}
+},
+{
+"id": 20,
+"img": "data/docs/practice/power_05.png",
+"look": "d9c56ecf08b2171df156bfbc3b265b5f",
+"type": "power",
+"damage": null,
+"fields": [
+{
+"key": "consumer_name",
+"label": "consumer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consumer_number",
+"label": "consumer number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "units_consumed",
+"label": "units consumed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "present_meter_reading",
+"label": "present meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "previous_meter_reading",
+"label": "previous meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_amount_payable",
+"label": "total amount payable",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "due_date",
+"label": "due date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "mobile_number",
+"label": "mobile number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"consumer_name": "Naveen Joshi",
+"consumer_number": null,
+"units_consumed": 455,
+"present_meter_reading": 9695,
+"previous_meter_reading": 9240,
+"total_amount_payable": 3095.94,
+"due_date": "2025-07-02",
+"mobile_number": "9458474844"
+}
+},
+{
+"id": 21,
+"img": "data/docs/practice/power_06.png",
+"look": "c594856c07bfb9099a430c5f213dd2d9",
+"type": "power",
+"damage": null,
+"fields": [
+{
+"key": "consumer_name",
+"label": "consumer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consumer_number",
+"label": "consumer number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "units_consumed",
+"label": "units consumed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "present_meter_reading",
+"label": "present meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "previous_meter_reading",
+"label": "previous meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_amount_payable",
+"label": "total amount payable",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "due_date",
+"label": "due date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "mobile_number",
+"label": "mobile number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"consumer_name": null,
+"consumer_number": "3247811691",
+"units_consumed": 655,
+"present_meter_reading": 6298,
+"previous_meter_reading": 5643,
+"total_amount_payable": 5033.03,
+"due_date": "2025-08-24",
+"mobile_number": "9723910967"
+}
+},
+{
+"id": 22,
+"img": "data/sets/learn_indian/022.png",
+"look": "d19907c807274ab1d632dfa792e39b45",
+"type": "power",
+"damage": null,
+"fields": [
+{
+"key": "consumer_name",
+"label": "consumer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consumer_number",
+"label": "consumer number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "units_consumed",
+"label": "units consumed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "present_meter_reading",
+"label": "present meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "previous_meter_reading",
+"label": "previous meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_amount_payable",
+"label": "total amount payable",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "due_date",
+"label": "due date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "mobile_number",
+"label": "mobile number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"consumer_name": "Rohan Joshi",
+"consumer_number": "4153728821",
+"units_consumed": 675,
+"present_meter_reading": 19602,
+"previous_meter_reading": 18927,
+"total_amount_payable": 4972.19,
+"due_date": "2026-12-25",
+"mobile_number": "7718489544"
+}
+},
+{
+"id": 23,
+"img": "data/docs/practice/power_08.png",
+"look": "f859842483ce35ae657c13304b6bdd6e",
+"type": "power",
+"damage": null,
+"fields": [
+{
+"key": "consumer_name",
+"label": "consumer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consumer_number",
+"label": "consumer number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "units_consumed",
+"label": "units consumed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "present_meter_reading",
+"label": "present meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "previous_meter_reading",
+"label": "previous meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_amount_payable",
+"label": "total amount payable",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "due_date",
+"label": "due date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "mobile_number",
+"label": "mobile number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"consumer_name": "Arjun Iyer",
+"consumer_number": "4246085515",
+"units_consumed": 122,
+"present_meter_reading": 24713,
+"previous_meter_reading": 24591,
+"total_amount_payable": 854.55,
+"due_date": "2024-02-02",
+"mobile_number": "9283577535"
+}
+},
+{
+"id": 24,
+"img": "data/docs/practice/power_09.png",
+"look": "89dbbbc0f2987b9704a7aced0186b1fd",
+"type": "power",
+"damage": null,
+"fields": [
+{
+"key": "consumer_name",
+"label": "consumer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consumer_number",
+"label": "consumer number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "units_consumed",
+"label": "units consumed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "present_meter_reading",
+"label": "present meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "previous_meter_reading",
+"label": "previous meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_amount_payable",
+"label": "total amount payable",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "due_date",
+"label": "due date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "mobile_number",
+"label": "mobile number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"consumer_name": "Divya Reddy",
+"consumer_number": null,
+"units_consumed": 825,
+"present_meter_reading": 18730,
+"previous_meter_reading": 17905,
+"total_amount_payable": 5564.06,
+"due_date": "2025-10-27",
+"mobile_number": "8181699774"
+}
+},
+{
+"id": 25,
+"img": "data/sets/learn_indian/025.png",
+"look": "41e2b97fe2deff45a1c607318093ca5c",
+"type": "power",
+"damage": null,
+"fields": [
+{
+"key": "consumer_name",
+"label": "consumer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consumer_number",
+"label": "consumer number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "units_consumed",
+"label": "units consumed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "present_meter_reading",
+"label": "present meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "previous_meter_reading",
+"label": "previous meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_amount_payable",
+"label": "total amount payable",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "due_date",
+"label": "due date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "mobile_number",
+"label": "mobile number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"consumer_name": "Arjun Yadav",
+"consumer_number": "9557145077",
+"units_consumed": 426,
+"present_meter_reading": 11594,
+"previous_meter_reading": 11168,
+"total_amount_payable": 3405.83,
+"due_date": "2026-08-23",
+"mobile_number": "8536831550"
+}
+},
+{
+"id": 26,
+"img": "data/docs/practice/power_11.png",
+"look": "b1903ae5db2ca0b8d02f6563d77a6682",
+"type": "power",
+"damage": null,
+"fields": [
+{
+"key": "consumer_name",
+"label": "consumer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consumer_number",
+"label": "consumer number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "units_consumed",
+"label": "units consumed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "present_meter_reading",
+"label": "present meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "previous_meter_reading",
+"label": "previous meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_amount_payable",
+"label": "total amount payable",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "due_date",
+"label": "due date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "mobile_number",
+"label": "mobile number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"consumer_name": "Divya Sharma",
+"consumer_number": null,
+"units_consumed": 151,
+"present_meter_reading": 9937,
+"previous_meter_reading": 9786,
+"total_amount_payable": 1140.94,
+"due_date": "2026-03-18",
+"mobile_number": "7984815141"
+}
+},
+{
+"id": 27,
+"img": "data/docs/practice/power_12.png",
+"look": "244b431cbd96da43caf3efbb9a563c59",
+"type": "power",
+"damage": null,
+"fields": [
+{
+"key": "consumer_name",
+"label": "consumer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consumer_number",
+"label": "consumer number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "units_consumed",
+"label": "units consumed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "present_meter_reading",
+"label": "present meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "previous_meter_reading",
+"label": "previous meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_amount_payable",
+"label": "total amount payable",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "due_date",
+"label": "due date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "mobile_number",
+"label": "mobile number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"consumer_name": "Kavya Verma",
+"consumer_number": "8158578455",
+"units_consumed": 463,
+"present_meter_reading": 19505,
+"previous_meter_reading": 19042,
+"total_amount_payable": 3188.44,
+"due_date": "2026-09-16",
+"mobile_number": "7617808501"
+}
+},
+{
+"id": 28,
+"img": "data/sets/learn_indian/028.png",
+"look": "2ecb55206c9c1adb7f8b65b08a693f46",
+"type": "power",
+"damage": null,
+"fields": [
+{
+"key": "consumer_name",
+"label": "consumer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consumer_number",
+"label": "consumer number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "units_consumed",
+"label": "units consumed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "present_meter_reading",
+"label": "present meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "previous_meter_reading",
+"label": "previous meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_amount_payable",
+"label": "total amount payable",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "due_date",
+"label": "due date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "mobile_number",
+"label": "mobile number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"consumer_name": "Divya Patel",
+"consumer_number": "2970357168",
+"units_consumed": 458,
+"present_meter_reading": 11154,
+"previous_meter_reading": 10696,
+"total_amount_payable": 3235.62,
+"due_date": "2024-12-10",
+"mobile_number": "9705132539"
+}
+},
+{
+"id": 29,
+"img": "data/docs/practice/power_14.png",
+"look": "4a3d49e47e36768e80d6a3c8ec325453",
+"type": "power",
+"damage": null,
+"fields": [
+{
+"key": "consumer_name",
+"label": "consumer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consumer_number",
+"label": "consumer number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "units_consumed",
+"label": "units consumed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "present_meter_reading",
+"label": "present meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "previous_meter_reading",
+"label": "previous meter reading",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_amount_payable",
+"label": "total amount payable",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "due_date",
+"label": "due date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "mobile_number",
+"label": "mobile number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"consumer_name": "Tenzin Singh",
+"consumer_number": "2715519483",
+"units_consumed": 621,
+"present_meter_reading": 25158,
+"previous_meter_reading": 24537,
+"total_amount_payable": 4779.56,
+"due_date": "2024-09-22",
+"mobile_number": "7268840307"
+}
+},
+{
+"id": 30,
+"img": "data/docs/practice/fees_00.png",
+"look": "dd44c13074d50dcb6b7178ed507a6f61",
+"type": "fees",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "class_and_section",
+"label": "class and section",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_date",
+"label": "receipt date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "laboratory_fee",
+"label": "laboratory fee",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "concession_amount",
+"label": "concession amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_amount_paid",
+"label": "net amount paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Vikram Patel",
+"receipt_number": "FR/24/1450",
+"class_and_section": "6-C",
+"receipt_date": "2024-03-25",
+"laboratory_fee": 1600,
+"concession_amount": 1000,
+"net_amount_paid": 6800
+}
+},
+{
+"id": 31,
+"img": "data/docs/practice/fees_01.png",
+"look": "e6e818aa3e37490d5837216ac87425da",
+"type": "fees",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "class_and_section",
+"label": "class and section",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_date",
+"label": "receipt date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tuition_fee",
+"label": "tuition fee",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "concession_amount",
+"label": "concession amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_amount_paid",
+"label": "net amount paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Sneha Joshi",
+"receipt_number": "FR/25/5191",
+"class_and_section": "7-A",
+"receipt_date": "2025-09-14",
+"tuition_fee": 18550,
+"concession_amount": 1000,
+"net_amount_paid": 24200
+}
+},
+{
+"id": 32,
+"img": "data/docs/practice/fees_02.png",
+"look": "94282dd6b8b4bcd39f27e9b2cba5aac5",
+"type": "fees",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "class_and_section",
+"label": "class and section",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_date",
+"label": "receipt date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "transport_fee",
+"label": "transport fee",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "concession_amount",
+"label": "concession amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_amount_paid",
+"label": "net amount paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Ritu Sharma",
+"receipt_number": "FR/26/3487",
+"class_and_section": "10-B",
+"receipt_date": "2024-10-10",
+"transport_fee": 5150,
+"concession_amount": 0,
+"net_amount_paid": 28400
+}
+},
+{
+"id": 33,
+"img": "data/docs/practice/fees_03.png",
+"look": "affa257b5e8ae81d2acec2ec6d9aa2ff",
+"type": "fees",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "class_and_section",
+"label": "class and section",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_date",
+"label": "receipt date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "laboratory_fee",
+"label": "laboratory fee",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "concession_amount",
+"label": "concession amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_amount_paid",
+"label": "net amount paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Farhan Yadav",
+"receipt_number": "FR/25/1611",
+"class_and_section": "2-B",
+"receipt_date": "2026-12-16",
+"laboratory_fee": 1250,
+"concession_amount": 1000,
+"net_amount_paid": 7050
+}
+},
+{
+"id": 34,
+"img": "data/sets/learn_indian/034.png",
+"look": "b04398a2b10a0fb0bdaba030555a3b3f",
+"type": "fees",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "class_and_section",
+"label": "class and section",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_date",
+"label": "receipt date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "exam_fee",
+"label": "exam fee",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "concession_amount",
+"label": "concession amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_amount_paid",
+"label": "net amount paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Naveen Patel",
+"receipt_number": "FR/26/3466",
+"class_and_section": "3-D",
+"receipt_date": "2025-02-14",
+"exam_fee": 1600,
+"concession_amount": 500,
+"net_amount_paid": 28050
+}
+},
+{
+"id": 35,
+"img": "data/docs/practice/fees_05.png",
+"look": "d93ce736bfe6ce1279890da975bc00fc",
+"type": "fees",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "class_and_section",
+"label": "class and section",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_date",
+"label": "receipt date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "annual_fee",
+"label": "annual fee",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "concession_amount",
+"label": "concession amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_amount_paid",
+"label": "net amount paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Lakshmi Das",
+"receipt_number": "FR/26/5551",
+"class_and_section": "5-A",
+"receipt_date": "2024-08-21",
+"annual_fee": 3700,
+"concession_amount": 500,
+"net_amount_paid": 24550
+}
+},
+{
+"id": 36,
+"img": "data/docs/practice/fees_06.png",
+"look": "0b1cb969aa69f562c74ffcc1e71b01e9",
+"type": "fees",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "class_and_section",
+"label": "class and section",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_date",
+"label": "receipt date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "exam_fee",
+"label": "exam fee",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "concession_amount",
+"label": "concession amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_amount_paid",
+"label": "net amount paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Naveen Gupta",
+"receipt_number": "FR/25/1603",
+"class_and_section": "6-C",
+"receipt_date": "2026-08-08",
+"exam_fee": 1900,
+"concession_amount": 0,
+"net_amount_paid": 11150
+}
+},
+{
+"id": 37,
+"img": "data/sets/learn_indian/037.png",
+"look": "a934db1b1c13badb24c0b6d3b21f42b9",
+"type": "fees",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "class_and_section",
+"label": "class and section",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_date",
+"label": "receipt date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "exam_fee",
+"label": "exam fee",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "concession_amount",
+"label": "concession amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_amount_paid",
+"label": "net amount paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Gurpreet Reddy",
+"receipt_number": "FR/24/9890",
+"class_and_section": "9-A",
+"receipt_date": "2024-06-22",
+"exam_fee": 1900,
+"concession_amount": 500,
+"net_amount_paid": 8300
+}
+},
+{
+"id": 38,
+"img": "data/docs/practice/fees_08.png",
+"look": "e2226092fbe6cafd4332c715f4ca3802",
+"type": "fees",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "class_and_section",
+"label": "class and section",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_date",
+"label": "receipt date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "library_fee",
+"label": "library fee",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "concession_amount",
+"label": "concession amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_amount_paid",
+"label": "net amount paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Farhan Patel",
+"receipt_number": "FR/25/4099",
+"class_and_section": "10-C",
+"receipt_date": "2024-07-19",
+"library_fee": 750,
+"concession_amount": 0,
+"net_amount_paid": 7100
+}
+},
+{
+"id": 39,
+"img": "data/docs/practice/fees_09.png",
+"look": "6d0e0c1711d8428b70be0a09ae20712a",
+"type": "fees",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "class_and_section",
+"label": "class and section",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_date",
+"label": "receipt date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "laboratory_fee",
+"label": "laboratory fee",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "concession_amount",
+"label": "concession amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_amount_paid",
+"label": "net amount paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Farhan Mehta",
+"receipt_number": "FR/25/496",
+"class_and_section": "6-A",
+"receipt_date": "2024-10-04",
+"laboratory_fee": 1400,
+"concession_amount": 500,
+"net_amount_paid": 8750
+}
+},
+{
+"id": 40,
+"img": "data/docs/practice/fees_10.png",
+"look": "6fa7db4e95c8755aba420f179804f4b7",
+"type": "fees",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "class_and_section",
+"label": "class and section",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_date",
+"label": "receipt date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tuition_fee",
+"label": "tuition fee",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "concession_amount",
+"label": "concession amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_amount_paid",
+"label": "net amount paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Lakshmi Singh",
+"receipt_number": "FR/24/6141",
+"class_and_section": "9-D",
+"receipt_date": "2026-05-18",
+"tuition_fee": 18500,
+"concession_amount": 0,
+"net_amount_paid": 25450
+}
+},
+{
+"id": 41,
+"img": "data/docs/practice/fees_11.png",
+"look": "95cdf8523f06ef58bc22d2626b69144e",
+"type": "fees",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "class_and_section",
+"label": "class and section",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_date",
+"label": "receipt date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tuition_fee",
+"label": "tuition fee",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "concession_amount",
+"label": "concession amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_amount_paid",
+"label": "net amount paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Ritu Yadav",
+"receipt_number": "FR/26/6608",
+"class_and_section": "3-C",
+"receipt_date": null,
+"tuition_fee": 18500,
+"concession_amount": 0,
+"net_amount_paid": 25900
+}
+},
+{
+"id": 42,
+"img": "data/docs/practice/fees_12.png",
+"look": "f6a5acf20933b2fe6ba65a91f61b4fef",
+"type": "fees",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "class_and_section",
+"label": "class and section",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_date",
+"label": "receipt date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "library_fee",
+"label": "library fee",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "concession_amount",
+"label": "concession amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_amount_paid",
+"label": "net amount paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Vikram Singh",
+"receipt_number": "FR/24/919",
+"class_and_section": "11-A",
+"receipt_date": "2026-11-06",
+"library_fee": 900,
+"concession_amount": 0,
+"net_amount_paid": 24950
+}
+},
+{
+"id": 43,
+"img": "data/sets/learn_indian/043.png",
+"look": "7ac1687c4bd1b2294ef9ac9e7c836713",
+"type": "fees",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "class_and_section",
+"label": "class and section",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_date",
+"label": "receipt date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "sports_fee",
+"label": "sports fee",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "concession_amount",
+"label": "concession amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_amount_paid",
+"label": "net amount paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Divya Nair",
+"receipt_number": "FR/25/8691",
+"class_and_section": "2-B",
+"receipt_date": "2026-04-24",
+"sports_fee": 800,
+"concession_amount": 0,
+"net_amount_paid": 21900
+}
+},
+{
+"id": 44,
+"img": "data/docs/practice/fees_14.png",
+"look": "c741b93337e7bf222324d351e17ddcac",
+"type": "fees",
+"damage": null,
+"fields": [
+{
+"key": "student_name",
+"label": "student name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "class_and_section",
+"label": "class and section",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receipt_date",
+"label": "receipt date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tuition_fee",
+"label": "tuition fee",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "concession_amount",
+"label": "concession amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_amount_paid",
+"label": "net amount paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"student_name": "Naveen Iyer",
+"receipt_number": "FR/24/4771",
+"class_and_section": "4-B",
+"receipt_date": "2025-09-10",
+"tuition_fee": 18900,
+"concession_amount": 1000,
+"net_amount_paid": 23900
+}
+},
+{
+"id": 45,
+"img": "data/docs/practice/salary_00.png",
+"look": "8e8dac8bcce6b1d9fb3f5736ff280294",
+"type": "salary",
+"damage": null,
+"fields": [
+{
+"key": "employee_name",
+"label": "employee name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "employee_id",
+"label": "employee id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "designation",
+"label": "designation",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "basic_pay",
+"label": "basic pay",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "provident_fund",
+"label": "provident fund",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "gross_earnings",
+"label": "gross earnings",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_deductions",
+"label": "total deductions",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_pay",
+"label": "net pay",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"employee_name": "Aarav Pillai",
+"employee_id": "EMP1986",
+"designation": "Store Supervisor",
+"basic_pay": 66000,
+"provident_fund": 7920,
+"gross_earnings": 96500,
+"total_deductions": 9970,
+"net_pay": 86530
+}
+},
+{
+"id": 46,
+"img": "data/sets/learn_indian/046.png",
+"look": "c5aa28b205ce2876d722cb8640bc7569",
+"type": "salary",
+"damage": null,
+"fields": [
+{
+"key": "employee_name",
+"label": "employee name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "employee_id",
+"label": "employee id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "designation",
+"label": "designation",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "basic_pay",
+"label": "basic pay",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "provident_fund",
+"label": "provident fund",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "gross_earnings",
+"label": "gross earnings",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_deductions",
+"label": "total deductions",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_pay",
+"label": "net pay",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"employee_name": "Sneha Reddy",
+"employee_id": "EMP2836",
+"designation": "Field Officer",
+"basic_pay": 50000,
+"provident_fund": 6000,
+"gross_earnings": 74100,
+"total_deductions": 9600,
+"net_pay": 64500
+}
+},
+{
+"id": 47,
+"img": "data/docs/practice/salary_02.png",
+"look": "ac4a6a94f6620a7f0a3a7a292cbd319c",
+"type": "salary",
+"damage": null,
+"fields": [
+{
+"key": "employee_name",
+"label": "employee name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "employee_id",
+"label": "employee id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "designation",
+"label": "designation",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "basic_pay",
+"label": "basic pay",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "provident_fund",
+"label": "provident fund",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "gross_earnings",
+"label": "gross earnings",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_deductions",
+"label": "total deductions",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_pay",
+"label": "net pay",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"employee_name": "Pooja Pillai",
+"employee_id": "EMP5281",
+"designation": "Accounts Executive",
+"basic_pay": 34000,
+"provident_fund": 4080,
+"gross_earnings": 50800,
+"total_deductions": 7680,
+"net_pay": 43120
+}
+},
+{
+"id": 48,
+"img": "data/docs/practice/salary_03.png",
+"look": "e258943913588109c8f38b4c452390de",
+"type": "salary",
+"damage": null,
+"fields": [
+{
+"key": "employee_name",
+"label": "employee name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "employee_id",
+"label": "employee id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "designation",
+"label": "designation",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "basic_pay",
+"label": "basic pay",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "provident_fund",
+"label": "provident fund",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "gross_earnings",
+"label": "gross earnings",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_deductions",
+"label": "total deductions",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_pay",
+"label": "net pay",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"employee_name": "Tenzin Mehta",
+"employee_id": "EMP9252",
+"designation": "Field Officer",
+"basic_pay": 56000,
+"provident_fund": 6720,
+"gross_earnings": 80900,
+"total_deductions": 10320,
+"net_pay": 70580
+}
+},
+{
+"id": 49,
+"img": "data/sets/learn_indian/049.png",
+"look": "2aa3df23f1deca27369bb89d246b7287",
+"type": "salary",
+"damage": null,
+"fields": [
+{
+"key": "employee_name",
+"label": "employee name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "employee_id",
+"label": "employee id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "designation",
+"label": "designation",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "basic_pay",
+"label": "basic pay",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "provident_fund",
+"label": "provident fund",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "gross_earnings",
+"label": "gross earnings",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_deductions",
+"label": "total deductions",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_pay",
+"label": "net pay",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"employee_name": "Divya Mehta",
+"employee_id": "EMP1693",
+"designation": "Software Engineer",
+"basic_pay": 57000,
+"provident_fund": 6840,
+"gross_earnings": 82300,
+"total_deductions": 7040,
+"net_pay": 75260
+}
+},
+{
+"id": 50,
+"img": "data/docs/practice/salary_05.png",
+"look": "0f468343e865d4e8515dcba9f288f60f",
+"type": "salary",
+"damage": null,
+"fields": [
+{
+"key": "employee_name",
+"label": "employee name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "employee_id",
+"label": "employee id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "designation",
+"label": "designation",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "basic_pay",
+"label": "basic pay",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "provident_fund",
+"label": "provident fund",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "gross_earnings",
+"label": "gross earnings",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_deductions",
+"label": "total deductions",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_pay",
+"label": "net pay",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"employee_name": "Sneha Pillai",
+"employee_id": "EMP8447",
+"designation": "Accounts Executive",
+"basic_pay": 42000,
+"provident_fund": 5040,
+"gross_earnings": 62000,
+"total_deductions": 5240,
+"net_pay": 56760
+}
+},
+{
+"id": 51,
+"img": "data/docs/practice/salary_06.png",
+"look": "f70fb53c777956a9230eb2eeaad90f28",
+"type": "salary",
+"damage": null,
+"fields": [
+{
+"key": "employee_name",
+"label": "employee name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "employee_id",
+"label": "employee id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "designation",
+"label": "designation",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "basic_pay",
+"label": "basic pay",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "provident_fund",
+"label": "provident fund",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "gross_earnings",
+"label": "gross earnings",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_deductions",
+"label": "total deductions",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_pay",
+"label": "net pay",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"employee_name": "Rohan Yadav",
+"employee_id": "EMP9547",
+"designation": null,
+"basic_pay": 49000,
+"provident_fund": 5880,
+"gross_earnings": 72700,
+"total_deductions": 6080,
+"net_pay": 66620
+}
+},
+{
+"id": 52,
+"img": "data/sets/learn_indian/052.png",
+"look": "7feb04e4b3da320572c5c9c291f4363d",
+"type": "salary",
+"damage": null,
+"fields": [
+{
+"key": "employee_name",
+"label": "employee name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "employee_id",
+"label": "employee id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "designation",
+"label": "designation",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "basic_pay",
+"label": "basic pay",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "provident_fund",
+"label": "provident fund",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "gross_earnings",
+"label": "gross earnings",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_deductions",
+"label": "total deductions",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_pay",
+"label": "net pay",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"employee_name": "Pooja Joshi",
+"employee_id": "EMP5148",
+"designation": "Accounts Executive",
+"basic_pay": 45000,
+"provident_fund": 5400,
+"gross_earnings": 65500,
+"total_deductions": 5600,
+"net_pay": 59900
+}
+},
+{
+"id": 53,
+"img": "data/docs/practice/salary_08.png",
+"look": "c18eb62e97e46601a1f18e3efdc68fae",
+"type": "salary",
+"damage": null,
+"fields": [
+{
+"key": "employee_name",
+"label": "employee name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "employee_id",
+"label": "employee id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "designation",
+"label": "designation",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "basic_pay",
+"label": "basic pay",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "provident_fund",
+"label": "provident fund",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "gross_earnings",
+"label": "gross earnings",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_deductions",
+"label": "total deductions",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_pay",
+"label": "net pay",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"employee_name": "Ishaan Gupta",
+"employee_id": "EMP3904",
+"designation": "Field Officer",
+"basic_pay": 20000,
+"provident_fund": 2400,
+"gross_earnings": 30500,
+"total_deductions": 4450,
+"net_pay": 26050
+}
+},
+{
+"id": 54,
+"img": "data/docs/practice/salary_09.png",
+"look": "f5fc5d65b6a53f5075dcabfdfc92349b",
+"type": "salary",
+"damage": null,
+"fields": [
+{
+"key": "employee_name",
+"label": "employee name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "employee_id",
+"label": "employee id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "designation",
+"label": "designation",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "basic_pay",
+"label": "basic pay",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "provident_fund",
+"label": "provident fund",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "gross_earnings",
+"label": "gross earnings",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_deductions",
+"label": "total deductions",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_pay",
+"label": "net pay",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"employee_name": "Sneha Reddy",
+"employee_id": null,
+"designation": "Store Supervisor",
+"basic_pay": 44000,
+"provident_fund": 5280,
+"gross_earnings": 64800,
+"total_deductions": 5480,
+"net_pay": 59320
+}
+},
+{
+"id": 55,
+"img": "data/sets/learn_indian/055.png",
+"look": "4d0b9b48b1a5ea683645f4d00e5c16e9",
+"type": "salary",
+"damage": null,
+"fields": [
+{
+"key": "employee_name",
+"label": "employee name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "employee_id",
+"label": "employee id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "designation",
+"label": "designation",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "basic_pay",
+"label": "basic pay",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "provident_fund",
+"label": "provident fund",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "gross_earnings",
+"label": "gross earnings",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_deductions",
+"label": "total deductions",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_pay",
+"label": "net pay",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"employee_name": "Lakshmi Mehta",
+"employee_id": "EMP2192",
+"designation": "Accounts Executive",
+"basic_pay": 49000,
+"provident_fund": 5880,
+"gross_earnings": 71100,
+"total_deductions": 9480,
+"net_pay": 61620
+}
+},
+{
+"id": 56,
+"img": "data/docs/practice/salary_11.png",
+"look": "7d8b29acda15cf54588e3aa276d05d32",
+"type": "salary",
+"damage": null,
+"fields": [
+{
+"key": "employee_name",
+"label": "employee name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "employee_id",
+"label": "employee id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "designation",
+"label": "designation",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "basic_pay",
+"label": "basic pay",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "provident_fund",
+"label": "provident fund",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "gross_earnings",
+"label": "gross earnings",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_deductions",
+"label": "total deductions",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_pay",
+"label": "net pay",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"employee_name": "Vikram Nair",
+"employee_id": null,
+"designation": "Software Engineer",
+"basic_pay": 50000,
+"provident_fund": 6000,
+"gross_earnings": 73200,
+"total_deductions": 9600,
+"net_pay": 63600
+}
+},
+{
+"id": 57,
+"img": "data/docs/practice/salary_12.png",
+"look": "1c3a10405e911e9372e7d8e519edaf2f",
+"type": "salary",
+"damage": null,
+"fields": [
+{
+"key": "employee_name",
+"label": "employee name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "employee_id",
+"label": "employee id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "designation",
+"label": "designation",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "basic_pay",
+"label": "basic pay",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "provident_fund",
+"label": "provident fund",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "gross_earnings",
+"label": "gross earnings",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_deductions",
+"label": "total deductions",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_pay",
+"label": "net pay",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"employee_name": "Kavya Kulkarni",
+"employee_id": "EMP6328",
+"designation": null,
+"basic_pay": 38000,
+"provident_fund": 4560,
+"gross_earnings": 56400,
+"total_deductions": 6610,
+"net_pay": 49790
+}
+},
+{
+"id": 58,
+"img": "data/sets/learn_indian/058.png",
+"look": "789b0ca6e4c9143da9517d6a13a0b90b",
+"type": "salary",
+"damage": null,
+"fields": [
+{
+"key": "employee_name",
+"label": "employee name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "employee_id",
+"label": "employee id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "designation",
+"label": "designation",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "basic_pay",
+"label": "basic pay",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "provident_fund",
+"label": "provident fund",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "gross_earnings",
+"label": "gross earnings",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_deductions",
+"label": "total deductions",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_pay",
+"label": "net pay",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"employee_name": "Naveen Mehta",
+"employee_id": null,
+"designation": "Store Supervisor",
+"basic_pay": 20000,
+"provident_fund": 2400,
+"gross_earnings": 30500,
+"total_deductions": 4450,
+"net_pay": 26050
+}
+},
+{
+"id": 59,
+"img": "data/docs/practice/salary_14.png",
+"look": "fb737cb0f328ff45edfc5b0a4db9b67a",
+"type": "salary",
+"damage": null,
+"fields": [
+{
+"key": "employee_name",
+"label": "employee name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "employee_id",
+"label": "employee id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "designation",
+"label": "designation",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "basic_pay",
+"label": "basic pay",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "provident_fund",
+"label": "provident fund",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "gross_earnings",
+"label": "gross earnings",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_deductions",
+"label": "total deductions",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "net_pay",
+"label": "net pay",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"employee_name": null,
+"employee_id": "EMP2681",
+"designation": "Software Engineer",
+"basic_pay": 43000,
+"provident_fund": 5160,
+"gross_earnings": 62700,
+"total_deductions": 7210,
+"net_pay": 55490
+}
+}
+]

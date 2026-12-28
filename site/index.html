@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>100X Check: drop in any paper, and it tells you what you can trust</title>
+<meta name="description" content="An AI can read your bills and forms, but it does not say when it is wrong. 100X Check accepts the answers that are safe and asks you about the rest. Tested on 37 kinds of paper.">
+<meta property="og:title" content="100X Check: drop in any paper, and it tells you what you can trust"><meta property="og:description" content="Drop in any paper. It tells you what you can trust."><meta property="og:image" content="img/share.jpg"><meta name="theme-color" content="#dce8df">
+<link rel="icon" href="img/mark.svg" type="image/svg+xml"><link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head>
+<body data-root="" class="p-home"><a class="skip" href="#main">Skip to the page</a>
+<header class="top"><a class="brand" href="./">100X Check</a><nav aria-label="Main"><a href="how-it-works/">How<span> it works</span></a><a href="results/">Results</a><a href="languages/">Languages</a><a href="data/">Data</a><a href="try/">Try it</a><a href="code/">Code</a></nav></header>
+<main id="main">
+<section id="open" class="stage" aria-label="Opening">
+  <div class="pin">
+    <div class="hero">
+      <h1>Drop in any paper. It tells you what you can trust.</h1>
+      <p>AI can read your bills and forms. It just does not tell you when it is wrong. We built the part that does.</p>
+      <div class="acts"><a class="btn" href="#find">See one get caught</a><a class="link" href="try/">Try your own paper</a></div>
+    </div>
+    <div class="pile" aria-hidden="true">
+      <img data-p="lab" src="img/lab.webp" alt=""><img data-p="claim" src="img/claim.webp" alt=""><img data-p="hindi" src="img/hindi.webp" alt=""><img data-p="trick" src="img/trick.webp" alt=""><img data-p="loan" src="img/loan.webp" alt="">
+    </div>
+    <figure class="photo" id="photo"><div class="zoom"><img src="img/hospital.webp" alt="Phone photo of a folded hospital bill with a hand's shadow across it"><i class="ring" aria-hidden="true"></i></div></figure>
+    <div class="find" id="find">
+      <h2>An AI read this hospital bill. One answer is wrong.</h2>
+      <p id="ask">Can you find it? Compare with the photo and press the wrong one.</p>
+      <ul id="answers"></ul>
+      <button class="link" id="show" type="button">Show me</button>
+    </div>
+  </div>
+</section>
+
+<section class="say">
+  <p class="big">The AI gave no warning. <span id="aloneline"></span></p>
+  <p>So someone in the office checks every answer again, and the time you saved is gone.</p>
+</section>
+
+<section id="looks" class="stage tall" aria-label="How it catches a mistake">
+  <div class="pin">
+    <div class="talk">
+      <h2 id="lh">So we make it look again, in seven different ways.</h2>
+      <p id="lp">Same paper, a new question each time. We lay the answers on top of each other.</p>
+      <ol id="ways"></ol>
+    </div>
+    <div class="ink" aria-hidden="true"><div class="sheets" id="a"></div><div class="sheets" id="b"></div><span class="stamp ok" id="sa">Accepted</span><span class="stamp no" id="sb">Please check</span></div>
+    <p class="under" id="lu"></p>
+  </div>
+</section>
+
+<section id="nine" class="nine">
+  <p class="huge" id="n9"></p>
+  <div><h2>of the numbers it accepts are right, on Indian bills and health papers.</h2><p id="n9p"></p><p class="fine">Strict mode: numbers, dates and codes, on English papers. Most of these papers are made by computer, because real ones are private. Photos and unusual papers are harder, and we show those too.</p></div>
+</section>
+
+<section id="any" class="short">
+  <div class="head"><h2>Thirty-seven kinds of paper. One tool.</h2>
+  <p>Many tools are built for one kind of paper. You will not know what lands on your desk tomorrow. Green is what ours accepted without a person.</p></div>
+  <ul class="mini" id="mini" aria-hidden="true"></ul>
+  <p class="line" id="line"></p>
+  <a class="btn" href="results/">See every kind, the weak ones too</a>
+</section>
+
+<section id="speak" class="speak">
+  <div class="head"><h2>It does not stop at English.</h2><p id="spk"></p></div>
+  <ul class="names" id="names" aria-hidden="true"></ul>
+  <a class="btn" href="languages/">See each language</a>
+</section>
+
+<section class="doors" aria-label="More pages">
+  <a href="how-it-works/"><img src="img/trick.webp" loading="lazy" alt=""><h2>How it works</h2><p>A bill that lies, two people on one form, and why it is not fooled.</p></a>
+  <a href="try/"><img src="img/lab.webp" loading="lazy" alt=""><h2>Try it</h2><p>Drop in your own paper, or use one of ours.</p></a>
+</section>
+
+</main>
+<footer><p>100X Check by 100X Prompt. Built on Patram 1.5, the document model by BharatGen. <a href="report.pdf">Report</a></p><p>Every paper shown here is invented. The people do not exist.</p></footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>

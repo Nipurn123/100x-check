@@ -1,0 +1,1562 @@
+[
+{
+"id": 0,
+"img": "data/stress/trick/019.png",
+"look": "071d2466393959167748494c31bebcec",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "F&P PHARMACY",
+"date": "02/03/2018",
+"address": "NO.20. GROUND FLOOR, JALAN BS 10/6 TAMAN BUKIT SERDANG, SEKSYEN 10, 43300 SERI KEMBANGAN. SELANGOR DARUL EHSAN",
+"total": "31.90"
+}
+},
+{
+"id": 1,
+"img": "data/stress/trick/023.png",
+"look": "b91c5e47e077df9a06378e2d92a7e13d",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "YHM AEON TEBRAU CITY",
+"date": "11/03/2018",
+"address": "S117, SECOND FLOOR, AEON TEBRAU CITY, 1, JALAN DESA TEBRAU, TAMAN DESA TEBRAU, 81100 JOHOR BAHRU, JOHOR.",
+"total": "49.70"
+}
+},
+{
+"id": 2,
+"img": "data/stress/trick/024.png",
+"look": "a3425aab2a0ab17f6281fb5ec0dd91e1",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "GRAND COMPANIONS SDN BHD",
+"date": "03 MAR 19",
+"address": "LOT G112, AEON MALL TEBRAU CITY NO 1 JALAN DESA TEBRAU 81100 JOHOR BAHRU",
+"total": "269.40"
+}
+},
+{
+"id": 3,
+"img": "data/stress/trick/025.png",
+"look": "e8d00a80424885deaa48b69c1f9c725d",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "UNIHAKKA INTERNATIONAL SDN BHD",
+"date": "26 MAR 2018",
+"address": "12, JALAN TAMPOI 7/4,KAWASAN PARINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR",
+"total": "$8.20"
+}
+},
+{
+"id": 4,
+"img": "data/stress/trick/029.png",
+"look": "a7c9a0a7ad990be11aa8d4ceef482441",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "UNIHAKKA INTERNATIONAL SDN BHD",
+"date": "20 MAR 2018",
+"address": "12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR",
+"total": "$6.60"
+}
+},
+{
+"id": 5,
+"img": "data/stress/trick/030.png",
+"look": "6b048f8a3daba1d06f83c26071bdaca4",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "CONTENTO",
+"date": "20/03/18",
+"address": "15, JALAN PERMAS 10/7,PERMAS 81750 MASAI JOHOR",
+"total": "21.60"
+}
+},
+{
+"id": 6,
+"img": "data/stress/trick/031.png",
+"look": "144fe0d7716726ba08e1350241be8443",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "BENS INDEPENDENT GROCER SDN. BHD",
+"date": "09/03/18",
+"address": "LOT 6, JALAN BATAI, PLAZA BATAI, DAMANSARA HEIGHTS 50490, KUALA LUMPUR",
+"total": "133.70"
+}
+},
+{
+"id": 7,
+"img": "data/stress/trick/035.png",
+"look": "302f5fb6b914edf816abcb11866c9f2f",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "PASARAYA BORONG PINTAR SDN BHD",
+"date": "09/03/2018",
+"address": "NO 19-G& 19-1& 19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI",
+"total": "10.40"
+}
+},
+{
+"id": 8,
+"img": "data/stress/trick/037.png",
+"look": "ddd02f6fda87c4083e9b257def8fde10",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "RESTAURANT JIAWEI JIAWEI HOUSE",
+"date": "23/2/2018",
+"address": "13, JLN TASIK UTAMA 8 MEDAN NIAGA DAMAI SG BESI",
+"total": "110.00"
+}
+},
+{
+"id": 9,
+"img": "data/stress/trick/044.png",
+"look": "7dc0fb44d7cf06c2121a3d7252e16023",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "HON HWA HARDWARE TRADING",
+"date": "11/02/2017",
+"address": "NO 37, JALAN MANIS 7, TAMAN SEGAR, 56100 CHERAS, KUALA LUMPUR.",
+"total": "19.60"
+}
+},
+{
+"id": 10,
+"img": "data/sets/stress_trick/010.png",
+"look": "eef6f8f597ec31e6e8242ee26d484190",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "EVERGREEN LIGHT SDN BHD",
+"date": "18/09/2017",
+"address": "NO.7-1, JALAN PUTERI 7/11, BANDAR PUTERI, 47100 PUCHONG, BELANGOR",
+"total": "26.00"
+}
+},
+{
+"id": 11,
+"img": "data/sets/stress_trick/011.png",
+"look": "eae53020cf5e8c73d940950cde08c4b1",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "VIVOPAC MARKETING SDN BHD",
+"date": "13/09/2017",
+"address": "14 JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+"total": "52.45"
+}
+},
+{
+"id": 12,
+"img": "data/stress/trick/063.png",
+"look": "c315d32e6b42b8059edf21918dca0cd6",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "SYARIKAT PERNIAGAAN GIN KEE",
+"date": "04/01/2018",
+"address": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",
+"total": "100.17"
+}
+},
+{
+"id": 13,
+"img": "data/stress/trick/068.png",
+"look": "33c74f48a4a34a43cbb42ef443fbb5db",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "SYARIKAT PERNIAGAAN GIN KEE",
+"date": "03/01/2018",
+"address": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",
+"total": "94.34"
+}
+},
+{
+"id": 14,
+"img": "data/stress/trick/073.png",
+"look": "e976038d46c0102c8688a591db93eeda",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "SYARIKAT PERNIAGAAN GIN KEE",
+"date": "27/01/2018",
+"address": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",
+"total": "22.26"
+}
+},
+{
+"id": 15,
+"img": "data/sets/stress_trick/015.png",
+"look": "d0913b2e353444386e12113c3346b210",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "KEDAI BUKU NEW ACHEIVERS",
+"date": "28/12/2017",
+"address": "NO. 12 & 14, JALAN JINJANG 27/54 TAMAN ALAM MEGAH, SEKSYEN 27 40400 SHAH ALAM, SELANGOR D. E.",
+"total": "38.15"
+}
+},
+{
+"id": 16,
+"img": "data/stress/trick/109.png",
+"look": "52fca139436d36634bd1a8f91145f87d",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "MY MYDIN SDN BHD",
+"date": "15/01/2018",
+"address": "NO 13, 15, 17 & 19 JALAN NOVA Q U5/Q, SEKSYEN U5, SUBANG BESTARI 40150 SHAH ALA SELANGOR DARUL EHSAN",
+"total": "5.50"
+}
+},
+{
+"id": 17,
+"img": "data/stress/trick/113.png",
+"look": "f28ff149feb33db5ddf4ac920ce9d0f9",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "99 SPEED MART S/B",
+"date": "31-03-18",
+"address": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1317-TRILLIUM SG BESI",
+"total": "4.00"
+}
+},
+{
+"id": 18,
+"img": "data/stress/trick/114.png",
+"look": "5cd9a3612c2f2c55e50c35740a3288a2",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "SUPER SEVEN CASH & CARRY SDN BHD",
+"date": "01-03-2018",
+"address": "NO. 1 JALAN EURO 1 OFF JALAN BATU TIGA SUNGAI BULOH SEKSYEN U3 SHAH ALAM, 40150",
+"total": "RM408.45"
+}
+},
+{
+"id": 19,
+"img": "data/sets/stress_trick/019.png",
+"look": "fab20187879fbd71d921a8a48193e308",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "MR. D.I.Y. (M) SDN BHD",
+"date": "18-03-18",
+"address": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+"total": "6.60"
+}
+},
+{
+"id": 20,
+"img": "data/sets/stress_trick/020.png",
+"look": "8bc5b2fb40ec07e35a65fbe882fdc281",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "GUARDIAN HEALTH AND BEAUTY SDN BHD",
+"date": "01/01/18",
+"address": "SOLARIS MOUNT KIARA NO.8 & 10, GF SOLARIS MOUNT KUARA JLN SOLARIS 5",
+"total": "22.45"
+}
+},
+{
+"id": 21,
+"img": "data/stress/trick/165.png",
+"look": "f755897a638f8de564e91dbf32d8f8b5",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "CHA FOR TEA",
+"date": "19/04/2018",
+"address": "1-1, CENTRAL PARK , JALAN PJU5/13, DATARAN SUNWAY, 47810 KOTA DAMANSARA, SELANGOR",
+"total": "RM46.25"
+}
+},
+{
+"id": 22,
+"img": "data/stress/trick/187.png",
+"look": "39df0eec0e48b40a4fad0a5e3e73dfb7",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "FREEDOM OPTIMUM SDN BHD",
+"date": "6/4/2018",
+"address": "C1 SEAFRONT, BER JAYA WATERFRONT COMPLEX, 88 JALAN IBRAHIM SULTAN, STULANG LAUT 80300, JOHOR BAHRU, JOHOR.",
+"total": "98.00"
+}
+},
+{
+"id": 23,
+"img": "data/stress/trick/202.png",
+"look": "74ae72daafbc077a4ae15f7b6a719c41",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "NSK TRADE CITY-SELAYANG",
+"date": "27-10-2017",
+"address": "LOT 4674 & 4675 SELAYANG BATU 8 JALAN IPOH 68100 BATU CAVES",
+"total": "RM9.00"
+}
+},
+{
+"id": 24,
+"img": "data/stress/trick/203.png",
+"look": "695342eb66292b7a5fc6fb85af99f4a1",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "GARDENIA BAKERIES (KL) SDN BHD",
+"date": "23/07/2017",
+"address": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+"total": "26.58"
+}
+},
+{
+"id": 25,
+"img": "data/stress/trick/214.png",
+"look": "3d1c634c42d98d77876cffca119960d6",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "GARDENIA BAKERIES (KL) SDN BHD",
+"date": "04/08/2017",
+"address": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+"total": "32.46"
+}
+},
+{
+"id": 26,
+"img": "data/stress/trick/217.png",
+"look": "e398b0dd83aecb1a6fda6f2039003c7b",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "GARDENIA BAKERIES (KL) SDN BHD",
+"date": "22/09/2017",
+"address": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+"total": "79.26"
+}
+},
+{
+"id": 27,
+"img": "data/stress/trick/222.png",
+"look": "24513cc65fe0d9990e2511d5c0f54ccd",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "GARDENIA BAKERIES (KL) SDN BHD",
+"date": "27/09/2017",
+"address": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+"total": "28.98"
+}
+},
+{
+"id": 28,
+"img": "data/stress/trick/259.png",
+"look": "7dbd980822bed85e2533d77da52ab07e",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "YIN MA (M) SDN.BHD.",
+"date": "03 JUN 2016",
+"address": "NO.2, JALAN UDANG SIAR 2, TAMAN SRI SEGAMBUT, 52000 KUALA LUMPUR.",
+"total": "32.70"
+}
+},
+{
+"id": 29,
+"img": "data/stress/trick/274.png",
+"look": "53463910cd42762b498434cd8a25e179",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "SKL DAMANSARA ENTERPRISE",
+"date": "28/07/17",
+"address": "69G, JALAN SS21/60, DAMANSARA UTAMA, 47400 PETALING JAYA, SELANGOR.",
+"total": "28.80"
+}
+},
+{
+"id": 30,
+"img": "data/stress/trick/276.png",
+"look": "e646d99c07f1bbfe8669db64cd0bb23a",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "99 SPEED MART S/B",
+"date": "14-08-17",
+"address": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1056-UPTOWN",
+"total": "3.30"
+}
+},
+{
+"id": 31,
+"img": "data/stress/trick/282.png",
+"look": "a031c477ffe8f5533e066bea383fdc21",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "UNIHAKKA INTERNATIONAL SDN BHD",
+"date": "10 MAY 2018",
+"address": "12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR",
+"total": "$12.20"
+}
+},
+{
+"id": 32,
+"img": "data/stress/trick/285.png",
+"look": "7e19db17b6ca323241c3e7acb272e002",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "UNIHAKKA INTERNATIONAL SDN BHD",
+"date": "28 MAY 2018",
+"address": "12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR",
+"total": "7.10"
+}
+},
+{
+"id": 33,
+"img": "data/stress/trick/289.png",
+"look": "205c9cfcfcc208a0479755b93e0d1764",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "MR. D.I.Y. (M) SDN BHD",
+"date": "22-04-18",
+"address": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+"total": "RM 27.20"
+}
+},
+{
+"id": 34,
+"img": "data/stress/trick/295.png",
+"look": "0cf57587b42a2596f795abba6d2a4d5d",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "UNIHAKKA INTERNATIONAL SDN BHD",
+"date": "11 MAY 2018",
+"address": "12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR",
+"total": "$7.80"
+}
+},
+{
+"id": 35,
+"img": "data/stress/trick/298.png",
+"look": "98f587223d6ce93f7b4077169f65cdec",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "DE JELITA STESEN MINYAK",
+"date": "02/05/18",
+"address": "JLN PERMAS 9/5, BDR PERMAS JAYA 81750, JOHOR BAHRU",
+"total": "60.00"
+}
+},
+{
+"id": 36,
+"img": "data/stress/trick/299.png",
+"look": "c0de358a4a20d2a0e79b994f95d26591",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "GERBANG ALAF RESTAURANTS SDN BHD",
+"date": "26/05/2018",
+"address": "LEVEL 6, BANGUNAN TH, DAMANSARA UPTOWN3 NO.3, JALAN SS21/39,47400 PETALING JAYA SELANGOR",
+"total": "32.25"
+}
+},
+{
+"id": 37,
+"img": "data/stress/trick/321.png",
+"look": "a7e1ca7c567348cac2e4a85f7790f5e0",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "UNIHAKKA INTERNATIONAL SDN BHD",
+"date": "02 JUN 2018",
+"address": "12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR",
+"total": "RM10.35"
+}
+},
+{
+"id": 38,
+"img": "data/stress/trick/322.png",
+"look": "30eaf0004bd7b1a3a532f9ef4c5449f3",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "MOONLIGHT CAKE HOUSE SDN BHD",
+"date": "02/06/2018",
+"address": "NO.1, JALAN PERMAS 10/5, BANDAR BARU PERMAS JAYA 81750 JOHOR BAHRU, JOHOR.",
+"total": "RM16.20"
+}
+},
+{
+"id": 39,
+"img": "data/stress/trick/333.png",
+"look": "dc8f73116dd93d78f43bffed68da7eb6",
+"type": "trick",
+"damage": null,
+"fields": [
+{
+"key": "company",
+"label": "company name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "address",
+"label": "address",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"company": "IKANO HANDEL SDN BHD",
+"date": "09/06/18",
+"address": "NO. 33, JALAN HARMONIUM TAMAN DESA TEBRAU 81100 JOHOR BAHRU",
+"total": "46.20"
+}
+}
+]

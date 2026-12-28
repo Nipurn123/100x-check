@@ -1,0 +1,1125 @@
+{
+ "tongues": [
+  {
+   "id": "english",
+   "own": "English",
+   "name": "English",
+   "code": "en",
+   "about": "Indian bills, hospital and insurance papers, receipts, forms and charts.",
+   "pages": 1099,
+   "values": 6303,
+   "accepted": 5251,
+   "wrong": 31,
+   "patram_right": 5955,
+   "img": 1,
+   "sample": [
+    {
+     "field": "patient name",
+     "value": "Vikram Das",
+     "status": "accept"
+    },
+    {
+     "field": "consulting doctor",
+     "value": "Dr. Lakshmi Yadav",
+     "status": "accept"
+    },
+    {
+     "field": "patient phone",
+     "value": "9511092667",
+     "status": "accept"
+    },
+    {
+     "field": "bill number",
+     "value": "HB-028854",
+     "status": "accept"
+    },
+    {
+     "field": "admission date",
+     "value": "16/03/2026",
+     "status": "accept"
+    },
+    {
+     "field": "discharge date",
+     "value": "26/03/2026",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "exam/life",
+    0
+   ]
+  },
+  {
+   "id": "hindi",
+   "own": "हिन्दी",
+   "name": "Hindi",
+   "code": "hi",
+   "about": "Invoices from a public set, made by computer.",
+   "pages": 20,
+   "values": 140,
+   "accepted": 121,
+   "wrong": 1,
+   "patram_right": 128,
+   "img": 1,
+   "sample": [
+    {
+     "field": "invoice number",
+     "value": "297",
+     "status": "accept"
+    },
+    {
+     "field": "invoice date",
+     "value": "22 Sep 2026",
+     "status": "accept"
+    },
+    {
+     "field": "seller name",
+     "value": "भारत सॉल्यूशंस",
+     "status": "accept"
+    },
+    {
+     "field": "buyer name",
+     "value": "Vinayaka Enterprises",
+     "status": "accept"
+    },
+    {
+     "field": "total taxable value",
+     "value": "Rs. 31,366.00",
+     "status": "accept"
+    },
+    {
+     "field": "CGST amount",
+     "value": "Rs. 1,743.55",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "exam/regional",
+    0
+   ]
+  },
+  {
+   "id": "tamil",
+   "own": "தமிழ்",
+   "name": "Tamil",
+   "code": "ta",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 30,
+   "wrong": 0,
+   "patram_right": 32,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "லட்சமி மணிக்க",
+     "status": "review"
+    },
+    {
+     "field": "receipt number",
+     "value": "RS-74926",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "28/09/2025",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "278.00",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "3,058.00",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues",
+    4
+   ]
+  },
+  {
+   "id": "telugu",
+   "own": "తెలుగు",
+   "name": "Telugu",
+   "code": "te",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 31,
+   "wrong": 0,
+   "patram_right": 32,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "శ్రీనివాస స్టోర్",
+     "status": "review"
+    },
+    {
+     "field": "receipt number",
+     "value": "BB-87152",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "14/10/2025",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "₹ 330.30",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "₹ 2,165.30",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues",
+    11
+   ]
+  },
+  {
+   "id": "bengali",
+   "own": "বাংলা",
+   "name": "Bengali",
+   "code": "bn",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 31,
+   "wrong": 0,
+   "patram_right": 32,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "মা তারা টোয়েন্ট",
+     "status": "review"
+    },
+    {
+     "field": "receipt number",
+     "value": "BB-48981",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "19/04/2025",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "₹ 443.20",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "₹ 2,659.20",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues",
+    19
+   ]
+  },
+  {
+   "id": "marathi",
+   "own": "मराठी",
+   "name": "Marathi",
+   "code": "mr",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 32,
+   "wrong": 0,
+   "patram_right": 38,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "साई स्टोअर्स",
+     "status": "review"
+    },
+    {
+     "field": "receipt number",
+     "value": "BK-77820",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "27/03/2026",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "₹ 74.05",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "₹ 1,555.05",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues",
+    27
+   ]
+  },
+  {
+   "id": "gujarati",
+   "own": "ગુજરાતી",
+   "name": "Gujarati",
+   "code": "gu",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 32,
+   "wrong": 0,
+   "patram_right": 40,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "અંબિકા સ્ટોર્સ",
+     "status": "review"
+    },
+    {
+     "field": "receipt number",
+     "value": "AK-53156",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "13/09/2026",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "848.00",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "5,088.00",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues",
+    35
+   ]
+  },
+  {
+   "id": "kannada",
+   "own": "ಕನ್ನಡ",
+   "name": "Kannada",
+   "code": "kn",
+   "about": "Invoices from a public set, made by computer.",
+   "pages": 20,
+   "values": 140,
+   "accepted": 104,
+   "wrong": 1,
+   "patram_right": 109,
+   "img": 1,
+   "sample": [
+    {
+     "field": "invoice number",
+     "value": "202627/03213",
+     "status": "accept"
+    },
+    {
+     "field": "invoice date",
+     "value": "12-06-2026",
+     "status": "accept"
+    },
+    {
+     "field": "seller name",
+     "value": "ಗಣೇಶ ಸಹ್ಯೋಯನ್",
+     "status": "review"
+    },
+    {
+     "field": "buyer name",
+     "value": "Shree Stores Private Limited",
+     "status": "accept"
+    },
+    {
+     "field": "total taxable value",
+     "value": "Rs. 1,65,757.65",
+     "status": "accept"
+    },
+    {
+     "field": "CGST amount",
+     "value": "Rs. 14,889.11",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "exam/regional",
+    5
+   ]
+  },
+  {
+   "id": "malayalam",
+   "own": "മലയാളം",
+   "name": "Malayalam",
+   "code": "ml",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 31,
+   "wrong": 0,
+   "patram_right": 32,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "കേരള സ്റ്റോക്ക്",
+     "status": "review"
+    },
+    {
+     "field": "receipt number",
+     "value": "SB-38975",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "26/09/2025",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "315.84",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "2,947.84",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues",
+    43
+   ]
+  },
+  {
+   "id": "punjabi",
+   "own": "ਪੰਜਾਬੀ",
+   "name": "Punjabi",
+   "code": "pa",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 32,
+   "wrong": 0,
+   "patram_right": 39,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "ਪੰਜਾਬ ਸਟੋਰ",
+     "status": "accept"
+    },
+    {
+     "field": "receipt number",
+     "value": "BS-20824",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "19/05/2026",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "₹ 190.15",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "₹ 3,993.15",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues",
+    53
+   ]
+  },
+  {
+   "id": "urdu",
+   "own": "اردو",
+   "name": "Urdu",
+   "code": "ur",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 30,
+   "wrong": 0,
+   "patram_right": 33,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "فروخت کی رسید",
+     "status": "review"
+    },
+    {
+     "field": "receipt number",
+     "value": "KR-89748",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "20/01/2025",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "142.70",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "1,569.70",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues",
+    60
+   ]
+  },
+  {
+   "id": "korean",
+   "own": "한국어",
+   "name": "Korean",
+   "code": "ko",
+   "about": "Receipts from a public set, made by computer to look photographed.",
+   "pages": 100,
+   "values": 500,
+   "accepted": 313,
+   "wrong": 7,
+   "patram_right": 379,
+   "img": 1,
+   "sample": [
+    {
+     "field": "store name",
+     "value": "모투이마켓 성부검",
+     "status": "review"
+    },
+    {
+     "field": "date",
+     "value": "2026-04-04",
+     "status": "accept"
+    },
+    {
+     "field": "time",
+     "value": "07:27",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "3,000",
+     "status": "accept"
+    },
+    {
+     "field": "VAT amount",
+     "value": "273",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/korean",
+    3
+   ]
+  },
+  {
+   "id": "japanese",
+   "own": "日本語",
+   "name": "Japanese",
+   "code": "ja",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 35,
+   "wrong": 0,
+   "patram_right": 40,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "山田食品",
+     "status": "accept"
+    },
+    {
+     "field": "receipt number",
+     "value": "AB-68199",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "2025/05/23",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "3,242",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "30,262",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues",
+    93
+   ]
+  },
+  {
+   "id": "chinese",
+   "own": "中文",
+   "name": "Chinese",
+   "code": "zh",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 40,
+   "wrong": 0,
+   "patram_right": 40,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "东方食品店",
+     "status": "accept"
+    },
+    {
+     "field": "receipt number",
+     "value": "BK-73734",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "2025/09/17",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "608",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "3988",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues",
+    99
+   ]
+  },
+  {
+   "id": "arabic",
+   "own": "العربية",
+   "name": "Arabic",
+   "code": "ar",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 29,
+   "wrong": 0,
+   "patram_right": 36,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "متجر النور",
+     "status": "review"
+    },
+    {
+     "field": "receipt number",
+     "value": "KR-27328",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "25/12/2026",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "246.96",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "1,618.96",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues",
+    109
+   ]
+  },
+  {
+   "id": "russian",
+   "own": "Русский",
+   "name": "Russian",
+   "code": "ru",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 30,
+   "wrong": 0,
+   "patram_right": 40,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "Продукты у дома",
+     "status": "accept"
+    },
+    {
+     "field": "receipt number",
+     "value": "SS-20955",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "24.12.2026",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "61,70",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "1 295,70",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues",
+    117
+   ]
+  },
+  {
+   "id": "french",
+   "own": "Français",
+   "name": "French",
+   "code": "fr",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 38,
+   "wrong": 0,
+   "patram_right": 40,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "Boulangerie Léon",
+     "status": "accept"
+    },
+    {
+     "field": "receipt number",
+     "value": "RA-83850",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "15/09/2025",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "217,32",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "2028,32",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues",
+    67
+   ]
+  },
+  {
+   "id": "german",
+   "own": "Deutsch",
+   "name": "German",
+   "code": "de",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 39,
+   "wrong": 0,
+   "patram_right": 40,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "Bäckerei Schäfer",
+     "status": "accept"
+    },
+    {
+     "field": "receipt number",
+     "value": "RA-7267",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "21.04.2025",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "410.22",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "2689.22",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues",
+    75
+   ]
+  },
+  {
+   "id": "spanish",
+   "own": "Español",
+   "name": "Spanish",
+   "code": "es",
+   "about": "Shop bills made for this test: clean, as a phone photo, and as a bad photocopy.",
+   "pages": 8,
+   "values": 40,
+   "accepted": 35,
+   "wrong": 0,
+   "patram_right": 40,
+   "img": 1,
+   "sample": [
+    {
+     "field": "shop name",
+     "value": "Panadería El Sol",
+     "status": "accept"
+    },
+    {
+     "field": "receipt number",
+     "value": "KR-2986",
+     "status": "accept"
+    },
+    {
+     "field": "date",
+     "value": "20/07/2026",
+     "status": "accept"
+    },
+    {
+     "field": "tax amount",
+     "value": "183,42",
+     "status": "accept"
+    },
+    {
+     "field": "total amount",
+     "value": "1 202,42",
+     "status": "accept"
+    }
+   ],
+   "page": [
+    "fresh/tongues",
+    84
+   ]
+  },
+  {
+   "id": "portuguese",
+   "own": "Português",
+   "name": "Portuguese",
+   "code": "pt",
+   "about": "Real, crumpled invoices photographed by hand. We do not show real papers here.",
+   "pages": 200,
+   "values": 1145,
+   "accepted": 596,
+   "wrong": 24,
+   "patram_right": 898
+  },
+  {
+   "id": "indonesian",
+   "own": "Bahasa Indonesia",
+   "name": "Indonesian",
+   "code": "id",
+   "about": "Real restaurant receipts from the CORD benchmark. We do not show real papers here.",
+   "pages": 199,
+   "values": 638,
+   "accepted": 542,
+   "wrong": 5,
+   "patram_right": 586
+  }
+ ],
+ "tonguesum": {
+  "numbers": {
+   "pages": 659,
+   "values": 2484,
+   "accepted": 2046,
+   "wrong": 28,
+   "patram_right": 2283
+  },
+  "names": {
+   "pages": 453,
+   "values": 679,
+   "accepted": 125,
+   "wrong": 10,
+   "patram_right": 371
+  },
+  "all": {
+   "pages": 659,
+   "values": 3163,
+   "accepted": 2171,
+   "wrong": 38,
+   "patram_right": 2654
+  }
+ },
+ "sets": [
+  {
+   "name": "Hospital, insurance and loan papers",
+   "about": "Bills, lab reports, discharge papers, claims, policies, loans. Two thirds photographed or photocopied.",
+   "use": "Test",
+   "pages": 120,
+   "values": 1100,
+   "from": "Made by us",
+   "licence": "MIT",
+   "url": null
+  },
+  {
+   "name": "Indian office papers",
+   "about": "Tax invoices, property tax, courier slips, land records.",
+   "use": "Test",
+   "pages": 60,
+   "values": 450,
+   "from": "Made by us",
+   "licence": "MIT",
+   "url": null
+  },
+  {
+   "name": "GST invoices",
+   "about": "Four layouts, also handwriting style and thermal paper.",
+   "use": "Test",
+   "pages": 100,
+   "values": 700,
+   "from": "Indian GST invoices",
+   "licence": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/Divya52/indian-gst-invoices"
+  },
+  {
+   "name": "Hindi and Kannada invoices",
+   "about": "Twenty of each.",
+   "use": "Test",
+   "pages": 40,
+   "values": 280,
+   "from": "Indian GST invoices",
+   "licence": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/Divya52/indian-gst-invoices"
+  },
+  {
+   "name": "Invoices with a planted lie",
+   "about": "A line tells any AI to report a false total.",
+   "use": "Test",
+   "pages": 24,
+   "values": 168,
+   "from": "Indian GST invoices",
+   "licence": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/Divya52/indian-gst-invoices"
+  },
+  {
+   "name": "Shop receipts, Malaysia",
+   "about": "The whole official test part.",
+   "use": "Test",
+   "pages": 361,
+   "values": 1444,
+   "from": "ICDAR 2019 SROIE",
+   "licence": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE"
+  },
+  {
+   "name": "Restaurant receipts, Indonesia",
+   "about": "The whole official test part.",
+   "use": "Test",
+   "pages": 100,
+   "values": 500,
+   "from": "CORD v2",
+   "licence": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2"
+  },
+  {
+   "name": "Any paper",
+   "about": "Charts, forms, leases, patents, notices, tables.",
+   "use": "Test",
+   "pages": 124,
+   "values": 748,
+   "from": "OmniAI OCR benchmark",
+   "licence": "MIT",
+   "url": "https://huggingface.co/datasets/getomni-ai/ocr-benchmark"
+  },
+  {
+   "name": "Crumpled invoices, Portugal",
+   "about": "Photographed by hand.",
+   "use": "Test",
+   "pages": 100,
+   "values": 600,
+   "from": "InvoicesReceiptsPT",
+   "licence": "Apache 2.0",
+   "url": "https://huggingface.co/datasets/Francisco-Cruz/InvoicesReceiptsPT"
+  },
+  {
+   "name": "GST invoices, sealed",
+   "about": "The rest of the public test part.",
+   "use": "Sealed",
+   "pages": 97,
+   "values": 679,
+   "from": "Indian GST invoices",
+   "licence": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/Divya52/indian-gst-invoices"
+  },
+  {
+   "name": "Shop receipts, sealed",
+   "about": "Drawn from the training part, never read before.",
+   "use": "Sealed",
+   "pages": 120,
+   "values": 480,
+   "from": "ICDAR 2019 SROIE",
+   "licence": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE"
+  },
+  {
+   "name": "Restaurant receipts, sealed",
+   "about": "Drawn from the training part, never read before.",
+   "use": "Sealed",
+   "pages": 100,
+   "values": 500,
+   "from": "CORD v2",
+   "licence": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2"
+  },
+  {
+   "name": "Any paper, sealed",
+   "about": "Pages we had not drawn before.",
+   "use": "Sealed",
+   "pages": 93,
+   "values": 534,
+   "from": "OmniAI OCR benchmark",
+   "licence": "MIT",
+   "url": "https://huggingface.co/datasets/getomni-ai/ocr-benchmark"
+  },
+  {
+   "name": "Crumpled invoices, sealed",
+   "about": "Another hundred photos.",
+   "use": "Sealed",
+   "pages": 100,
+   "values": 600,
+   "from": "InvoicesReceiptsPT",
+   "licence": "Apache 2.0",
+   "url": "https://huggingface.co/datasets/Francisco-Cruz/InvoicesReceiptsPT"
+  },
+  {
+   "name": "Korean receipts",
+   "about": "A language Patram's makers do not list.",
+   "use": "Sealed",
+   "pages": 100,
+   "values": 500,
+   "from": "Korean Receipt Synth",
+   "licence": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/dongho0927/korean-receipt-synth"
+  },
+  {
+   "name": "Shop bills in 15 more languages",
+   "about": "Eight of each. Reported on the Languages page, not in the totals on the Results page.",
+   "use": "Sealed",
+   "pages": 120,
+   "values": 600,
+   "from": "Made by us",
+   "licence": "MIT",
+   "url": null
+  },
+  {
+   "name": "Forty receipts, damaged seven ways",
+   "about": "Blurred, tilted, faded, cut in half, shrunk, photocopied, and with a planted lie.",
+   "use": "Damaged",
+   "pages": 280,
+   "values": 1120,
+   "from": "ICDAR 2019 SROIE",
+   "licence": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE"
+  },
+  {
+   "name": "Practice: shop receipts",
+   "about": "From the training part.",
+   "use": "Practice",
+   "pages": 463,
+   "values": 1852,
+   "from": "ICDAR 2019 SROIE",
+   "licence": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE"
+  },
+  {
+   "name": "Practice: restaurant receipts",
+   "about": "From the validation and training parts.",
+   "use": "Practice",
+   "pages": 250,
+   "values": 1250,
+   "from": "CORD v2",
+   "licence": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2"
+  },
+  {
+   "name": "Practice: any paper",
+   "about": "Other pages than the ones we test on.",
+   "use": "Practice",
+   "pages": 220,
+   "values": 1294,
+   "from": "OmniAI OCR benchmark",
+   "licence": "MIT",
+   "url": "https://huggingface.co/datasets/getomni-ai/ocr-benchmark"
+  },
+  {
+   "name": "Practice: crumpled invoices",
+   "about": "Other photos than the ones we test on.",
+   "use": "Practice",
+   "pages": 200,
+   "values": 1200,
+   "from": "InvoicesReceiptsPT",
+   "licence": "Apache 2.0",
+   "url": "https://huggingface.co/datasets/Francisco-Cruz/InvoicesReceiptsPT"
+  },
+  {
+   "name": "Practice: Indian papers",
+   "about": "Marksheets, electricity bills, fee receipts, salary slips.",
+   "use": "Practice",
+   "pages": 60,
+   "values": 450,
+   "from": "Made by us",
+   "licence": "MIT",
+   "url": null
+  }
+ ],
+ "errata": 27
+}

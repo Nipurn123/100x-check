@@ -1,0 +1,11 @@
+<section class="lead"><h1>Every number can be repeated with one command.</h1><p id="cost"></p><div class="acts"><a class="btn" id="repo" href="{repo}">Get the code</a><a class="link" href="{r}report.pdf">Read the 2-page report</a></div></section>
+<section id="run"><div class="cols">
+  <div><h2>Check our numbers</h2><p>No special computer. About 15 seconds.</p><pre><code>pip install numpy pillow rapidfuzz requests
+python reproduce.py</code></pre></div>
+  <div><h2>Run it on your papers</h2><p>You need one NVIDIA graphics card with 24 GB or more.</p><pre><code>pip install -r requirements.txt
+bash scripts/serve.sh
+python app.py</code></pre></div></div>
+  <div class="paper2"><a class="sheet" href="{r}report.pdf" aria-label="Open the 2-page report"><img src="{r}img/report.webp" loading="lazy" alt="First page of the report"></a>
+  <div><h2>What is inside</h2><ul class="plain"><li>The tool and its screen</li><li>Every answer the AI gave, saved</li><li>The questions and right answers for all test pages</li><li>The scripts that made our test papers</li><li>The locked limits, with fingerprints and the time they were locked</li></ul>
+  <p class="more">Free to use under the MIT licence. Built on Patram 1.5 by BharatGen, UVDoc for flattening pages, and a small direction model from PaddleOCR. Test pages from SROIE, CORD, OmniAI and others, each under its own licence.</p></div></div>
+</section>

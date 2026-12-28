@@ -1,0 +1,6002 @@
+[
+{
+"id": 0,
+"img": "data/hidden/synthetic_syn_0_00000.png",
+"look": "25a49e0e0a752f1f7c60f684255be099",
+"type": "classic",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "3961",
+"invoice_date": "2026-01-27",
+"seller": "Bharat Traders Pvt Ltd",
+"buyer": "Ganga Marketing",
+"taxable_value": 143264.24,
+"igst": 25585.51,
+"grand_total": 168850.0
+}
+},
+{
+"id": 1,
+"img": "data/sets/exam_gst/001.png",
+"look": "290a3aba503f2d312f9020d01c6de8df",
+"type": "minimal",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "733",
+"invoice_date": "2025-04-05",
+"seller": "Shree Solutions",
+"buyer": "Sri Marketing Private Limited",
+"taxable_value": 175630.0,
+"igst": 44707.2,
+"grand_total": 220337.0
+}
+},
+{
+"id": 2,
+"img": "data/hidden/synthetic_syn_0_00013.jpg",
+"look": "1e006881c5cbbabaa30a6a3d782a5c30",
+"type": "minimal",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "INV/25-26/0692",
+"invoice_date": "2026-01-26",
+"seller": "Bharat Industries",
+"buyer": "Vinayaka Enterprises",
+"taxable_value": 75641.75,
+"igst": 9870.71,
+"grand_total": 85512.0
+}
+},
+{
+"id": 3,
+"img": "data/hidden/synthetic_syn_0_00024.jpg",
+"look": "46308e39764792aab4fb073e9d59002e",
+"type": "minimal",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "GST-3004",
+"invoice_date": "2026-08-18",
+"seller": "Sahyadri Agencies",
+"buyer": "Sahyadri Agencies",
+"taxable_value": 74356.7,
+"cgst": 1858.92,
+"grand_total": 78075.0
+}
+},
+{
+"id": 4,
+"img": "data/sets/exam_gst/004.png",
+"look": "3f10e5636881b85ada0f44dbf8b4bce0",
+"type": "handwritten",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "TI-4317",
+"invoice_date": "2026-02-03",
+"seller": "Shree Corporation LLP",
+"buyer": "Annapurna Agencies",
+"taxable_value": 17785.44,
+"cgst": 1322.62,
+"grand_total": 20431.0
+}
+},
+{
+"id": 5,
+"img": "data/sets/exam_gst/005.png",
+"look": "e0b71077299c4948bd378800e6680cb3",
+"type": "classic",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "INV/25-26/1680",
+"invoice_date": "2026-03-12",
+"seller": "Krishna Industries LLP",
+"buyer": "Annapurna Marketing",
+"taxable_value": 29151.0,
+"cgst": 2623.59,
+"grand_total": 34398.0
+}
+},
+{
+"id": 6,
+"img": "data/sets/exam_gst/006.png",
+"look": "3c75e685bda69017b742a5b941792e64",
+"type": "classic",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "INV/26-27/4515",
+"invoice_date": "2026-07-15",
+"seller": "Kaveri Agencies",
+"buyer": "Navkar Enterprises Private Limited",
+"taxable_value": 39930.05,
+"cgst": 1241.99,
+"grand_total": 42414.0
+}
+},
+{
+"id": 7,
+"img": "data/sets/exam_gst/007.png",
+"look": "e2860531a37407ff54dd46e3eb8ef3ed",
+"type": "handwritten",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "TI-2408",
+"invoice_date": "2026-05-17",
+"seller": "Vinayaka Distributors Private Limited",
+"buyer": "Sri Enterprises",
+"taxable_value": 90250.0,
+"igst": 16245.0,
+"grand_total": 106495.0
+}
+},
+{
+"id": 8,
+"img": "data/hidden/synthetic_syn_0_00164.png",
+"look": "6a7f89343f369d5d9747ebac82ecf6a3",
+"type": "handwritten",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "INV/26-27/1366",
+"invoice_date": "2026-09-05",
+"seller": "Kaveri Marketing",
+"buyer": "Annapurna Solutions",
+"taxable_value": 59942.09,
+"cgst": 5394.79,
+"grand_total": 70732.0
+}
+},
+{
+"id": 9,
+"img": "data/hidden/synthetic_syn_0_00187.png",
+"look": "98fd4f2d700888ecb9061addb67d7559",
+"type": "minimal",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "243",
+"invoice_date": "2026-06-24",
+"seller": "Om Stores",
+"buyer": "Om Marketing",
+"taxable_value": 89971.0,
+"cgst": 4790.78,
+"grand_total": 99553.0
+}
+},
+{
+"id": 10,
+"img": "data/sets/exam_gst/010.png",
+"look": "af2da6505b6aef267131b6667bf7a3c7",
+"type": "handwritten",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "GST-122",
+"invoice_date": "2026-03-17",
+"seller": "Ganesh & Sons",
+"buyer": "Sri Marketing",
+"taxable_value": 101237.0,
+"cgst": 9111.33,
+"grand_total": 119460.0
+}
+},
+{
+"id": 11,
+"img": "data/sets/exam_gst/011.png",
+"look": "18751a920d066c6445d74370c566fe57",
+"type": "handwritten",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202627/01004",
+"invoice_date": "2026-05-27",
+"seller": "Annapurna Solutions",
+"buyer": "Sai Suppliers LLP",
+"taxable_value": 332616.2,
+"igst": 26720.92,
+"grand_total": 359337.0
+}
+},
+{
+"id": 12,
+"img": "data/hidden/synthetic_syn_0_00311.jpg",
+"look": "0bb6947b4d9dc30fa1f6f6a555f0b55a",
+"type": "minimal",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "INV/25-26/4858",
+"invoice_date": "2025-06-20",
+"seller": "Ganga Traders",
+"buyer": "Krishna Corporation",
+"taxable_value": 71459.47,
+"cgst": 6431.35,
+"grand_total": 84322.0
+}
+},
+{
+"id": 13,
+"img": "data/sets/exam_gst/013.png",
+"look": "66118f17821dde4d869d4760ab44bc2b",
+"type": "classic",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "2882",
+"invoice_date": "2026-02-19",
+"seller": "Balaji Enterprises",
+"buyer": "Annapurna Industries",
+"taxable_value": 71081.2,
+"igst": 8268.77,
+"grand_total": 79350.0
+}
+},
+{
+"id": 14,
+"img": "data/sets/exam_gst/014.png",
+"look": "85e89baff5be44a83aeebd701db8acf9",
+"type": "thermal",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "ST-4070",
+"invoice_date": "2026-02-02",
+"seller": "Shree Solutions",
+"buyer": "Krishna Solutions",
+"taxable_value": 8475.0,
+"igst": 815.7,
+"grand_total": 9291.0
+}
+},
+{
+"id": 15,
+"img": "data/hidden/synthetic_syn_0_00351.jpg",
+"look": "728d18a7fead5f9da9c2fe02cd894c39",
+"type": "classic",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "2360",
+"invoice_date": "2026-02-10",
+"seller": "Navkar Distributors",
+"buyer": "Shree Suppliers",
+"taxable_value": 159601.0,
+"cgst": 14364.09,
+"grand_total": 188329.0
+}
+},
+{
+"id": 16,
+"img": "data/sets/exam_gst/016.png",
+"look": "760075d6e9b98f540cca664be646e61f",
+"type": "thermal",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202526/01469",
+"invoice_date": "2025-07-07",
+"seller": "Balaji & Sons Pvt Ltd",
+"buyer": "Sri Stores Private Limited",
+"taxable_value": 69679.35,
+"cgst": 6045.17,
+"grand_total": 81770.0
+}
+},
+{
+"id": 17,
+"img": "data/hidden/synthetic_syn_0_00407.jpg",
+"look": "cf87cbdddce08c6b6b3038b8bec5dbd0",
+"type": "minimal",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "ST-4719",
+"invoice_date": "2026-07-30",
+"seller": "Krishna Solutions",
+"buyer": "Balaji Traders",
+"taxable_value": 28879.76,
+"cgst": 2504.43,
+"grand_total": 33889.0
+}
+},
+{
+"id": 18,
+"img": "data/sets/exam_gst/018.png",
+"look": "9921006f2b1f1007cf2d6753709b14bd",
+"type": "classic",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "4303",
+"invoice_date": "2026-01-02",
+"seller": "Krishna Traders LLP",
+"buyer": "Ganga Industries Private Limited",
+"taxable_value": 239917.3,
+"cgst": 7826.03,
+"grand_total": 255569.0
+}
+},
+{
+"id": 19,
+"img": "data/sets/exam_gst/019.png",
+"look": "48704afd34dcce3c69e508757bf72554",
+"type": "minimal",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "INV/25-26/1276",
+"invoice_date": "2025-08-01",
+"seller": "Om Corporation",
+"buyer": "Vinayaka Enterprises Pvt Ltd",
+"taxable_value": 106832.92,
+"cgst": 9636.41,
+"grand_total": 126106.0
+}
+},
+{
+"id": 20,
+"img": "data/sets/exam_gst/020.png",
+"look": "03b7b2fca20d1d4cb5eff26f2ab11515",
+"type": "classic",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "TI-3337",
+"invoice_date": "2026-09-12",
+"seller": "Kaveri Industries Pvt Ltd",
+"buyer": "Balaji Marketing LLP",
+"taxable_value": 19706.0,
+"cgst": 1624.5,
+"grand_total": 22955.0
+}
+},
+{
+"id": 21,
+"img": "data/hidden/synthetic_syn_0_00465.png",
+"look": "a2e12b66bf29d18e0d2f4c1d495ef96a",
+"type": "thermal",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202526/02911",
+"invoice_date": "2025-09-25",
+"seller": "Ganesh Traders Private Limited",
+"buyer": "Annapurna Industries",
+"taxable_value": 48815.72,
+"cgst": 2477.55,
+"grand_total": 53771.0
+}
+},
+{
+"id": 22,
+"img": "data/sets/exam_gst/022.png",
+"look": "370a7f3bbf54fc808c5cab87ece3d6fa",
+"type": "minimal",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "GST-4795",
+"invoice_date": "2026-06-24",
+"seller": "Sri Agencies",
+"buyer": "Ganga Agencies",
+"taxable_value": 38028.48,
+"cgst": 3422.56,
+"grand_total": 44874.0
+}
+},
+{
+"id": 23,
+"img": "data/hidden/synthetic_syn_0_00537.png",
+"look": "885d48895ce18902999155708cbee741",
+"type": "handwritten",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "1737",
+"invoice_date": "2026-05-10",
+"seller": "Sri Suppliers",
+"buyer": "Sahyadri Marketing",
+"taxable_value": 143349.76,
+"igst": 25293.75,
+"grand_total": 168644.0
+}
+},
+{
+"id": 24,
+"img": "data/hidden/synthetic_syn_0_00540.jpg",
+"look": "f240a8c7956746a0c475f2c8a937d170",
+"type": "minimal",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "1304",
+"invoice_date": "2026-04-24",
+"seller": "Sahyadri Suppliers Private Limited",
+"buyer": "Annapurna Traders",
+"taxable_value": 29221.12,
+"cgst": 1848.27,
+"grand_total": 32918.0
+}
+},
+{
+"id": 25,
+"img": "data/sets/exam_gst/025.png",
+"look": "695bbdfd5dc2e82a9788401651f012a5",
+"type": "handwritten",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202627/04000",
+"invoice_date": "2026-09-12",
+"seller": "Om Traders LLP",
+"buyer": "Shree Industries",
+"taxable_value": 38430.15,
+"cgst": 3458.71,
+"grand_total": 45348.0
+}
+},
+{
+"id": 26,
+"img": "data/sets/exam_gst/026.png",
+"look": "3af5fb761a8bcd052c27a6e1e87f2e97",
+"type": "handwritten",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "GST-617",
+"invoice_date": "2025-08-17",
+"seller": "Krishna Solutions",
+"buyer": "Sahyadri Industries",
+"taxable_value": 17207.01,
+"igst": 1473.95,
+"grand_total": 18681.0
+}
+},
+{
+"id": 27,
+"img": "data/sets/exam_gst/027.png",
+"look": "6abad8a0f3799102047d31adc7fb303b",
+"type": "classic",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "INV/25-26/3191",
+"invoice_date": "2025-09-01",
+"seller": "Sahyadri Agencies",
+"buyer": "Shree Traders LLP",
+"taxable_value": 9721.01,
+"cgst": 874.89,
+"grand_total": 11471.0
+}
+},
+{
+"id": 28,
+"img": "data/sets/exam_gst/028.png",
+"look": "60575748e72ba7c2d0ba536d92b68712",
+"type": "minimal",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "TI-3122",
+"invoice_date": "2026-01-09",
+"seller": "Ganga Enterprises",
+"buyer": "Sai Agencies",
+"taxable_value": 226769.16,
+"cgst": 18372.05,
+"grand_total": 263513.0
+}
+},
+{
+"id": 29,
+"img": "data/sets/exam_gst/029.png",
+"look": "ba549b7e1c94931efb88816d21216348",
+"type": "classic",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "GST-153",
+"invoice_date": "2025-06-12",
+"seller": "Lakshmi Agencies",
+"buyer": "Navkar Enterprises",
+"taxable_value": 233641.42,
+"cgst": 24856.25,
+"grand_total": 283354.0
+}
+},
+{
+"id": 30,
+"img": "data/hidden/synthetic_syn_0_00690.png",
+"look": "fcbbea27c4bb5cad806b542147afad2b",
+"type": "classic",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "INV/26-27/4305",
+"invoice_date": "2026-08-23",
+"seller": "Ganesh Corporation",
+"buyer": "Shree Stores",
+"taxable_value": 12764.85,
+"cgst": 399.47,
+"grand_total": 13564.0
+}
+},
+{
+"id": 31,
+"img": "data/sets/exam_gst/031.png",
+"look": "55fd9346deb55e81c1b9f69aff3e37ec",
+"type": "minimal",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "ST-3634",
+"invoice_date": "2025-08-12",
+"seller": "Ganesh & Sons",
+"buyer": "Sai Marketing",
+"taxable_value": 29650.0,
+"igst": 5335.14,
+"grand_total": 34985.0
+}
+},
+{
+"id": 32,
+"img": "data/hidden/synthetic_syn_0_00774.jpg",
+"look": "073573b4931ebc4113c53bf3ded22e35",
+"type": "minimal",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "ST-56",
+"invoice_date": "2025-06-05",
+"seller": "Annapurna Industries",
+"buyer": "Krishna Enterprises",
+"taxable_value": 7665.0,
+"cgst": 1065.85,
+"grand_total": 9797.0
+}
+},
+{
+"id": 33,
+"img": "data/hidden/synthetic_syn_0_00777.png",
+"look": "0c7714d2504affe2e587ce7102fa0357",
+"type": "classic",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "INV/26-27/1122",
+"invoice_date": "2026-04-02",
+"seller": "Sahyadri Suppliers",
+"buyer": "Navkar Stores",
+"taxable_value": 90668.0,
+"cgst": 8160.12,
+"grand_total": 106988.0
+}
+},
+{
+"id": 34,
+"img": "data/hidden/synthetic_syn_0_00782.png",
+"look": "49501fdcc8db592fd1b66e23713cc931",
+"type": "minimal",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202526/03809",
+"invoice_date": "2025-10-31",
+"seller": "Krishna Industries",
+"buyer": "Bharat Traders",
+"taxable_value": 43654.0,
+"cgst": 3928.86,
+"grand_total": 51512.0
+}
+},
+{
+"id": 35,
+"img": "data/hidden/synthetic_syn_0_00812.png",
+"look": "7d0ba3bcf19c1f2b45feb236ac1ef31c",
+"type": "minimal",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "2339",
+"invoice_date": "2025-06-22",
+"seller": "Lakshmi & Sons",
+"buyer": "Kaveri Distributors",
+"taxable_value": 54176.26,
+"igst": 9439.07,
+"grand_total": 63615.0
+}
+},
+{
+"id": 36,
+"img": "data/sets/exam_gst/036.png",
+"look": "bdec478505026be18978a69949891942",
+"type": "minimal",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "1897",
+"invoice_date": "2025-09-07",
+"seller": "Ganga & Sons",
+"buyer": "Ganga Suppliers Pvt Ltd",
+"taxable_value": 287678.25,
+"cgst": 25863.8,
+"grand_total": 339406.0
+}
+},
+{
+"id": 37,
+"img": "data/hidden/synthetic_syn_0_00827.png",
+"look": "62c738db0fa9214a90d9f5f007ecf746",
+"type": "handwritten",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "265",
+"invoice_date": "2026-02-23",
+"seller": "Ganesh Corporation",
+"buyer": "Vinayaka Suppliers",
+"taxable_value": 79598.4,
+"cgst": 7163.86,
+"grand_total": 93926.0
+}
+},
+{
+"id": 38,
+"img": "data/sets/exam_gst/038.png",
+"look": "04b21ce14c7c59dda5bb0d443b23fd69",
+"type": "minimal",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "GST-185",
+"invoice_date": "2026-08-01",
+"seller": "Ganga Distributors",
+"buyer": "Navkar Agencies",
+"taxable_value": 45340.0,
+"cgst": 4035.1,
+"grand_total": 53410.0
+}
+},
+{
+"id": 39,
+"img": "data/sets/exam_gst/039.png",
+"look": "f1b41eafbbd03b8c8734ec9d704e161f",
+"type": "minimal",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "TI-3195",
+"invoice_date": "2025-06-09",
+"seller": "Ganesh Corporation",
+"buyer": "Vinayaka Agencies",
+"taxable_value": 56524.0,
+"cgst": 5064.75,
+"grand_total": 66654.0
+}
+},
+{
+"id": 40,
+"img": "data/sets/exam_gst/040.png",
+"look": "26328fd959b41f28c7ac351376a69270",
+"type": "minimal",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202526/02805",
+"invoice_date": "2025-07-24",
+"seller": "Annapurna Enterprises",
+"buyer": "Kaveri & Sons Pvt Ltd",
+"taxable_value": 21518.17,
+"cgst": 832.14,
+"grand_total": 23182.0
+}
+},
+{
+"id": 41,
+"img": "data/sets/exam_gst/041.png",
+"look": "9c1090fe03b17b64ff2d52c361b1e0a2",
+"type": "classic",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "INV/26-27/4902",
+"invoice_date": "2026-06-15",
+"seller": "Navkar Stores Pvt Ltd",
+"buyer": "Sri Industries",
+"taxable_value": 33950.0,
+"igst": 6111.0,
+"grand_total": 40061.0
+}
+},
+{
+"id": 42,
+"img": "data/sets/exam_gst/042.png",
+"look": "5ce40a0b84c2d61de6d0f2aef6403d14",
+"type": "classic",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "2092",
+"invoice_date": "2025-06-17",
+"seller": "Sai Industries",
+"buyer": "Bharat Industries LLP",
+"taxable_value": 152953.0,
+"igst": 20039.46,
+"grand_total": 172992.0
+}
+},
+{
+"id": 43,
+"img": "data/hidden/synthetic_syn_0_00893.jpg",
+"look": "707f05ddfebbf5c0c6e049d61ef5d1fa",
+"type": "classic",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "GST-4033",
+"invoice_date": "2026-03-09",
+"seller": "Ganga Solutions",
+"buyer": "Kaveri Corporation",
+"taxable_value": 92607.88,
+"cgst": 7314.4,
+"grand_total": 107237.0
+}
+},
+{
+"id": 44,
+"img": "data/sets/exam_gst/044.png",
+"look": "5fc16dcad1fe6a078dc28a868c70f9a3",
+"type": "minimal",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "TI-1957",
+"invoice_date": "2025-06-27",
+"seller": "Vinayaka & Sons",
+"buyer": "Vinayaka Marketing LLP",
+"taxable_value": 79344.55,
+"cgst": 7141.01,
+"grand_total": 93627.0
+}
+},
+{
+"id": 45,
+"img": "data/sets/exam_gst/045.png",
+"look": "f9ab2b6395fab755733c74940eb4cd8a",
+"type": "minimal",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "3448",
+"invoice_date": "2026-05-14",
+"seller": "Sai Enterprises Private Limited",
+"buyer": "Ganesh Traders LLP",
+"taxable_value": 103272.49,
+"cgst": 5980.54,
+"grand_total": 115234.0
+}
+},
+{
+"id": 46,
+"img": "data/hidden/synthetic_syn_0_01032.jpg",
+"look": "a2d8045b62f2713b5a0ee7ac2bc90174",
+"type": "thermal",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "INV/26-27/4750",
+"invoice_date": "2026-07-13",
+"seller": "Om Suppliers",
+"buyer": "Ganga Suppliers",
+"taxable_value": 18122.0,
+"cgst": 1630.98,
+"grand_total": 21384.0
+}
+},
+{
+"id": 47,
+"img": "data/hidden/synthetic_syn_0_01046.png",
+"look": "833e697fc920e923854aa09277306269",
+"type": "minimal",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202526/02748",
+"invoice_date": "2025-05-13",
+"seller": "Sai Traders",
+"buyer": "Sahyadri Corporation",
+"taxable_value": 79625.11,
+"igst": 9587.0,
+"grand_total": 89212.0
+}
+},
+{
+"id": 48,
+"img": "data/hidden/synthetic_syn_0_01087.png",
+"look": "2dd71aa9c13825d152baedb0137093d8",
+"type": "minimal",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202526/00250",
+"invoice_date": "2025-08-14",
+"seller": "Kaveri Suppliers",
+"buyer": "Lakshmi Traders",
+"taxable_value": 73837.68,
+"cgst": 6427.89,
+"grand_total": 86693.0
+}
+},
+{
+"id": 49,
+"img": "data/sets/exam_gst/049.png",
+"look": "cb602237b841a44a39398d0687428fde",
+"type": "classic",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202627/02978",
+"invoice_date": "2026-05-22",
+"seller": "Sahyadri Distributors",
+"buyer": "Om Industries",
+"taxable_value": 9170.4,
+"cgst": 825.34,
+"grand_total": 10821.0
+}
+},
+{
+"id": 50,
+"img": "data/hidden/synthetic_syn_0_01128.jpg",
+"look": "a273f0c2bf281bd81e20c920dd692747",
+"type": "minimal",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202627/01625",
+"invoice_date": "2026-08-03",
+"seller": "Ganga Traders",
+"buyer": "Lakshmi Enterprises",
+"taxable_value": 19888.5,
+"cgst": 1557.5,
+"grand_total": 23004.0
+}
+},
+{
+"id": 51,
+"img": "data/sets/exam_gst/051.png",
+"look": "eee2ed1526b0de6e0ea06449ccace76f",
+"type": "handwritten",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202526/01022",
+"invoice_date": "2025-06-22",
+"seller": "Balaji Marketing Private Limited",
+"buyer": "Vinayaka Stores",
+"taxable_value": 34347.65,
+"igst": 6182.58,
+"grand_total": 40530.0
+}
+},
+{
+"id": 52,
+"img": "data/hidden/synthetic_syn_0_01204.png",
+"look": "a0c76dd0af01742880e4a08daa86bf8f",
+"type": "classic",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "ST-1475",
+"invoice_date": "2025-07-07",
+"seller": "Ganesh Suppliers Private Limited",
+"buyer": "Vinayaka Traders",
+"taxable_value": 105279.52,
+"igst": 17625.35,
+"grand_total": 122905.0
+}
+},
+{
+"id": 53,
+"img": "data/hidden/synthetic_syn_0_01207.png",
+"look": "e0a5df21102f3fb8e605cf5448bb22c2",
+"type": "thermal",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202627/00947",
+"invoice_date": "2026-06-19",
+"seller": "Krishna & Sons",
+"buyer": "Annapurna Corporation",
+"taxable_value": 188540.97,
+"cgst": 15836.96,
+"grand_total": 220215.0
+}
+},
+{
+"id": 54,
+"img": "data/hidden/synthetic_syn_0_01212.png",
+"look": "58e12aa0add17ef1657f66b900a92641",
+"type": "classic",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202627/02005",
+"invoice_date": "2026-09-14",
+"seller": "Annapurna Solutions LLP",
+"buyer": "Ganga Distributors",
+"taxable_value": 45280.32,
+"igst": 6673.1,
+"grand_total": 51953.0
+}
+},
+{
+"id": 55,
+"img": "data/sets/exam_gst/055.png",
+"look": "683b80065a96f6bb27a0426d2f5011ab",
+"type": "classic",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "3098",
+"invoice_date": "2025-12-09",
+"seller": "Bharat Stores",
+"buyer": "Om Enterprises",
+"taxable_value": 2265.02,
+"igst": 407.7,
+"grand_total": 2673.0
+}
+},
+{
+"id": 56,
+"img": "data/sets/exam_gst/056.png",
+"look": "e45b55f7734894962ab37e9511dabb35",
+"type": "classic",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "ST-1236",
+"invoice_date": "2025-08-30",
+"seller": "Bharat Industries Pvt Ltd",
+"buyer": "Navkar Corporation",
+"taxable_value": 33.0,
+"igst": 3.96,
+"grand_total": 37.0
+}
+},
+{
+"id": 57,
+"img": "data/sets/exam_gst/057.png",
+"look": "01db0e5f4dc90f9742845f43222694e0",
+"type": "thermal",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "GST-2526",
+"invoice_date": "2026-01-22",
+"seller": "Navkar Traders LLP",
+"buyer": "Ganesh & Sons",
+"taxable_value": 193245.81,
+"cgst": 15870.02,
+"grand_total": 224986.0
+}
+},
+{
+"id": 58,
+"img": "data/hidden/synthetic_syn_0_01336.jpg",
+"look": "f717514e27031ebacd76b99d6f16055c",
+"type": "thermal",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "3754",
+"invoice_date": "2026-02-08",
+"seller": "Navkar Agencies Private Limited",
+"buyer": "Kaveri Distributors",
+"taxable_value": 16548.6,
+"cgst": 654.64,
+"grand_total": 17858.0
+}
+},
+{
+"id": 59,
+"img": "data/sets/exam_gst/059.png",
+"look": "3ac705ad728f60398a14040c8b11dfa7",
+"type": "classic",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "1782",
+"invoice_date": "2026-09-11",
+"seller": "Bharat Industries",
+"buyer": "Vinayaka Industries",
+"taxable_value": 52323.52,
+"cgst": 3578.12,
+"grand_total": 59480.0
+}
+},
+{
+"id": 60,
+"img": "data/hidden/synthetic_syn_0_01348.jpg",
+"look": "255f863756ba811250db00ec0eccae4d",
+"type": "thermal",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "3120",
+"invoice_date": "2025-11-29",
+"seller": "Ganesh Suppliers Private Limited",
+"buyer": "Vinayaka Traders",
+"taxable_value": 8153.0,
+"cgst": 731.3,
+"grand_total": 9616.0
+}
+},
+{
+"id": 61,
+"img": "data/sets/exam_gst/061.png",
+"look": "f0c396fbaa2cb083bc4550dd89e184d5",
+"type": "minimal",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "TI-822",
+"invoice_date": "2026-01-26",
+"seller": "Bharat Distributors",
+"buyer": "Ganga Industries",
+"taxable_value": 47823.76,
+"cgst": 3760.64,
+"grand_total": 55345.0
+}
+},
+{
+"id": 62,
+"img": "data/sets/exam_gst/062.png",
+"look": "88957b68f3f954cfdb962fd07a36d41b",
+"type": "thermal",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202627/03904",
+"invoice_date": "2026-06-20",
+"seller": "Sahyadri Suppliers",
+"buyer": "Bharat Distributors LLP",
+"taxable_value": 33754.0,
+"igst": 3326.22,
+"grand_total": 37080.0
+}
+},
+{
+"id": 63,
+"img": "data/sets/exam_gst/063.png",
+"look": "31d186912f54091878f0b0f1cf5bbec0",
+"type": "classic",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "ST-4318",
+"invoice_date": "2025-04-19",
+"seller": "Kaveri Enterprises",
+"buyer": "Kaveri Marketing Private Limited",
+"taxable_value": 316356.86,
+"cgst": 17649.42,
+"grand_total": 351656.0
+}
+},
+{
+"id": 64,
+"img": "data/sets/exam_gst/064.png",
+"look": "e76c506931f54c90fd745a3e4a38bf4c",
+"type": "minimal",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "INV/25-26/4994",
+"invoice_date": "2025-04-18",
+"seller": "Kaveri Suppliers",
+"buyer": "Sai Traders Private Limited",
+"taxable_value": 141754.0,
+"cgst": 12732.36,
+"grand_total": 167219.0
+}
+},
+{
+"id": 65,
+"img": "data/hidden/synthetic_syn_0_01410.png",
+"look": "e3ab5c8334a741758bbf3d211d1e59ee",
+"type": "classic",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202526/00536",
+"invoice_date": "2025-07-09",
+"seller": "Krishna Enterprises",
+"buyer": "Lakshmi Corporation",
+"taxable_value": 399242.74,
+"cgst": 20956.17,
+"grand_total": 441155.0
+}
+},
+{
+"id": 66,
+"img": "data/sets/exam_gst/066.png",
+"look": "cdc7fe29891b8a59aa41589659eaabcb",
+"type": "minimal",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "ST-4485",
+"invoice_date": "2026-05-28",
+"seller": "Bharat Industries",
+"buyer": "Ganga Enterprises Pvt Ltd",
+"taxable_value": 183991.6,
+"cgst": 16559.24,
+"grand_total": 217110.0
+}
+},
+{
+"id": 67,
+"img": "data/hidden/synthetic_syn_0_01419.jpg",
+"look": "26727b410428661985f82c855ee5859a",
+"type": "thermal",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "ST-2972",
+"invoice_date": "2026-03-25",
+"seller": "Shree Distributors",
+"buyer": "Om Corporation",
+"taxable_value": 1167.0,
+"cgst": 29.18,
+"grand_total": 1225.0
+}
+},
+{
+"id": 68,
+"img": "data/hidden/synthetic_syn_0_01425.jpg",
+"look": "7cc2a67feb1e266f5376bea6fd5ab6d8",
+"type": "classic",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "3278",
+"invoice_date": "2025-09-27",
+"seller": "Kaveri Industries Pvt Ltd",
+"buyer": "Krishna Agencies Pvt Ltd",
+"taxable_value": 270597.88,
+"cgst": 24353.81,
+"grand_total": 319306.0
+}
+},
+{
+"id": 69,
+"img": "data/hidden/synthetic_syn_0_01464.jpg",
+"look": "93d3c18eec0d6e045e7c03ffa81ba6fd",
+"type": "minimal",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "ST-1417",
+"invoice_date": "2025-04-07",
+"seller": "Kaveri Suppliers Pvt Ltd",
+"buyer": "Sai Stores Pvt Ltd",
+"taxable_value": 49646.52,
+"igst": 8473.83,
+"grand_total": 58120.0
+}
+},
+{
+"id": 70,
+"img": "data/hidden/synthetic_syn_0_01483.png",
+"look": "2f8c37a13b22dd737efd9c70972496a5",
+"type": "thermal",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "ST-1625",
+"invoice_date": "2025-08-06",
+"seller": "Navkar Solutions Pvt Ltd",
+"buyer": "Ganga Solutions",
+"taxable_value": 50105.12,
+"cgst": 4090.09,
+"grand_total": 58285.0
+}
+},
+{
+"id": 71,
+"img": "data/sets/exam_gst/071.png",
+"look": "5f743577e07b0426dfc9b1a68befc29b",
+"type": "classic",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "TI-3581",
+"invoice_date": "2026-08-16",
+"seller": "Om Corporation",
+"buyer": "Om Distributors Private Limited",
+"taxable_value": 111825.0,
+"cgst": 4621.15,
+"grand_total": 121067.0
+}
+},
+{
+"id": 72,
+"img": "data/sets/exam_gst/072.png",
+"look": "5c04dab586ec07bdf3fd37343500bfab",
+"type": "handwritten",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202526/02085",
+"invoice_date": "2025-06-16",
+"seller": "Sri Enterprises",
+"buyer": "Shree Distributors",
+"taxable_value": 169592.56,
+"igst": 30515.5,
+"grand_total": 200108.0
+}
+},
+{
+"id": 73,
+"img": "data/hidden/synthetic_syn_0_01531.png",
+"look": "6402dd4b09240b80fbd73c9d256b8890",
+"type": "minimal",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "1916",
+"invoice_date": "2025-07-31",
+"seller": "Shree Agencies Pvt Ltd",
+"buyer": "Ganesh Distributors",
+"taxable_value": 318548.98,
+"igst": 61285.06,
+"grand_total": 379834.0
+}
+},
+{
+"id": 74,
+"img": "data/hidden/synthetic_syn_0_01581.png",
+"look": "7bc92d9da15cc43b436c29b9c975584a",
+"type": "classic",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "INV/26-27/1939",
+"invoice_date": "2026-06-13",
+"seller": "Krishna Industries",
+"buyer": "Ganesh Marketing",
+"taxable_value": 82925.06,
+"cgst": 5670.04,
+"grand_total": 94265.0
+}
+},
+{
+"id": 75,
+"img": "data/hidden/synthetic_syn_0_01585.jpg",
+"look": "ed5b5cc051a4998ce8b3d5fe5aaa5b62",
+"type": "handwritten",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "ST-178",
+"invoice_date": "2025-05-14",
+"seller": "Shree Suppliers",
+"buyer": "Shree Industries",
+"taxable_value": 135634.0,
+"igst": 24414.12,
+"grand_total": 160048.0
+}
+},
+{
+"id": 76,
+"img": "data/hidden/synthetic_syn_0_01602.jpg",
+"look": "32397a6df627e2510901a4f0fa16d77c",
+"type": "classic",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "INV/25-26/1690",
+"invoice_date": "2025-10-13",
+"seller": "Navkar Stores",
+"buyer": "Om Suppliers Private Limited",
+"taxable_value": 149084.0,
+"cgst": 13417.56,
+"grand_total": 175919.0
+}
+},
+{
+"id": 77,
+"img": "data/sets/exam_gst/077.png",
+"look": "8e62744be584ae51e4f3ecd1313788f2",
+"type": "minimal",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "144",
+"invoice_date": "2026-02-01",
+"seller": "Sahyadri Marketing LLP",
+"buyer": "Sri Agencies Pvt Ltd",
+"taxable_value": 526666.84,
+"cgst": 46057.3,
+"grand_total": 618781.0
+}
+},
+{
+"id": 78,
+"img": "data/sets/exam_gst/078.png",
+"look": "4fd811e5f5841734661e2e147f52c80e",
+"type": "minimal",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "INV/26-27/0077",
+"invoice_date": "2026-09-10",
+"seller": "Ganesh Enterprises",
+"buyer": "Sahyadri Distributors",
+"taxable_value": 53555.0,
+"cgst": 1480.58,
+"grand_total": 56516.0
+}
+},
+{
+"id": 79,
+"img": "data/hidden/synthetic_syn_0_01624.jpg",
+"look": "025350242e45a5873da3dd11c83a8121",
+"type": "classic",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202627/01829",
+"invoice_date": "2026-06-28",
+"seller": "Navkar Solutions Private Limited",
+"buyer": "Vinayaka Industries Pvt Ltd",
+"taxable_value": 264925.52,
+"cgst": 19213.46,
+"grand_total": 303352.0
+}
+},
+{
+"id": 80,
+"img": "data/sets/exam_gst/080.png",
+"look": "f51da53922a3da67d016a7c3cc205aa1",
+"type": "classic",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "GST-1458",
+"invoice_date": "2026-01-12",
+"seller": "Lakshmi Traders Private Limited",
+"buyer": "Krishna Agencies",
+"taxable_value": 192396.0,
+"cgst": 8539.1,
+"grand_total": 209474.0
+}
+},
+{
+"id": 81,
+"img": "data/sets/exam_gst/081.png",
+"look": "d505dd213ecc4fd1a9e8d7a6cde94b61",
+"type": "classic",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202526/00731",
+"invoice_date": "2025-11-03",
+"seller": "Sai Traders",
+"buyer": "Navkar Marketing Pvt Ltd",
+"taxable_value": 90107.25,
+"cgst": 7143.49,
+"grand_total": 104394.0
+}
+},
+{
+"id": 82,
+"img": "data/hidden/synthetic_syn_0_01718.jpg",
+"look": "646fc0b1c041c3aeee0bff3a4ba4e3d4",
+"type": "minimal",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "899",
+"invoice_date": "2025-05-20",
+"seller": "Bharat Industries LLP",
+"buyer": "Balaji & Sons Private Limited",
+"taxable_value": 185214.29,
+"cgst": 17125.86,
+"grand_total": 219466.0
+}
+},
+{
+"id": 83,
+"img": "data/sets/exam_gst/083.png",
+"look": "18ab32af4faa65bad8b605356d269817",
+"type": "classic",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202627/03206",
+"invoice_date": "2026-04-23",
+"seller": "Om Traders",
+"buyer": "Shree Corporation",
+"taxable_value": 116453.6,
+"cgst": 5889.02,
+"grand_total": 128232.0
+}
+},
+{
+"id": 84,
+"img": "data/hidden/synthetic_syn_0_01734.png",
+"look": "e0c359e6077d0af81281c4b8436e81ce",
+"type": "handwritten",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202627/00734",
+"invoice_date": "2026-04-19",
+"seller": "Sai Distributors",
+"buyer": "Ganesh Distributors",
+"taxable_value": 678.0,
+"cgst": 16.95,
+"grand_total": 712.0
+}
+},
+{
+"id": 85,
+"img": "data/sets/exam_gst/085.png",
+"look": "9938414103af68e5cbe84298ef76cd7e",
+"type": "thermal",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202526/01730",
+"invoice_date": "2025-12-04",
+"seller": "Kaveri Stores",
+"buyer": "Balaji Enterprises",
+"taxable_value": 51107.04,
+"igst": 8899.23,
+"grand_total": 60006.0
+}
+},
+{
+"id": 86,
+"img": "data/sets/exam_gst/086.png",
+"look": "8a96e3e5abd6a55b272bc1fb9fddb595",
+"type": "classic",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "INV/26-27/4093",
+"invoice_date": "2026-08-09",
+"seller": "Ganga Stores Private Limited",
+"buyer": "Sai Agencies",
+"taxable_value": 100270.62,
+"igst": 15630.46,
+"grand_total": 115901.0
+}
+},
+{
+"id": 87,
+"img": "data/hidden/synthetic_syn_0_01801.png",
+"look": "1e17b3067f1d8d14b69bd1620aaa10db",
+"type": "classic",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "INV/26-27/3495",
+"invoice_date": "2026-08-25",
+"seller": "Bharat & Sons",
+"buyer": "Shree Agencies LLP",
+"taxable_value": 34380.97,
+"cgst": 1847.2,
+"grand_total": 38075.0
+}
+},
+{
+"id": 88,
+"img": "data/sets/exam_gst/088.png",
+"look": "87eb769502082ca898d7c9a466eb541d",
+"type": "classic",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "GST-4035",
+"invoice_date": "2026-01-16",
+"seller": "Om Suppliers",
+"buyer": "Annapurna Corporation",
+"taxable_value": 299999.84,
+"cgst": 25879.58,
+"grand_total": 351759.0
+}
+},
+{
+"id": 89,
+"img": "data/sets/exam_gst/089.png",
+"look": "6db018863f919bfa8176f2a3e2acda3d",
+"type": "minimal",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202627/01118",
+"invoice_date": "2026-09-16",
+"seller": "Lakshmi Suppliers",
+"buyer": "Annapurna Marketing",
+"taxable_value": 100479.05,
+"cgst": 9043.11,
+"grand_total": 118565.0
+}
+},
+{
+"id": 90,
+"img": "data/sets/exam_gst/090.png",
+"look": "5fbd30c4a7f994a01a6ea3347108b7e3",
+"type": "minimal",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "INV/26-27/1452",
+"invoice_date": "2026-07-14",
+"seller": "Annapurna Corporation",
+"buyer": "Balaji Enterprises",
+"taxable_value": 1870.0,
+"igst": 93.5,
+"grand_total": 1964.0
+}
+},
+{
+"id": 91,
+"img": "data/sets/exam_gst/091.png",
+"look": "4c33a584cb2a147926f016bc8c837ff1",
+"type": "minimal",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "ST-2073",
+"invoice_date": "2026-02-10",
+"seller": "Shree Traders LLP",
+"buyer": "Annapurna Suppliers Pvt Ltd",
+"taxable_value": 133474.61,
+"igst": 12610.26,
+"grand_total": 146085.0
+}
+},
+{
+"id": 92,
+"img": "data/hidden/synthetic_syn_0_01856.jpg",
+"look": "b65aba236856bc79caf69f1b6340b5eb",
+"type": "minimal",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "INV/25-26/4064",
+"invoice_date": "2025-09-10",
+"seller": "Balaji Corporation",
+"buyer": "Shree Suppliers LLP",
+"taxable_value": 17195.14,
+"igst": 2630.78,
+"grand_total": 19826.0
+}
+},
+{
+"id": 93,
+"img": "data/hidden/synthetic_syn_0_01861.jpg",
+"look": "979feb93b4dedec9219a39f49b5e760f",
+"type": "handwritten",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "4168",
+"invoice_date": "2025-07-13",
+"seller": "Sai Corporation",
+"buyer": "Sri Enterprises",
+"taxable_value": 255.13,
+"cgst": 15.31,
+"grand_total": 286.0
+}
+},
+{
+"id": 94,
+"img": "data/hidden/synthetic_syn_0_01884.jpg",
+"look": "a787678a5e082d4eb721b796fa2a52a8",
+"type": "handwritten",
+"damage": "scan",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "INV/26-27/3712",
+"invoice_date": "2026-05-31",
+"seller": "Annapurna Traders",
+"buyer": "Vinayaka Enterprises",
+"taxable_value": 117.0,
+"igst": 13.52,
+"grand_total": 131.0
+}
+},
+{
+"id": 95,
+"img": "data/sets/exam_gst/095.png",
+"look": "e4a312ed08a074a502a469ca12933b50",
+"type": "handwritten",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "TI-1931",
+"invoice_date": "2025-04-19",
+"seller": "Sai Corporation LLP",
+"buyer": "Annapurna Corporation Private Limited",
+"taxable_value": 2454.54,
+"cgst": 220.91,
+"grand_total": 2896.0
+}
+},
+{
+"id": 96,
+"img": "data/sets/exam_gst/096.png",
+"look": "23b83c1804cd060e5e31c32a7babca7c",
+"type": "thermal",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "923",
+"invoice_date": "2026-02-23",
+"seller": "Balaji Enterprises LLP",
+"buyer": "Navkar Traders LLP",
+"taxable_value": 99588.5,
+"igst": 17925.93,
+"grand_total": 117514.0
+}
+},
+{
+"id": 97,
+"img": "data/hidden/synthetic_syn_0_01953.png",
+"look": "741064bdc47123516e4b00dae155244a",
+"type": "handwritten",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "igst",
+"label": "IGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202526/03207",
+"invoice_date": "2026-01-21",
+"seller": "Kaveri Suppliers",
+"buyer": "Ganga Corporation",
+"taxable_value": 50037.89,
+"igst": 6609.41,
+"grand_total": 56647.0
+}
+},
+{
+"id": 98,
+"img": "data/sets/exam_gst/098.png",
+"look": "efc7abd019f62e18388e04bea2d40320",
+"type": "thermal",
+"damage": "photo",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202627/00288",
+"invoice_date": "2026-05-22",
+"seller": "Krishna & Sons Pvt Ltd",
+"buyer": "Annapurna & Sons",
+"taxable_value": 30700.0,
+"cgst": 2763.0,
+"grand_total": 36226.0
+}
+},
+{
+"id": 99,
+"img": "data/hidden/synthetic_syn_0_01985.png",
+"look": "d2f2d6aa7c00647d0cc25b87d7a9b7fe",
+"type": "classic",
+"damage": "clean",
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "buyer",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "total taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"invoice_number": "202526/00932",
+"invoice_date": "2025-11-06",
+"seller": "Om & Sons",
+"buyer": "Ganga Agencies Pvt Ltd",
+"taxable_value": 62232.0,
+"cgst": 2820.44,
+"grand_total": 67873.0
+}
+}
+]

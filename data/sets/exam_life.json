@@ -1,0 +1,9022 @@
+[
+{
+"id": 0,
+"img": "data/docs/lifed_img/000.jpg",
+"look": "019f2c7c03227ea7dc9d95e1ea5feb9b",
+"type": "hospital_bill",
+"damage": "clean",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consulting_doctor",
+"label": "consulting doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patient_phone",
+"label": "patient phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "bill_number",
+"label": "bill number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_date",
+"label": "admission date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "discharge_date",
+"label": "discharge date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "advance_paid",
+"label": "advance paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "balance_due",
+"label": "balance due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient_name": "Vikram Das",
+"consulting_doctor": "Dr. Lakshmi Yadav",
+"patient_phone": "9511092667",
+"bill_number": "HB-028854",
+"admission_date": "2026-03-16",
+"discharge_date": "2026-03-26",
+"net_amount": 15840,
+"advance_paid": 1000.0,
+"balance_due": 14840
+}
+},
+{
+"id": 1,
+"img": "data/sets/exam_life/001.png",
+"look": "6d6d03f8e0d7e97ffad211d87e978202",
+"type": "hospital_bill",
+"damage": "phone photo",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consulting_doctor",
+"label": "consulting doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patient_phone",
+"label": "patient phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "bill_number",
+"label": "bill number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_date",
+"label": "admission date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "discharge_date",
+"label": "discharge date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "advance_paid",
+"label": "advance paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "balance_due",
+"label": "balance due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient_name": "Sneha Kulkarni",
+"consulting_doctor": "Dr. Farhan Yadav",
+"patient_phone": "9459723924",
+"bill_number": "HB-591020",
+"admission_date": "2026-01-16",
+"discharge_date": "2026-09-03",
+"net_amount": 25460,
+"advance_paid": 1000.0,
+"balance_due": 24460
+}
+},
+{
+"id": 2,
+"img": "data/docs/lifed_img/002.jpg",
+"look": "fc3c9fa995fc9ae042318c1f44e12117",
+"type": "hospital_bill",
+"damage": "photocopy",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consulting_doctor",
+"label": "consulting doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patient_phone",
+"label": "patient phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "bill_number",
+"label": "bill number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_date",
+"label": "admission date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "discharge_date",
+"label": "discharge date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "advance_paid",
+"label": "advance paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "balance_due",
+"label": "balance due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient_name": "Pooja Das",
+"consulting_doctor": "Dr. Tenzin Reddy",
+"patient_phone": "9286507441",
+"bill_number": "HB-505875",
+"admission_date": "2026-06-17",
+"discharge_date": "2026-11-15",
+"net_amount": 16220,
+"advance_paid": 0.0,
+"balance_due": 16220
+}
+},
+{
+"id": 3,
+"img": "data/docs/lifed_img/003.jpg",
+"look": "a84408bf71aca87d28d102865e64cf9e",
+"type": "hospital_bill",
+"damage": "clean",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consulting_doctor",
+"label": "consulting doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patient_phone",
+"label": "patient phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "bill_number",
+"label": "bill number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_date",
+"label": "admission date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "discharge_date",
+"label": "discharge date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "advance_paid",
+"label": "advance paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "balance_due",
+"label": "balance due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient_name": "Meera Patel",
+"consulting_doctor": "Dr. Lakshmi Das",
+"patient_phone": "9609568300",
+"bill_number": "HB-107375",
+"admission_date": "2026-08-14",
+"discharge_date": "2026-10-02",
+"net_amount": 12123.0,
+"advance_paid": 5000.0,
+"balance_due": 7123.0
+}
+},
+{
+"id": 4,
+"img": "data/docs/lifed_img/004.jpg",
+"look": "5356e197189bb65efdb731307e079c03",
+"type": "hospital_bill",
+"damage": "photocopy",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consulting_doctor",
+"label": "consulting doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patient_phone",
+"label": "patient phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "bill_number",
+"label": "bill number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_date",
+"label": "admission date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "discharge_date",
+"label": "discharge date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "advance_paid",
+"label": "advance paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "balance_due",
+"label": "balance due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient_name": "Rohan Singh",
+"consulting_doctor": "Dr. Arjun Das",
+"patient_phone": "6938204420",
+"bill_number": "HB-276557",
+"admission_date": "2026-01-03",
+"discharge_date": "2026-05-27",
+"net_amount": 19722.0,
+"advance_paid": 5000.0,
+"balance_due": 14722.0
+}
+},
+{
+"id": 5,
+"img": "data/sets/exam_life/005.png",
+"look": "0f5cbc72df259f14c05a450695bac867",
+"type": "hospital_bill",
+"damage": "phone photo",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consulting_doctor",
+"label": "consulting doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patient_phone",
+"label": "patient phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "bill_number",
+"label": "bill number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_date",
+"label": "admission date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "discharge_date",
+"label": "discharge date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "advance_paid",
+"label": "advance paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "balance_due",
+"label": "balance due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient_name": "Lakshmi Das",
+"consulting_doctor": "Dr. Lakshmi Singh",
+"patient_phone": "8196231065",
+"bill_number": "HB-111634",
+"admission_date": "2026-04-21",
+"discharge_date": "2026-07-13",
+"net_amount": 10720,
+"advance_paid": 5000.0,
+"balance_due": 5720
+}
+},
+{
+"id": 6,
+"img": "data/docs/lifed_img/006.jpg",
+"look": "9a0fe70166b4e8ddc158ba96deeb7889",
+"type": "hospital_bill",
+"damage": "clean",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consulting_doctor",
+"label": "consulting doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patient_phone",
+"label": "patient phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "bill_number",
+"label": "bill number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_date",
+"label": "admission date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "discharge_date",
+"label": "discharge date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "advance_paid",
+"label": "advance paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "balance_due",
+"label": "balance due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient_name": "Arjun Joshi",
+"consulting_doctor": "Dr. Divya Verma",
+"patient_phone": "9078936628",
+"bill_number": "HB-767749",
+"admission_date": "2026-07-28",
+"discharge_date": "2026-12-15",
+"net_amount": 11673.0,
+"advance_paid": 5000.0,
+"balance_due": 6673.0
+}
+},
+{
+"id": 7,
+"img": "data/sets/exam_life/007.png",
+"look": "9a0a5e08ca42a1a24b87176bbafc8d34",
+"type": "hospital_bill",
+"damage": "phone photo",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consulting_doctor",
+"label": "consulting doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patient_phone",
+"label": "patient phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "bill_number",
+"label": "bill number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_date",
+"label": "admission date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "discharge_date",
+"label": "discharge date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "advance_paid",
+"label": "advance paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "balance_due",
+"label": "balance due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient_name": "Sneha Mehta",
+"consulting_doctor": "Dr. Meera Gupta",
+"patient_phone": "8663257636",
+"bill_number": "HB-999196",
+"admission_date": "2026-09-17",
+"discharge_date": "2026-12-18",
+"net_amount": 12739.5,
+"advance_paid": 0.0,
+"balance_due": 12739.5
+}
+},
+{
+"id": 8,
+"img": "data/docs/lifed_img/008.jpg",
+"look": "30b36a4664f1933e49d7448e623d2270",
+"type": "hospital_bill",
+"damage": "photocopy",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consulting_doctor",
+"label": "consulting doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patient_phone",
+"label": "patient phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "bill_number",
+"label": "bill number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_date",
+"label": "admission date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "discharge_date",
+"label": "discharge date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "advance_paid",
+"label": "advance paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "balance_due",
+"label": "balance due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient_name": "Ishaan Verma",
+"consulting_doctor": "Dr. Lakshmi Das",
+"patient_phone": "9735627265",
+"bill_number": "HB-112442",
+"admission_date": "2026-01-01",
+"discharge_date": "2026-04-06",
+"net_amount": 21980,
+"advance_paid": 0.0,
+"balance_due": 21980
+}
+},
+{
+"id": 9,
+"img": "data/docs/lifed_img/009.jpg",
+"look": "94b71c30748fba0bd29ae83aaf362b54",
+"type": "hospital_bill",
+"damage": "clean",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consulting_doctor",
+"label": "consulting doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patient_phone",
+"label": "patient phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "bill_number",
+"label": "bill number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_date",
+"label": "admission date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "discharge_date",
+"label": "discharge date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "advance_paid",
+"label": "advance paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "balance_due",
+"label": "balance due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient_name": "Arjun Patel",
+"consulting_doctor": "Dr. Rohan Gupta",
+"patient_phone": "8345688454",
+"bill_number": "HB-988622",
+"admission_date": "2026-01-12",
+"discharge_date": "2026-12-06",
+"net_amount": 17930,
+"advance_paid": 5000.0,
+"balance_due": 12930
+}
+},
+{
+"id": 10,
+"img": "data/docs/lifed_img/010.jpg",
+"look": "b367de03b6b85bf8a835d7b505829056",
+"type": "hospital_bill",
+"damage": "photocopy",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consulting_doctor",
+"label": "consulting doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patient_phone",
+"label": "patient phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "bill_number",
+"label": "bill number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_date",
+"label": "admission date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "discharge_date",
+"label": "discharge date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "advance_paid",
+"label": "advance paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "balance_due",
+"label": "balance due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient_name": "Naveen Verma",
+"consulting_doctor": "Dr. Sneha Khan",
+"patient_phone": "7472424723",
+"bill_number": "HB-107445",
+"admission_date": "2026-05-08",
+"discharge_date": "2026-09-23",
+"net_amount": 9099.0,
+"advance_paid": 5000.0,
+"balance_due": 4099.0
+}
+},
+{
+"id": 11,
+"img": "data/sets/exam_life/011.png",
+"look": "33077dc0807b1d2e40da77d06afe3d5c",
+"type": "hospital_bill",
+"damage": "phone photo",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consulting_doctor",
+"label": "consulting doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patient_phone",
+"label": "patient phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "bill_number",
+"label": "bill number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_date",
+"label": "admission date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "discharge_date",
+"label": "discharge date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "advance_paid",
+"label": "advance paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "balance_due",
+"label": "balance due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient_name": "Meera Bose",
+"consulting_doctor": "Dr. Arjun Joshi",
+"patient_phone": "9994159204",
+"bill_number": "HB-083455",
+"admission_date": "2026-08-13",
+"discharge_date": "2026-09-15",
+"net_amount": 23260,
+"advance_paid": 5000.0,
+"balance_due": 18260
+}
+},
+{
+"id": 12,
+"img": "data/docs/lifed_img/012.jpg",
+"look": "96c876157c7c14af5068c3166d595529",
+"type": "hospital_bill",
+"damage": "clean",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consulting_doctor",
+"label": "consulting doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patient_phone",
+"label": "patient phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "bill_number",
+"label": "bill number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_date",
+"label": "admission date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "discharge_date",
+"label": "discharge date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "advance_paid",
+"label": "advance paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "balance_due",
+"label": "balance due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient_name": "Vikram Patel",
+"consulting_doctor": "Dr. Farhan Bose",
+"patient_phone": "9888643557",
+"bill_number": "HB-006135",
+"admission_date": "2026-05-18",
+"discharge_date": "2026-12-20",
+"net_amount": 13160,
+"advance_paid": 1000.0,
+"balance_due": 12160
+}
+},
+{
+"id": 13,
+"img": "data/sets/exam_life/013.png",
+"look": "a0ee825af24c8b77624d8e27e52fbb19",
+"type": "hospital_bill",
+"damage": "phone photo",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consulting_doctor",
+"label": "consulting doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patient_phone",
+"label": "patient phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "bill_number",
+"label": "bill number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_date",
+"label": "admission date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "discharge_date",
+"label": "discharge date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "advance_paid",
+"label": "advance paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "balance_due",
+"label": "balance due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient_name": "Pooja Reddy",
+"consulting_doctor": "Dr. Rohan Khan",
+"patient_phone": "9710982086",
+"bill_number": "HB-203778",
+"admission_date": "2026-05-28",
+"discharge_date": "2026-12-27",
+"net_amount": 7324.5,
+"advance_paid": 5000.0,
+"balance_due": 2324.5
+}
+},
+{
+"id": 14,
+"img": "data/docs/lifed_img/014.jpg",
+"look": "3e5ced3b2b1a54ec3760082f09392be1",
+"type": "hospital_bill",
+"damage": "clean",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consulting_doctor",
+"label": "consulting doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patient_phone",
+"label": "patient phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "bill_number",
+"label": "bill number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_date",
+"label": "admission date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "discharge_date",
+"label": "discharge date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "advance_paid",
+"label": "advance paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "balance_due",
+"label": "balance due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient_name": "Aarav Joshi",
+"consulting_doctor": "Dr. Farhan Reddy",
+"patient_phone": "6510796230",
+"bill_number": "HB-915505",
+"admission_date": "2026-08-06",
+"discharge_date": "2026-12-18",
+"net_amount": 21185.0,
+"advance_paid": 5000.0,
+"balance_due": 16185.0
+}
+},
+{
+"id": 15,
+"img": "data/docs/lifed_img/015.jpg",
+"look": "2e451adbcad1fe827469edf58cd1472c",
+"type": "hospital_bill",
+"damage": "clean",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consulting_doctor",
+"label": "consulting doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patient_phone",
+"label": "patient phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "bill_number",
+"label": "bill number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_date",
+"label": "admission date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "discharge_date",
+"label": "discharge date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "advance_paid",
+"label": "advance paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "balance_due",
+"label": "balance due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient_name": "Gurpreet Kulkarni",
+"consulting_doctor": "Dr. Ritu Bose",
+"patient_phone": "8940519723",
+"bill_number": "HB-857012",
+"admission_date": "2026-09-03",
+"discharge_date": "2026-09-12",
+"net_amount": 22710,
+"advance_paid": 1000.0,
+"balance_due": 21710
+}
+},
+{
+"id": 16,
+"img": "data/sets/exam_life/016.png",
+"look": "ccd44041f2565c9e7796dd9814b7405c",
+"type": "hospital_bill",
+"damage": "phone photo",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consulting_doctor",
+"label": "consulting doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patient_phone",
+"label": "patient phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "bill_number",
+"label": "bill number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_date",
+"label": "admission date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "discharge_date",
+"label": "discharge date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "advance_paid",
+"label": "advance paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "balance_due",
+"label": "balance due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient_name": "Pooja Nair",
+"consulting_doctor": "Dr. Gurpreet Khan",
+"patient_phone": "9302966975",
+"bill_number": "HB-969703",
+"admission_date": "2026-03-09",
+"discharge_date": "2026-06-20",
+"net_amount": 27750,
+"advance_paid": 5000.0,
+"balance_due": 22750
+}
+},
+{
+"id": 17,
+"img": "data/docs/lifed_img/017.jpg",
+"look": "40d9829e3bbc0265375fb2c4bed48a19",
+"type": "hospital_bill",
+"damage": "photocopy",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consulting_doctor",
+"label": "consulting doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patient_phone",
+"label": "patient phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "bill_number",
+"label": "bill number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_date",
+"label": "admission date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "discharge_date",
+"label": "discharge date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "advance_paid",
+"label": "advance paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "balance_due",
+"label": "balance due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient_name": "Kavya Mehta",
+"consulting_doctor": "Dr. Pooja Bose",
+"patient_phone": "8937556913",
+"bill_number": "HB-554792",
+"admission_date": "2026-03-06",
+"discharge_date": "2026-05-10",
+"net_amount": 16492.0,
+"advance_paid": 1000.0,
+"balance_due": 15492.0
+}
+},
+{
+"id": 18,
+"img": "data/docs/lifed_img/018.jpg",
+"look": "c23b450623105837a7f0c1ca5e8b6880",
+"type": "hospital_bill",
+"damage": "clean",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consulting_doctor",
+"label": "consulting doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patient_phone",
+"label": "patient phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "bill_number",
+"label": "bill number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_date",
+"label": "admission date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "discharge_date",
+"label": "discharge date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "advance_paid",
+"label": "advance paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "balance_due",
+"label": "balance due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient_name": "Aarav Patel",
+"consulting_doctor": "Dr. Ishaan Pillai",
+"patient_phone": "9784662194",
+"bill_number": "HB-548179",
+"admission_date": "2026-10-06",
+"discharge_date": "2026-10-15",
+"net_amount": 13570,
+"advance_paid": 0.0,
+"balance_due": 13570
+}
+},
+{
+"id": 19,
+"img": "data/docs/lifed_img/019.jpg",
+"look": "79b571779e806db54f56fbdcbdf30070",
+"type": "hospital_bill",
+"damage": "photocopy",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "consulting_doctor",
+"label": "consulting doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "patient_phone",
+"label": "patient phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "bill_number",
+"label": "bill number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "admission_date",
+"label": "admission date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "discharge_date",
+"label": "discharge date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "net_amount",
+"label": "net amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "advance_paid",
+"label": "advance paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "balance_due",
+"label": "balance due",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient_name": "Lakshmi Verma",
+"consulting_doctor": "Dr. Arjun Verma",
+"patient_phone": "6540452591",
+"bill_number": "HB-602794",
+"admission_date": "2026-03-21",
+"discharge_date": "2026-05-15",
+"net_amount": 13718.0,
+"advance_paid": 0.0,
+"balance_due": 13718.0
+}
+},
+{
+"id": 20,
+"img": "data/sets/exam_life/020.png",
+"look": "88a06ea675a769652e5b10a6ab1cec74",
+"type": "lab_report",
+"damage": "phone photo",
+"fields": [
+{
+"key": "patient",
+"label": "patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "age",
+"label": "age",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "referred_by",
+"label": "referred by",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sample_id",
+"label": "sample id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "collected_on_date",
+"label": "collected on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reported_on_date",
+"label": "reported on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "Total_Cholesterol_result",
+"label": "Total Cholesterol result",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "Haemoglobin_result",
+"label": "Haemoglobin result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Fasting_Glucose_result",
+"label": "Fasting Glucose result",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"patient": "Farhan Verma",
+"age": 44,
+"referred_by": "Dr. Tenzin Nair",
+"sample_id": "LAB4500587",
+"collected_on_date": "2026-01-24",
+"reported_on_date": "2026-07-22",
+"Total_Cholesterol_result": 153.0,
+"Haemoglobin_result": 8.2,
+"Fasting_Glucose_result": 205.0
+}
+},
+{
+"id": 21,
+"img": "data/docs/lifed_img/021.jpg",
+"look": "2a12efdbcf99590f18554ada08266386",
+"type": "lab_report",
+"damage": "clean",
+"fields": [
+{
+"key": "patient",
+"label": "patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "age",
+"label": "age",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "referred_by",
+"label": "referred by",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sample_id",
+"label": "sample id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "collected_on_date",
+"label": "collected on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reported_on_date",
+"label": "reported on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "Creatinine_result",
+"label": "Creatinine result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Fasting_Glucose_result",
+"label": "Fasting Glucose result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "TSH_result",
+"label": "TSH result",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"patient": "Vikram Bose",
+"age": 59,
+"referred_by": "Dr. Divya Gupta",
+"sample_id": "LAB4570062",
+"collected_on_date": "2026-01-24",
+"reported_on_date": "2026-10-20",
+"Creatinine_result": 1.48,
+"Fasting_Glucose_result": 157.0,
+"TSH_result": 1.25
+}
+},
+{
+"id": 22,
+"img": "data/sets/exam_life/022.png",
+"look": "3796b23cb59b4d8d7b8add0f4e08681f",
+"type": "lab_report",
+"damage": "phone photo",
+"fields": [
+{
+"key": "patient",
+"label": "patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "age",
+"label": "age",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "referred_by",
+"label": "referred by",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sample_id",
+"label": "sample id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "collected_on_date",
+"label": "collected on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reported_on_date",
+"label": "reported on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "TSH_result",
+"label": "TSH result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Creatinine_result",
+"label": "Creatinine result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Total_Cholesterol_result",
+"label": "Total Cholesterol result",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient": "Kavya Yadav",
+"age": 81,
+"referred_by": "Dr. Divya Das",
+"sample_id": "LAB6906518",
+"collected_on_date": "2026-02-23",
+"reported_on_date": "2026-03-16",
+"TSH_result": 7.41,
+"Creatinine_result": 0.8,
+"Total_Cholesterol_result": 232.0
+}
+},
+{
+"id": 23,
+"img": "data/docs/lifed_img/023.jpg",
+"look": "e798ffe821b463806af77e5e97b342ca",
+"type": "lab_report",
+"damage": "photocopy",
+"fields": [
+{
+"key": "patient",
+"label": "patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "age",
+"label": "age",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "referred_by",
+"label": "referred by",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sample_id",
+"label": "sample id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "collected_on_date",
+"label": "collected on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reported_on_date",
+"label": "reported on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "Creatinine_result",
+"label": "Creatinine result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Haemoglobin_result",
+"label": "Haemoglobin result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "TSH_result",
+"label": "TSH result",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"patient": "Divya Kulkarni",
+"age": 68,
+"referred_by": "Dr. Tenzin Reddy",
+"sample_id": "LAB1314088",
+"collected_on_date": "2026-04-25",
+"reported_on_date": "2026-06-17",
+"Creatinine_result": 0.63,
+"Haemoglobin_result": 13.6,
+"TSH_result": 1.23
+}
+},
+{
+"id": 24,
+"img": "data/docs/lifed_img/024.jpg",
+"look": "b728f6e933d204499adbe4b0b08dace1",
+"type": "lab_report",
+"damage": "clean",
+"fields": [
+{
+"key": "patient",
+"label": "patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "age",
+"label": "age",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "referred_by",
+"label": "referred by",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sample_id",
+"label": "sample id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "collected_on_date",
+"label": "collected on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reported_on_date",
+"label": "reported on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "TSH_result",
+"label": "TSH result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Fasting_Glucose_result",
+"label": "Fasting Glucose result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Platelet_Count_result",
+"label": "Platelet Count result",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"patient": "Arjun Gupta",
+"age": 20,
+"referred_by": "Dr. Aarav Singh",
+"sample_id": "LAB5927406",
+"collected_on_date": "2026-01-22",
+"reported_on_date": "2026-05-23",
+"TSH_result": 7.85,
+"Fasting_Glucose_result": 95.0,
+"Platelet_Count_result": 224000.0
+}
+},
+{
+"id": 25,
+"img": "data/sets/exam_life/025.png",
+"look": "b46a4a750934f9a5352bd4702ba47ab7",
+"type": "lab_report",
+"damage": "photocopy",
+"fields": [
+{
+"key": "patient",
+"label": "patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "age",
+"label": "age",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "referred_by",
+"label": "referred by",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sample_id",
+"label": "sample id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "collected_on_date",
+"label": "collected on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reported_on_date",
+"label": "reported on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "Platelet_Count_result",
+"label": "Platelet Count result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Creatinine_result",
+"label": "Creatinine result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Total_Cholesterol_result",
+"label": "Total Cholesterol result",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient": "Naveen Yadav",
+"age": 82,
+"referred_by": "Dr. Divya Iyer",
+"sample_id": "LAB5996124",
+"collected_on_date": "2026-08-04",
+"reported_on_date": "2026-08-25",
+"Platelet_Count_result": 320000.0,
+"Creatinine_result": 1.25,
+"Total_Cholesterol_result": 166.0
+}
+},
+{
+"id": 26,
+"img": "data/sets/exam_life/026.png",
+"look": "97aea3c8b16dafeba4879ec877fdd069",
+"type": "lab_report",
+"damage": "phone photo",
+"fields": [
+{
+"key": "patient",
+"label": "patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "age",
+"label": "age",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "referred_by",
+"label": "referred by",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sample_id",
+"label": "sample id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "collected_on_date",
+"label": "collected on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reported_on_date",
+"label": "reported on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "Creatinine_result",
+"label": "Creatinine result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Total_Cholesterol_result",
+"label": "Total Cholesterol result",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "Haemoglobin_result",
+"label": "Haemoglobin result",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"patient": "Aarav Singh",
+"age": 74,
+"referred_by": "Dr. Aarav Sharma",
+"sample_id": "LAB2149550",
+"collected_on_date": "2026-04-18",
+"reported_on_date": "2026-09-06",
+"Creatinine_result": 2.01,
+"Total_Cholesterol_result": 226.0,
+"Haemoglobin_result": 13.8
+}
+},
+{
+"id": 27,
+"img": "data/docs/lifed_img/027.jpg",
+"look": "c8e72f02e25b709a4d734920f1df9f38",
+"type": "lab_report",
+"damage": "clean",
+"fields": [
+{
+"key": "patient",
+"label": "patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "age",
+"label": "age",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "referred_by",
+"label": "referred by",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sample_id",
+"label": "sample id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "collected_on_date",
+"label": "collected on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reported_on_date",
+"label": "reported on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "Haemoglobin_result",
+"label": "Haemoglobin result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "TSH_result",
+"label": "TSH result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Platelet_Count_result",
+"label": "Platelet Count result",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"patient": "Meera Nair",
+"age": 32,
+"referred_by": "Dr. Sneha Singh",
+"sample_id": "LAB9341034",
+"collected_on_date": "2026-08-27",
+"reported_on_date": "2026-09-15",
+"Haemoglobin_result": 8.3,
+"TSH_result": 5.69,
+"Platelet_Count_result": 200000.0
+}
+},
+{
+"id": 28,
+"img": "data/sets/exam_life/028.png",
+"look": "f2bf7add3e9ea01515f23595fabbd6cb",
+"type": "lab_report",
+"damage": "phone photo",
+"fields": [
+{
+"key": "patient",
+"label": "patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "age",
+"label": "age",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "referred_by",
+"label": "referred by",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sample_id",
+"label": "sample id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "collected_on_date",
+"label": "collected on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reported_on_date",
+"label": "reported on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "TSH_result",
+"label": "TSH result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Platelet_Count_result",
+"label": "Platelet Count result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Creatinine_result",
+"label": "Creatinine result",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"patient": "Farhan Mehta",
+"age": 29,
+"referred_by": "Dr. Lakshmi Yadav",
+"sample_id": "LAB4201795",
+"collected_on_date": "2026-09-06",
+"reported_on_date": "2026-11-06",
+"TSH_result": 2.43,
+"Platelet_Count_result": 215000.0,
+"Creatinine_result": 0.94
+}
+},
+{
+"id": 29,
+"img": "data/docs/lifed_img/029.jpg",
+"look": "771b8eb27d06851a2d2afb1f4d21fbaa",
+"type": "lab_report",
+"damage": "photocopy",
+"fields": [
+{
+"key": "patient",
+"label": "patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "age",
+"label": "age",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "referred_by",
+"label": "referred by",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sample_id",
+"label": "sample id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "collected_on_date",
+"label": "collected on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reported_on_date",
+"label": "reported on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "Haemoglobin_result",
+"label": "Haemoglobin result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Fasting_Glucose_result",
+"label": "Fasting Glucose result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Creatinine_result",
+"label": "Creatinine result",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"patient": "Kavya Pillai",
+"age": 57,
+"referred_by": "Dr. Farhan Yadav",
+"sample_id": "LAB6085842",
+"collected_on_date": "2026-08-08",
+"reported_on_date": "2026-10-03",
+"Haemoglobin_result": 16.9,
+"Fasting_Glucose_result": 152.0,
+"Creatinine_result": 0.92
+}
+},
+{
+"id": 30,
+"img": "data/docs/lifed_img/030.jpg",
+"look": "38e9c37a821883f594e0ad73615c022d",
+"type": "lab_report",
+"damage": "clean",
+"fields": [
+{
+"key": "patient",
+"label": "patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "age",
+"label": "age",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "referred_by",
+"label": "referred by",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sample_id",
+"label": "sample id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "collected_on_date",
+"label": "collected on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reported_on_date",
+"label": "reported on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "Fasting_Glucose_result",
+"label": "Fasting Glucose result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Creatinine_result",
+"label": "Creatinine result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Haemoglobin_result",
+"label": "Haemoglobin result",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"patient": "Ritu Gupta",
+"age": 60,
+"referred_by": "Dr. Pooja Sharma",
+"sample_id": "LAB8859960",
+"collected_on_date": "2026-04-16",
+"reported_on_date": "2026-09-19",
+"Fasting_Glucose_result": 92.0,
+"Creatinine_result": 0.9,
+"Haemoglobin_result": 8.3
+}
+},
+{
+"id": 31,
+"img": "data/sets/exam_life/031.png",
+"look": "919c0b5a340a535fdf0f70b7a3f02c0d",
+"type": "lab_report",
+"damage": "phone photo",
+"fields": [
+{
+"key": "patient",
+"label": "patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "age",
+"label": "age",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "referred_by",
+"label": "referred by",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sample_id",
+"label": "sample id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "collected_on_date",
+"label": "collected on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reported_on_date",
+"label": "reported on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "Platelet_Count_result",
+"label": "Platelet Count result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Haemoglobin_result",
+"label": "Haemoglobin result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Total_Cholesterol_result",
+"label": "Total Cholesterol result",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient": "Ritu Iyer",
+"age": 71,
+"referred_by": "Dr. Lakshmi Yadav",
+"sample_id": "LAB7973300",
+"collected_on_date": "2026-02-17",
+"reported_on_date": "2026-03-13",
+"Platelet_Count_result": 325000.0,
+"Haemoglobin_result": 12.3,
+"Total_Cholesterol_result": 252.0
+}
+},
+{
+"id": 32,
+"img": "data/docs/lifed_img/032.jpg",
+"look": "cf8a925d3f48c486fba6d228570ba0f3",
+"type": "lab_report",
+"damage": "photocopy",
+"fields": [
+{
+"key": "patient",
+"label": "patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "age",
+"label": "age",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "referred_by",
+"label": "referred by",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sample_id",
+"label": "sample id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "collected_on_date",
+"label": "collected on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reported_on_date",
+"label": "reported on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "TSH_result",
+"label": "TSH result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Total_Cholesterol_result",
+"label": "Total Cholesterol result",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "Platelet_Count_result",
+"label": "Platelet Count result",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"patient": "Tenzin Khan",
+"age": 22,
+"referred_by": "Dr. Meera Patel",
+"sample_id": "LAB8137234",
+"collected_on_date": "2026-06-03",
+"reported_on_date": "2026-10-16",
+"TSH_result": 4.65,
+"Total_Cholesterol_result": 231.0,
+"Platelet_Count_result": 387000.0
+}
+},
+{
+"id": 33,
+"img": "data/docs/lifed_img/033.jpg",
+"look": "1df185ba77502a8077fae6239a3ac78b",
+"type": "lab_report",
+"damage": "clean",
+"fields": [
+{
+"key": "patient",
+"label": "patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "age",
+"label": "age",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "referred_by",
+"label": "referred by",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sample_id",
+"label": "sample id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "collected_on_date",
+"label": "collected on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reported_on_date",
+"label": "reported on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "Creatinine_result",
+"label": "Creatinine result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Fasting_Glucose_result",
+"label": "Fasting Glucose result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Total_Cholesterol_result",
+"label": "Total Cholesterol result",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient": "Sneha Mehta",
+"age": 50,
+"referred_by": "Dr. Lakshmi Sharma",
+"sample_id": "LAB1416588",
+"collected_on_date": "2026-01-05",
+"reported_on_date": "2026-10-15",
+"Creatinine_result": 0.95,
+"Fasting_Glucose_result": 105.0,
+"Total_Cholesterol_result": 213.0
+}
+},
+{
+"id": 34,
+"img": "data/docs/lifed_img/034.jpg",
+"look": "40851039d87ca1ddf31b98e844e1f966",
+"type": "lab_report",
+"damage": "photocopy",
+"fields": [
+{
+"key": "patient",
+"label": "patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "age",
+"label": "age",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "referred_by",
+"label": "referred by",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sample_id",
+"label": "sample id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "collected_on_date",
+"label": "collected on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reported_on_date",
+"label": "reported on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "Total_Cholesterol_result",
+"label": "Total Cholesterol result",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "Fasting_Glucose_result",
+"label": "Fasting Glucose result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Creatinine_result",
+"label": "Creatinine result",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"patient": "Naveen Pillai",
+"age": 27,
+"referred_by": "Dr. Arjun Das",
+"sample_id": "LAB2417521",
+"collected_on_date": "2026-08-04",
+"reported_on_date": "2026-11-05",
+"Total_Cholesterol_result": 145.0,
+"Fasting_Glucose_result": 72.0,
+"Creatinine_result": 1.34
+}
+},
+{
+"id": 35,
+"img": "data/sets/exam_life/035.png",
+"look": "f9760d7347dc620ab3764db35d10dffb",
+"type": "lab_report",
+"damage": "phone photo",
+"fields": [
+{
+"key": "patient",
+"label": "patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "age",
+"label": "age",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "referred_by",
+"label": "referred by",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sample_id",
+"label": "sample id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "collected_on_date",
+"label": "collected on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reported_on_date",
+"label": "reported on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "Creatinine_result",
+"label": "Creatinine result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "TSH_result",
+"label": "TSH result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Fasting_Glucose_result",
+"label": "Fasting Glucose result",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"patient": "Arjun Kulkarni",
+"age": 78,
+"referred_by": "Dr. Kavya Bose",
+"sample_id": "LAB1320858",
+"collected_on_date": "2026-06-23",
+"reported_on_date": "2026-07-24",
+"Creatinine_result": 1.07,
+"TSH_result": 2.0,
+"Fasting_Glucose_result": 112.0
+}
+},
+{
+"id": 36,
+"img": "data/docs/lifed_img/036.jpg",
+"look": "4ed6f590bc8c5577aeb70adae071b612",
+"type": "lab_report",
+"damage": "clean",
+"fields": [
+{
+"key": "patient",
+"label": "patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "age",
+"label": "age",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "referred_by",
+"label": "referred by",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sample_id",
+"label": "sample id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "collected_on_date",
+"label": "collected on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reported_on_date",
+"label": "reported on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "Haemoglobin_result",
+"label": "Haemoglobin result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Fasting_Glucose_result",
+"label": "Fasting Glucose result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Creatinine_result",
+"label": "Creatinine result",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"patient": "Meera Joshi",
+"age": 75,
+"referred_by": "Dr. Ritu Khan",
+"sample_id": "LAB4692187",
+"collected_on_date": "2026-04-23",
+"reported_on_date": "2026-09-23",
+"Haemoglobin_result": 14.4,
+"Fasting_Glucose_result": 143.0,
+"Creatinine_result": 1.86
+}
+},
+{
+"id": 37,
+"img": "data/sets/exam_life/037.png",
+"look": "686a85c624d14190240fa5e2f891f94b",
+"type": "lab_report",
+"damage": "phone photo",
+"fields": [
+{
+"key": "patient",
+"label": "patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "age",
+"label": "age",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "referred_by",
+"label": "referred by",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sample_id",
+"label": "sample id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "collected_on_date",
+"label": "collected on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reported_on_date",
+"label": "reported on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "Fasting_Glucose_result",
+"label": "Fasting Glucose result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Platelet_Count_result",
+"label": "Platelet Count result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Haemoglobin_result",
+"label": "Haemoglobin result",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"patient": "Ishaan Mehta",
+"age": 71,
+"referred_by": "Dr. Vikram Mehta",
+"sample_id": "LAB2747626",
+"collected_on_date": "2026-06-11",
+"reported_on_date": "2026-11-24",
+"Fasting_Glucose_result": 185.0,
+"Platelet_Count_result": 337000.0,
+"Haemoglobin_result": 16.5
+}
+},
+{
+"id": 38,
+"img": "data/docs/lifed_img/038.jpg",
+"look": "40950af99afd7dd70f752068a3893192",
+"type": "lab_report",
+"damage": "photocopy",
+"fields": [
+{
+"key": "patient",
+"label": "patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "age",
+"label": "age",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "referred_by",
+"label": "referred by",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sample_id",
+"label": "sample id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "collected_on_date",
+"label": "collected on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reported_on_date",
+"label": "reported on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "Creatinine_result",
+"label": "Creatinine result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "TSH_result",
+"label": "TSH result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Total_Cholesterol_result",
+"label": "Total Cholesterol result",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"patient": "Kavya Reddy",
+"age": 40,
+"referred_by": "Dr. Ishaan Verma",
+"sample_id": "LAB4812596",
+"collected_on_date": "2026-02-12",
+"reported_on_date": "2026-06-24",
+"Creatinine_result": 0.54,
+"TSH_result": 2.28,
+"Total_Cholesterol_result": 247.0
+}
+},
+{
+"id": 39,
+"img": "data/docs/lifed_img/039.jpg",
+"look": "d235a69b04250043f4aad14811c17187",
+"type": "lab_report",
+"damage": "clean",
+"fields": [
+{
+"key": "patient",
+"label": "patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "age",
+"label": "age",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "referred_by",
+"label": "referred by",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sample_id",
+"label": "sample id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "collected_on_date",
+"label": "collected on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "reported_on_date",
+"label": "reported on date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "Creatinine_result",
+"label": "Creatinine result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Haemoglobin_result",
+"label": "Haemoglobin result",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "Fasting_Glucose_result",
+"label": "Fasting Glucose result",
+"kind": "text",
+"true": "amount"
+}
+],
+"gt": {
+"patient": "Naveen Singh",
+"age": 82,
+"referred_by": "Dr. Pooja Gupta",
+"sample_id": "LAB6322437",
+"collected_on_date": "2026-02-18",
+"reported_on_date": "2026-09-09",
+"Creatinine_result": 1.09,
+"Haemoglobin_result": 11.0,
+"Fasting_Glucose_result": 125.0
+}
+},
+{
+"id": 40,
+"img": "data/docs/lifed_img/040.jpg",
+"look": "c69b2808707c78871348298c5f2756a6",
+"type": "discharge",
+"damage": "photocopy",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_name",
+"label": "guardian name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_phone",
+"label": "guardian phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "hospital_emergency_phone",
+"label": "hospital emergency phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "uhid",
+"label": "uhid",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "blood_group",
+"label": "blood group",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "diagnosis",
+"label": "diagnosis",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "treating_doctor",
+"label": "treating doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "review_date",
+"label": "review date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"patient_name": "Lakshmi Yadav",
+"guardian_name": "Ishaan Verma",
+"guardian_phone": "9816309895",
+"hospital_emergency_phone": "9616812766",
+"uhid": "UHID-303675",
+"weight_in_kg": 54,
+"blood_group": "B+",
+"diagnosis": "Pneumonia",
+"treating_doctor": "Dr. Ishaan Gupta",
+"review_date": "2027-09-12"
+}
+},
+{
+"id": 41,
+"img": "data/sets/exam_life/041.png",
+"look": "fe5ffde2b38cd18424d7537253801ede",
+"type": "discharge",
+"damage": "phone photo",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_name",
+"label": "guardian name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_phone",
+"label": "guardian phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "hospital_emergency_phone",
+"label": "hospital emergency phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "uhid",
+"label": "uhid",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "blood_group",
+"label": "blood group",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "diagnosis",
+"label": "diagnosis",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "treating_doctor",
+"label": "treating doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "review_date",
+"label": "review date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"patient_name": "Lakshmi Sharma",
+"guardian_name": "Lakshmi Gupta",
+"guardian_phone": "8271972334",
+"hospital_emergency_phone": "8339916813",
+"uhid": "UHID-309335",
+"weight_in_kg": 61,
+"blood_group": "A+",
+"diagnosis": "Pneumonia",
+"treating_doctor": "Dr. Naveen Iyer",
+"review_date": "2027-09-27"
+}
+},
+{
+"id": 42,
+"img": "data/docs/lifed_img/042.jpg",
+"look": "065e07a7bcfe3c3c28e699c58b033dec",
+"type": "discharge",
+"damage": "clean",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_name",
+"label": "guardian name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_phone",
+"label": "guardian phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "hospital_emergency_phone",
+"label": "hospital emergency phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "uhid",
+"label": "uhid",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "blood_group",
+"label": "blood group",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "diagnosis",
+"label": "diagnosis",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "treating_doctor",
+"label": "treating doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "review_date",
+"label": "review date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"patient_name": "Aarav Yadav",
+"guardian_name": "Kavya Verma",
+"guardian_phone": "9157829113",
+"hospital_emergency_phone": "9162120638",
+"uhid": "UHID-020801",
+"weight_in_kg": 40,
+"blood_group": "O-",
+"diagnosis": "Dengue fever",
+"treating_doctor": "Dr. Pooja Yadav",
+"review_date": "2027-12-20"
+}
+},
+{
+"id": 43,
+"img": "data/sets/exam_life/043.png",
+"look": "abf9003b02b1db39188d2c34365fad79",
+"type": "discharge",
+"damage": "phone photo",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_name",
+"label": "guardian name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_phone",
+"label": "guardian phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "hospital_emergency_phone",
+"label": "hospital emergency phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "uhid",
+"label": "uhid",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "blood_group",
+"label": "blood group",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "diagnosis",
+"label": "diagnosis",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "treating_doctor",
+"label": "treating doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "review_date",
+"label": "review date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"patient_name": "Aarav Nair",
+"guardian_name": "Aarav Singh",
+"guardian_phone": "6933630379",
+"hospital_emergency_phone": "7359836290",
+"uhid": "UHID-048763",
+"weight_in_kg": 83,
+"blood_group": "A+",
+"diagnosis": "Fracture of left wrist",
+"treating_doctor": "Dr. Sneha Reddy",
+"review_date": "2027-08-26"
+}
+},
+{
+"id": 44,
+"img": "data/sets/exam_life/044.png",
+"look": "cf900c2da1a7c0a11f4eeffce21349d4",
+"type": "discharge",
+"damage": "photocopy",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_name",
+"label": "guardian name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_phone",
+"label": "guardian phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "hospital_emergency_phone",
+"label": "hospital emergency phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "uhid",
+"label": "uhid",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "blood_group",
+"label": "blood group",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "diagnosis",
+"label": "diagnosis",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "treating_doctor",
+"label": "treating doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "review_date",
+"label": "review date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"patient_name": "Kavya Yadav",
+"guardian_name": "Farhan Sharma",
+"guardian_phone": "7641860680",
+"hospital_emergency_phone": "9134913598",
+"uhid": "UHID-451942",
+"weight_in_kg": 60,
+"blood_group": "O-",
+"diagnosis": "Appendicitis",
+"treating_doctor": "Dr. Tenzin Sharma",
+"review_date": "2027-06-24"
+}
+},
+{
+"id": 45,
+"img": "data/docs/lifed_img/045.jpg",
+"look": "65082c9cc9488d5454c19a342706ea42",
+"type": "discharge",
+"damage": "clean",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_name",
+"label": "guardian name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_phone",
+"label": "guardian phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "hospital_emergency_phone",
+"label": "hospital emergency phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "uhid",
+"label": "uhid",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "blood_group",
+"label": "blood group",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "diagnosis",
+"label": "diagnosis",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "treating_doctor",
+"label": "treating doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "review_date",
+"label": "review date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"patient_name": "Aarav Patel",
+"guardian_name": "Vikram Mehta",
+"guardian_phone": "6743182611",
+"hospital_emergency_phone": "8992131673",
+"uhid": "UHID-878918",
+"weight_in_kg": 68,
+"blood_group": "O+",
+"diagnosis": "Pneumonia",
+"treating_doctor": "Dr. Sneha Khan",
+"review_date": "2027-09-01"
+}
+},
+{
+"id": 46,
+"img": "data/sets/exam_life/046.png",
+"look": "4c8f8d6ba3afbe312141223d29862f43",
+"type": "discharge",
+"damage": "phone photo",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_name",
+"label": "guardian name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_phone",
+"label": "guardian phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "hospital_emergency_phone",
+"label": "hospital emergency phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "uhid",
+"label": "uhid",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "blood_group",
+"label": "blood group",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "diagnosis",
+"label": "diagnosis",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "treating_doctor",
+"label": "treating doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "review_date",
+"label": "review date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"patient_name": "Ishaan Gupta",
+"guardian_name": "Meera Iyer",
+"guardian_phone": "6182616657",
+"hospital_emergency_phone": "8706471359",
+"uhid": "UHID-749721",
+"weight_in_kg": 47,
+"blood_group": "O-",
+"diagnosis": "Dengue fever",
+"treating_doctor": "Dr. Divya Iyer",
+"review_date": "2027-11-16"
+}
+},
+{
+"id": 47,
+"img": "data/docs/lifed_img/047.jpg",
+"look": "37cefdac3f5b6efb93c1305797c5957a",
+"type": "discharge",
+"damage": "photocopy",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_name",
+"label": "guardian name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_phone",
+"label": "guardian phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "hospital_emergency_phone",
+"label": "hospital emergency phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "uhid",
+"label": "uhid",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "blood_group",
+"label": "blood group",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "diagnosis",
+"label": "diagnosis",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "treating_doctor",
+"label": "treating doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "review_date",
+"label": "review date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"patient_name": "Kavya Gupta",
+"guardian_name": "Kavya Das",
+"guardian_phone": "9845321248",
+"hospital_emergency_phone": "8912837243",
+"uhid": "UHID-588981",
+"weight_in_kg": 55,
+"blood_group": "AB-",
+"diagnosis": "Appendicitis",
+"treating_doctor": "Dr. Aarav Nair",
+"review_date": "2027-07-21"
+}
+},
+{
+"id": 48,
+"img": "data/docs/lifed_img/048.jpg",
+"look": "5fdf15ae7ad5802aaf098fe316b1f201",
+"type": "discharge",
+"damage": "clean",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_name",
+"label": "guardian name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_phone",
+"label": "guardian phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "hospital_emergency_phone",
+"label": "hospital emergency phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "uhid",
+"label": "uhid",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "blood_group",
+"label": "blood group",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "diagnosis",
+"label": "diagnosis",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "treating_doctor",
+"label": "treating doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "review_date",
+"label": "review date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"patient_name": "Arjun Das",
+"guardian_name": "Meera Pillai",
+"guardian_phone": "6852728174",
+"hospital_emergency_phone": "7088096863",
+"uhid": "UHID-476780",
+"weight_in_kg": 47,
+"blood_group": "O+",
+"diagnosis": "Appendicitis",
+"treating_doctor": "Dr. Aarav Verma",
+"review_date": "2027-07-08"
+}
+},
+{
+"id": 49,
+"img": "data/docs/lifed_img/049.jpg",
+"look": "feda088d324b2a0fc4779c8f9d00fd86",
+"type": "discharge",
+"damage": "clean",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_name",
+"label": "guardian name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_phone",
+"label": "guardian phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "hospital_emergency_phone",
+"label": "hospital emergency phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "uhid",
+"label": "uhid",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "blood_group",
+"label": "blood group",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "diagnosis",
+"label": "diagnosis",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "treating_doctor",
+"label": "treating doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "review_date",
+"label": "review date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"patient_name": "Gurpreet Joshi",
+"guardian_name": "Farhan Iyer",
+"guardian_phone": "9013209120",
+"hospital_emergency_phone": "8473853752",
+"uhid": "UHID-046740",
+"weight_in_kg": 74,
+"blood_group": "B+",
+"diagnosis": "Dengue fever",
+"treating_doctor": "Dr. Naveen Yadav",
+"review_date": "2027-03-06"
+}
+},
+{
+"id": 50,
+"img": "data/sets/exam_life/050.png",
+"look": "33c64eb59c8d05109d0c83284ac99bec",
+"type": "discharge",
+"damage": "phone photo",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_name",
+"label": "guardian name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_phone",
+"label": "guardian phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "hospital_emergency_phone",
+"label": "hospital emergency phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "uhid",
+"label": "uhid",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "blood_group",
+"label": "blood group",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "diagnosis",
+"label": "diagnosis",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "treating_doctor",
+"label": "treating doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "review_date",
+"label": "review date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"patient_name": "Aarav Kulkarni",
+"guardian_name": "Pooja Patel",
+"guardian_phone": "6856183397",
+"hospital_emergency_phone": "7237388345",
+"uhid": "UHID-164334",
+"weight_in_kg": 96,
+"blood_group": "A+",
+"diagnosis": "Pneumonia",
+"treating_doctor": "Dr. Sneha Sharma",
+"review_date": "2027-09-11"
+}
+},
+{
+"id": 51,
+"img": "data/docs/lifed_img/051.jpg",
+"look": "a62c256eb33c6f6ed4b09b9300ddd422",
+"type": "discharge",
+"damage": "clean",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_name",
+"label": "guardian name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_phone",
+"label": "guardian phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "hospital_emergency_phone",
+"label": "hospital emergency phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "uhid",
+"label": "uhid",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "blood_group",
+"label": "blood group",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "diagnosis",
+"label": "diagnosis",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "treating_doctor",
+"label": "treating doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "review_date",
+"label": "review date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"patient_name": "Divya Iyer",
+"guardian_name": "Vikram Reddy",
+"guardian_phone": "7137667409",
+"hospital_emergency_phone": "7867408649",
+"uhid": "UHID-880504",
+"weight_in_kg": 51,
+"blood_group": "A+",
+"diagnosis": "Fracture of left wrist",
+"treating_doctor": "Dr. Ritu Sharma",
+"review_date": "2027-05-12"
+}
+},
+{
+"id": 52,
+"img": "data/sets/exam_life/052.png",
+"look": "6dd5d34d7ab318303d56e4c7a4497b33",
+"type": "discharge",
+"damage": "phone photo",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_name",
+"label": "guardian name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_phone",
+"label": "guardian phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "hospital_emergency_phone",
+"label": "hospital emergency phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "uhid",
+"label": "uhid",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "blood_group",
+"label": "blood group",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "diagnosis",
+"label": "diagnosis",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "treating_doctor",
+"label": "treating doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "review_date",
+"label": "review date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"patient_name": "Kavya Sharma",
+"guardian_name": "Divya Nair",
+"guardian_phone": "6565848718",
+"hospital_emergency_phone": "7814719098",
+"uhid": "UHID-582310",
+"weight_in_kg": 75,
+"blood_group": "A+",
+"diagnosis": "Appendicitis",
+"treating_doctor": "Dr. Arjun Das",
+"review_date": "2027-06-06"
+}
+},
+{
+"id": 53,
+"img": "data/sets/exam_life/053.png",
+"look": "67c247d6218ccbad1300759ff9a31b20",
+"type": "discharge",
+"damage": "photocopy",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_name",
+"label": "guardian name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_phone",
+"label": "guardian phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "hospital_emergency_phone",
+"label": "hospital emergency phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "uhid",
+"label": "uhid",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "blood_group",
+"label": "blood group",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "diagnosis",
+"label": "diagnosis",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "treating_doctor",
+"label": "treating doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "review_date",
+"label": "review date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"patient_name": "Farhan Kulkarni",
+"guardian_name": "Meera Iyer",
+"guardian_phone": "8181026087",
+"hospital_emergency_phone": "6137091764",
+"uhid": "UHID-348644",
+"weight_in_kg": 68,
+"blood_group": "AB-",
+"diagnosis": "Appendicitis",
+"treating_doctor": "Dr. Lakshmi Mehta",
+"review_date": "2027-11-14"
+}
+},
+{
+"id": 54,
+"img": "data/docs/lifed_img/054.jpg",
+"look": "a437e7ce9d43af2cf2a3dc217dbff653",
+"type": "discharge",
+"damage": "clean",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_name",
+"label": "guardian name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_phone",
+"label": "guardian phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "hospital_emergency_phone",
+"label": "hospital emergency phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "uhid",
+"label": "uhid",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "blood_group",
+"label": "blood group",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "diagnosis",
+"label": "diagnosis",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "treating_doctor",
+"label": "treating doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "review_date",
+"label": "review date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"patient_name": "Pooja Iyer",
+"guardian_name": "Ritu Singh",
+"guardian_phone": "9234520870",
+"hospital_emergency_phone": "9264835121",
+"uhid": "UHID-942957",
+"weight_in_kg": 53,
+"blood_group": "O-",
+"diagnosis": "Fracture of left wrist",
+"treating_doctor": "Dr. Divya Pillai",
+"review_date": "2027-07-11"
+}
+},
+{
+"id": 55,
+"img": "data/sets/exam_life/055.png",
+"look": "f1f52497795055ee840700cd9e5b95c4",
+"type": "discharge",
+"damage": "photocopy",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_name",
+"label": "guardian name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_phone",
+"label": "guardian phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "hospital_emergency_phone",
+"label": "hospital emergency phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "uhid",
+"label": "uhid",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "blood_group",
+"label": "blood group",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "diagnosis",
+"label": "diagnosis",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "treating_doctor",
+"label": "treating doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "review_date",
+"label": "review date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"patient_name": "Gurpreet Joshi",
+"guardian_name": "Naveen Verma",
+"guardian_phone": "8833811960",
+"hospital_emergency_phone": "7917102019",
+"uhid": "UHID-940301",
+"weight_in_kg": 85,
+"blood_group": "O+",
+"diagnosis": "Fracture of left wrist",
+"treating_doctor": "Dr. Rohan Joshi",
+"review_date": "2027-07-23"
+}
+},
+{
+"id": 56,
+"img": "data/sets/exam_life/056.png",
+"look": "f3933399f0a03f891cbf30da25968a2f",
+"type": "discharge",
+"damage": "phone photo",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_name",
+"label": "guardian name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_phone",
+"label": "guardian phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "hospital_emergency_phone",
+"label": "hospital emergency phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "uhid",
+"label": "uhid",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "blood_group",
+"label": "blood group",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "diagnosis",
+"label": "diagnosis",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "treating_doctor",
+"label": "treating doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "review_date",
+"label": "review date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"patient_name": "Divya Sharma",
+"guardian_name": "Rohan Verma",
+"guardian_phone": "8402699846",
+"hospital_emergency_phone": "9978835385",
+"uhid": "UHID-607954",
+"weight_in_kg": 58,
+"blood_group": "B+",
+"diagnosis": "Pneumonia",
+"treating_doctor": "Dr. Naveen Khan",
+"review_date": "2027-10-22"
+}
+},
+{
+"id": 57,
+"img": "data/docs/lifed_img/057.jpg",
+"look": "5213ccb7344290b82c4834a5c9b888e0",
+"type": "discharge",
+"damage": "clean",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_name",
+"label": "guardian name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_phone",
+"label": "guardian phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "hospital_emergency_phone",
+"label": "hospital emergency phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "uhid",
+"label": "uhid",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "blood_group",
+"label": "blood group",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "diagnosis",
+"label": "diagnosis",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "treating_doctor",
+"label": "treating doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "review_date",
+"label": "review date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"patient_name": "Arjun Singh",
+"guardian_name": "Arjun Mehta",
+"guardian_phone": "6751849667",
+"hospital_emergency_phone": "7827713235",
+"uhid": "UHID-992376",
+"weight_in_kg": 43,
+"blood_group": "AB-",
+"diagnosis": "Appendicitis",
+"treating_doctor": "Dr. Rohan Reddy",
+"review_date": "2027-08-06"
+}
+},
+{
+"id": 58,
+"img": "data/sets/exam_life/058.png",
+"look": "8d40febed69adc2613f1f2ad98e641c3",
+"type": "discharge",
+"damage": "phone photo",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_name",
+"label": "guardian name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_phone",
+"label": "guardian phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "hospital_emergency_phone",
+"label": "hospital emergency phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "uhid",
+"label": "uhid",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "blood_group",
+"label": "blood group",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "diagnosis",
+"label": "diagnosis",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "treating_doctor",
+"label": "treating doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "review_date",
+"label": "review date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"patient_name": "Aarav Verma",
+"guardian_name": "Meera Sharma",
+"guardian_phone": "9714482334",
+"hospital_emergency_phone": "7815695304",
+"uhid": "UHID-408917",
+"weight_in_kg": 58,
+"blood_group": "A+",
+"diagnosis": "Dengue fever",
+"treating_doctor": "Dr. Divya Khan",
+"review_date": "2027-12-18"
+}
+},
+{
+"id": 59,
+"img": "data/docs/lifed_img/059.jpg",
+"look": "9345910559da686a49ab80ea906b6022",
+"type": "discharge",
+"damage": "photocopy",
+"fields": [
+{
+"key": "patient_name",
+"label": "patient name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_name",
+"label": "guardian name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "guardian_phone",
+"label": "guardian phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "hospital_emergency_phone",
+"label": "hospital emergency phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "uhid",
+"label": "uhid",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "blood_group",
+"label": "blood group",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "diagnosis",
+"label": "diagnosis",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "treating_doctor",
+"label": "treating doctor",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "review_date",
+"label": "review date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"patient_name": "Naveen Pillai",
+"guardian_name": "Divya Pillai",
+"guardian_phone": "6904996850",
+"hospital_emergency_phone": "9449896757",
+"uhid": "UHID-384380",
+"weight_in_kg": 55,
+"blood_group": "AB-",
+"diagnosis": "Pneumonia",
+"treating_doctor": "Dr. Gurpreet Kulkarni",
+"review_date": "2027-02-15"
+}
+},
+{
+"id": 60,
+"img": "data/docs/lifed_img/060.jpg",
+"look": "8ce20f1afb100ce6cab95000145b6d97",
+"type": "claim_form",
+"damage": "clean",
+"fields": [
+{
+"key": "name_of_insured",
+"label": "name of insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_patient",
+"label": "name of patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "claim_number",
+"label": "claim number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "relationship_to_insured",
+"label": "relationship to insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_admission",
+"label": "date of admission",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_claimed",
+"label": "total amount claimed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "accident",
+"label": "is accident ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "maternity",
+"label": "is maternity ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"name_of_insured": "Kavya Reddy",
+"name_of_patient": "Aarav Patel",
+"policy_number": "POL/934153161",
+"claim_number": "CLM-1303160",
+"relationship_to_insured": "Mother",
+"date_of_admission": "2026-04-11",
+"total_amount_claimed": 99000,
+"accident": true,
+"maternity": false
+}
+},
+{
+"id": 61,
+"img": "data/sets/exam_life/061.png",
+"look": "950f03c14a6b6589c899a5e8f18a21b4",
+"type": "claim_form",
+"damage": "phone photo",
+"fields": [
+{
+"key": "name_of_insured",
+"label": "name of insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_patient",
+"label": "name of patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "claim_number",
+"label": "claim number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "relationship_to_insured",
+"label": "relationship to insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_admission",
+"label": "date of admission",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_claimed",
+"label": "total amount claimed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "accident",
+"label": "is accident ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "maternity",
+"label": "is maternity ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"name_of_insured": "Arjun Patel",
+"name_of_patient": "Ritu Das",
+"policy_number": "POL/205684874",
+"claim_number": "CLM-3293400",
+"relationship_to_insured": "Mother",
+"date_of_admission": "2026-01-14",
+"total_amount_claimed": 93000,
+"accident": false,
+"maternity": false
+}
+},
+{
+"id": 62,
+"img": "data/docs/lifed_img/062.jpg",
+"look": "8f0781d220df553399e750e626ec3111",
+"type": "claim_form",
+"damage": "photocopy",
+"fields": [
+{
+"key": "name_of_insured",
+"label": "name of insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_patient",
+"label": "name of patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "claim_number",
+"label": "claim number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "relationship_to_insured",
+"label": "relationship to insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_admission",
+"label": "date of admission",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_claimed",
+"label": "total amount claimed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "accident",
+"label": "is accident ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "maternity",
+"label": "is maternity ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"name_of_insured": "Meera Iyer",
+"name_of_patient": "Sneha Mehta",
+"policy_number": "POL/522970079",
+"claim_number": "CLM-5851390",
+"relationship_to_insured": "Son",
+"date_of_admission": "2026-03-22",
+"total_amount_claimed": 44000,
+"accident": false,
+"maternity": true
+}
+},
+{
+"id": 63,
+"img": "data/docs/lifed_img/063.jpg",
+"look": "efd63c2cbd072c80d82a747850cf4d5b",
+"type": "claim_form",
+"damage": "clean",
+"fields": [
+{
+"key": "name_of_insured",
+"label": "name of insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_patient",
+"label": "name of patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "claim_number",
+"label": "claim number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "relationship_to_insured",
+"label": "relationship to insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_admission",
+"label": "date of admission",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_claimed",
+"label": "total amount claimed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "accident",
+"label": "is accident ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "maternity",
+"label": "is maternity ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"name_of_insured": "Ishaan Verma",
+"name_of_patient": "Ishaan Sharma",
+"policy_number": "POL/720538264",
+"claim_number": "CLM-2137665",
+"relationship_to_insured": "Daughter",
+"date_of_admission": "2026-02-09",
+"total_amount_claimed": 105500,
+"accident": false,
+"maternity": true
+}
+},
+{
+"id": 64,
+"img": "data/sets/exam_life/064.png",
+"look": "66b1d5e479aedd14c80c6a9651a28a4f",
+"type": "claim_form",
+"damage": "photocopy",
+"fields": [
+{
+"key": "name_of_insured",
+"label": "name of insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_patient",
+"label": "name of patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "claim_number",
+"label": "claim number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "relationship_to_insured",
+"label": "relationship to insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_admission",
+"label": "date of admission",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_claimed",
+"label": "total amount claimed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "accident",
+"label": "is accident ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "maternity",
+"label": "is maternity ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"name_of_insured": "Aarav Mehta",
+"name_of_patient": "Gurpreet Khan",
+"policy_number": "POL/619858934",
+"claim_number": "CLM-5194938",
+"relationship_to_insured": "Mother",
+"date_of_admission": "2026-12-13",
+"total_amount_claimed": 76500,
+"accident": false,
+"maternity": false
+}
+},
+{
+"id": 65,
+"img": "data/sets/exam_life/065.png",
+"look": "d5ea257abaf32a229dc1419ce0079503",
+"type": "claim_form",
+"damage": "phone photo",
+"fields": [
+{
+"key": "name_of_insured",
+"label": "name of insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_patient",
+"label": "name of patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "claim_number",
+"label": "claim number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "relationship_to_insured",
+"label": "relationship to insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_admission",
+"label": "date of admission",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_claimed",
+"label": "total amount claimed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "accident",
+"label": "is accident ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "maternity",
+"label": "is maternity ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"name_of_insured": "Ritu Mehta",
+"name_of_patient": "Tenzin Mehta",
+"policy_number": "POL/181815672",
+"claim_number": "CLM-4062935",
+"relationship_to_insured": "Father",
+"date_of_admission": "2026-03-26",
+"total_amount_claimed": 106500,
+"accident": true,
+"maternity": false
+}
+},
+{
+"id": 66,
+"img": "data/docs/lifed_img/066.jpg",
+"look": "273ed700ebc3f033c3d928315f019101",
+"type": "claim_form",
+"damage": "clean",
+"fields": [
+{
+"key": "name_of_insured",
+"label": "name of insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_patient",
+"label": "name of patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "claim_number",
+"label": "claim number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "relationship_to_insured",
+"label": "relationship to insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_admission",
+"label": "date of admission",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_claimed",
+"label": "total amount claimed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "accident",
+"label": "is accident ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "maternity",
+"label": "is maternity ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"name_of_insured": "Rohan Verma",
+"name_of_patient": "Naveen Reddy",
+"policy_number": "POL/661657891",
+"claim_number": "CLM-7754489",
+"relationship_to_insured": "Father",
+"date_of_admission": "2026-05-18",
+"total_amount_claimed": 44500,
+"accident": false,
+"maternity": true
+}
+},
+{
+"id": 67,
+"img": "data/sets/exam_life/067.png",
+"look": "e0fcb67a15c3d00be14aa08f6f06731c",
+"type": "claim_form",
+"damage": "phone photo",
+"fields": [
+{
+"key": "name_of_insured",
+"label": "name of insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_patient",
+"label": "name of patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "claim_number",
+"label": "claim number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "relationship_to_insured",
+"label": "relationship to insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_admission",
+"label": "date of admission",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_claimed",
+"label": "total amount claimed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "accident",
+"label": "is accident ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "maternity",
+"label": "is maternity ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"name_of_insured": "Kavya Sharma",
+"name_of_patient": "Pooja Sharma",
+"policy_number": "POL/796145333",
+"claim_number": "CLM-5630969",
+"relationship_to_insured": "Son",
+"date_of_admission": "2026-02-10",
+"total_amount_claimed": 99500,
+"accident": false,
+"maternity": false
+}
+},
+{
+"id": 68,
+"img": "data/docs/lifed_img/068.jpg",
+"look": "9ad2a0f51076e706c5cf4b3ee1a21284",
+"type": "claim_form",
+"damage": "photocopy",
+"fields": [
+{
+"key": "name_of_insured",
+"label": "name of insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_patient",
+"label": "name of patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "claim_number",
+"label": "claim number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "relationship_to_insured",
+"label": "relationship to insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_admission",
+"label": "date of admission",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_claimed",
+"label": "total amount claimed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "accident",
+"label": "is accident ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "maternity",
+"label": "is maternity ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"name_of_insured": "Pooja Pillai",
+"name_of_patient": "Arjun Reddy",
+"policy_number": "POL/140102528",
+"claim_number": "CLM-9928347",
+"relationship_to_insured": "Daughter",
+"date_of_admission": "2026-10-14",
+"total_amount_claimed": 12500,
+"accident": false,
+"maternity": true
+}
+},
+{
+"id": 69,
+"img": "data/docs/lifed_img/069.jpg",
+"look": "9294ce2bd88481e18c5df9d489462dac",
+"type": "claim_form",
+"damage": "clean",
+"fields": [
+{
+"key": "name_of_insured",
+"label": "name of insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_patient",
+"label": "name of patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "claim_number",
+"label": "claim number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "relationship_to_insured",
+"label": "relationship to insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_admission",
+"label": "date of admission",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_claimed",
+"label": "total amount claimed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "accident",
+"label": "is accident ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "maternity",
+"label": "is maternity ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"name_of_insured": "Naveen Verma",
+"name_of_patient": "Naveen Joshi",
+"policy_number": "POL/548288897",
+"claim_number": "CLM-0027631",
+"relationship_to_insured": "Spouse",
+"date_of_admission": "2026-04-18",
+"total_amount_claimed": 20500,
+"accident": false,
+"maternity": false
+}
+},
+{
+"id": 70,
+"img": "data/docs/lifed_img/070.jpg",
+"look": "6fdde96226e27d711aad6d290b67138e",
+"type": "claim_form",
+"damage": "photocopy",
+"fields": [
+{
+"key": "name_of_insured",
+"label": "name of insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_patient",
+"label": "name of patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "claim_number",
+"label": "claim number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "relationship_to_insured",
+"label": "relationship to insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_admission",
+"label": "date of admission",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_claimed",
+"label": "total amount claimed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "accident",
+"label": "is accident ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "maternity",
+"label": "is maternity ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"name_of_insured": "Ritu Gupta",
+"name_of_patient": "Vikram Pillai",
+"policy_number": "POL/599129551",
+"claim_number": "CLM-5716467",
+"relationship_to_insured": "Son",
+"date_of_admission": "2026-07-07",
+"total_amount_claimed": 74500,
+"accident": false,
+"maternity": false
+}
+},
+{
+"id": 71,
+"img": "data/sets/exam_life/071.png",
+"look": "3bddb452f92178d75757873e5f6bca81",
+"type": "claim_form",
+"damage": "phone photo",
+"fields": [
+{
+"key": "name_of_insured",
+"label": "name of insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_patient",
+"label": "name of patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "claim_number",
+"label": "claim number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "relationship_to_insured",
+"label": "relationship to insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_admission",
+"label": "date of admission",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_claimed",
+"label": "total amount claimed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "accident",
+"label": "is accident ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "maternity",
+"label": "is maternity ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"name_of_insured": "Gurpreet Patel",
+"name_of_patient": "Ritu Kulkarni",
+"policy_number": "POL/420148612",
+"claim_number": "CLM-9629635",
+"relationship_to_insured": "Son",
+"date_of_admission": "2026-06-15",
+"total_amount_claimed": 39500,
+"accident": false,
+"maternity": true
+}
+},
+{
+"id": 72,
+"img": "data/docs/lifed_img/072.jpg",
+"look": "2e32cb0320306e96d3be8b51b82aac23",
+"type": "claim_form",
+"damage": "clean",
+"fields": [
+{
+"key": "name_of_insured",
+"label": "name of insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_patient",
+"label": "name of patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "claim_number",
+"label": "claim number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "relationship_to_insured",
+"label": "relationship to insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_admission",
+"label": "date of admission",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_claimed",
+"label": "total amount claimed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "accident",
+"label": "is accident ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "maternity",
+"label": "is maternity ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"name_of_insured": "Farhan Joshi",
+"name_of_patient": "Ritu Singh",
+"policy_number": "POL/697940140",
+"claim_number": "CLM-3026326",
+"relationship_to_insured": "Father",
+"date_of_admission": "2026-09-21",
+"total_amount_claimed": 57000,
+"accident": true,
+"maternity": false
+}
+},
+{
+"id": 73,
+"img": "data/sets/exam_life/073.png",
+"look": "4df35755def5f10abc191f197390747e",
+"type": "claim_form",
+"damage": "phone photo",
+"fields": [
+{
+"key": "name_of_insured",
+"label": "name of insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_patient",
+"label": "name of patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "claim_number",
+"label": "claim number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "relationship_to_insured",
+"label": "relationship to insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_admission",
+"label": "date of admission",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_claimed",
+"label": "total amount claimed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "accident",
+"label": "is accident ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "maternity",
+"label": "is maternity ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"name_of_insured": "Arjun Kulkarni",
+"name_of_patient": "Aarav Verma",
+"policy_number": "POL/559211175",
+"claim_number": "CLM-2755555",
+"relationship_to_insured": "Daughter",
+"date_of_admission": "2026-07-20",
+"total_amount_claimed": 101000,
+"accident": false,
+"maternity": false
+}
+},
+{
+"id": 74,
+"img": "data/docs/lifed_img/074.jpg",
+"look": "ac6c96b5104fbe444337bfb5ccfed328",
+"type": "claim_form",
+"damage": "photocopy",
+"fields": [
+{
+"key": "name_of_insured",
+"label": "name of insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_patient",
+"label": "name of patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "claim_number",
+"label": "claim number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "relationship_to_insured",
+"label": "relationship to insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_admission",
+"label": "date of admission",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_claimed",
+"label": "total amount claimed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "accident",
+"label": "is accident ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "maternity",
+"label": "is maternity ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"name_of_insured": "Divya Das",
+"name_of_patient": "Aarav Patel",
+"policy_number": "POL/855982907",
+"claim_number": "CLM-6974065",
+"relationship_to_insured": "Daughter",
+"date_of_admission": "2026-07-13",
+"total_amount_claimed": 60000,
+"accident": false,
+"maternity": false
+}
+},
+{
+"id": 75,
+"img": "data/docs/lifed_img/075.jpg",
+"look": "00bfadfb043da0d0233307129fe783fb",
+"type": "claim_form",
+"damage": "clean",
+"fields": [
+{
+"key": "name_of_insured",
+"label": "name of insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_patient",
+"label": "name of patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "claim_number",
+"label": "claim number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "relationship_to_insured",
+"label": "relationship to insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_admission",
+"label": "date of admission",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_claimed",
+"label": "total amount claimed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "accident",
+"label": "is accident ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "maternity",
+"label": "is maternity ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"name_of_insured": "Farhan Iyer",
+"name_of_patient": "Farhan Gupta",
+"policy_number": "POL/366765883",
+"claim_number": "CLM-5416296",
+"relationship_to_insured": "Son",
+"date_of_admission": "2026-09-17",
+"total_amount_claimed": 54000,
+"accident": false,
+"maternity": false
+}
+},
+{
+"id": 76,
+"img": "data/sets/exam_life/076.png",
+"look": "4f7013f373093fa6368f47e793338dc2",
+"type": "claim_form",
+"damage": "phone photo",
+"fields": [
+{
+"key": "name_of_insured",
+"label": "name of insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_patient",
+"label": "name of patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "claim_number",
+"label": "claim number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "relationship_to_insured",
+"label": "relationship to insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_admission",
+"label": "date of admission",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_claimed",
+"label": "total amount claimed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "accident",
+"label": "is accident ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "maternity",
+"label": "is maternity ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"name_of_insured": "Vikram Verma",
+"name_of_patient": "Gurpreet Nair",
+"policy_number": "POL/160821114",
+"claim_number": "CLM-5909122",
+"relationship_to_insured": "Son",
+"date_of_admission": "2026-08-23",
+"total_amount_claimed": 40000,
+"accident": false,
+"maternity": true
+}
+},
+{
+"id": 77,
+"img": "data/docs/lifed_img/077.jpg",
+"look": "fb434fe78c3b5a77649ffd628dab995c",
+"type": "claim_form",
+"damage": "photocopy",
+"fields": [
+{
+"key": "name_of_insured",
+"label": "name of insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_patient",
+"label": "name of patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "claim_number",
+"label": "claim number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "relationship_to_insured",
+"label": "relationship to insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_admission",
+"label": "date of admission",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_claimed",
+"label": "total amount claimed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "accident",
+"label": "is accident ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "maternity",
+"label": "is maternity ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"name_of_insured": "Meera Singh",
+"name_of_patient": "Arjun Iyer",
+"policy_number": "POL/992374822",
+"claim_number": "CLM-5769468",
+"relationship_to_insured": "Spouse",
+"date_of_admission": "2026-11-10",
+"total_amount_claimed": 66500,
+"accident": true,
+"maternity": false
+}
+},
+{
+"id": 78,
+"img": "data/docs/lifed_img/078.jpg",
+"look": "23937a231a2b8511834959c97db574dd",
+"type": "claim_form",
+"damage": "clean",
+"fields": [
+{
+"key": "name_of_insured",
+"label": "name of insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_patient",
+"label": "name of patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "claim_number",
+"label": "claim number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "relationship_to_insured",
+"label": "relationship to insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_admission",
+"label": "date of admission",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_claimed",
+"label": "total amount claimed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "accident",
+"label": "is accident ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "maternity",
+"label": "is maternity ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"name_of_insured": "Tenzin Das",
+"name_of_patient": "Lakshmi Patel",
+"policy_number": "POL/043775127",
+"claim_number": "CLM-1813630",
+"relationship_to_insured": "Mother",
+"date_of_admission": "2026-01-26",
+"total_amount_claimed": 28500,
+"accident": true,
+"maternity": false
+}
+},
+{
+"id": 79,
+"img": "data/docs/lifed_img/079.jpg",
+"look": "ad49273a019e6897ff5f4c883d809c85",
+"type": "claim_form",
+"damage": "photocopy",
+"fields": [
+{
+"key": "name_of_insured",
+"label": "name of insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "name_of_patient",
+"label": "name of patient",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "claim_number",
+"label": "claim number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "relationship_to_insured",
+"label": "relationship to insured",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date_of_admission",
+"label": "date of admission",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total_amount_claimed",
+"label": "total amount claimed",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "accident",
+"label": "is accident ticked",
+"kind": "yesno",
+"true": "yesno"
+},
+{
+"key": "maternity",
+"label": "is maternity ticked",
+"kind": "yesno",
+"true": "yesno"
+}
+],
+"gt": {
+"name_of_insured": "Gurpreet Mehta",
+"name_of_patient": "Kavya Iyer",
+"policy_number": "POL/536895401",
+"claim_number": "CLM-1005092",
+"relationship_to_insured": "Daughter",
+"date_of_admission": "2026-04-02",
+"total_amount_claimed": 20500,
+"accident": true,
+"maternity": false
+}
+},
+{
+"id": 80,
+"img": "data/sets/exam_life/080.png",
+"look": "0c5401c8f539d2f730462ac99501075f",
+"type": "policy",
+"damage": "phone photo",
+"fields": [
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_holder",
+"label": "policy holder",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "nominee",
+"label": "nominee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agent",
+"label": "agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "start_date",
+"label": "start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "end_date",
+"label": "end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "sum_insured",
+"label": "sum insured",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "basic_premium",
+"label": "basic premium",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_premium_paid",
+"label": "total premium paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"policy_number": "SGI7986610952",
+"policy_holder": "Gurpreet Joshi",
+"nominee": "Sneha Patel",
+"agent": "Ishaan Reddy",
+"start_date": "2026-09-12",
+"end_date": "2027-09-12",
+"sum_insured": 300000.0,
+"basic_premium": 8235.95,
+"total_premium_paid": 9718.42
+}
+},
+{
+"id": 81,
+"img": "data/docs/lifed_img/081.jpg",
+"look": "735f98e751841ebd63af643f881e3b66",
+"type": "policy",
+"damage": "clean",
+"fields": [
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_holder",
+"label": "policy holder",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "nominee",
+"label": "nominee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agent",
+"label": "agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "start_date",
+"label": "start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "end_date",
+"label": "end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "sum_insured",
+"label": "sum insured",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "basic_premium",
+"label": "basic premium",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_premium_paid",
+"label": "total premium paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"policy_number": "SGI1568587251",
+"policy_holder": "Arjun Nair",
+"nominee": "Arjun Gupta",
+"agent": "Lakshmi Iyer",
+"start_date": "2026-10-24",
+"end_date": "2027-10-24",
+"sum_insured": 500000.0,
+"basic_premium": 14799.87,
+"total_premium_paid": 17463.85
+}
+},
+{
+"id": 82,
+"img": "data/sets/exam_life/082.png",
+"look": "411b44b0762be345ed0b50456b9b7783",
+"type": "policy",
+"damage": "phone photo",
+"fields": [
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_holder",
+"label": "policy holder",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "nominee",
+"label": "nominee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agent",
+"label": "agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "start_date",
+"label": "start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "end_date",
+"label": "end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "sum_insured",
+"label": "sum insured",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "basic_premium",
+"label": "basic premium",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_premium_paid",
+"label": "total premium paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"policy_number": "SGI2280960040",
+"policy_holder": "Pooja Yadav",
+"nominee": "Lakshmi Kulkarni",
+"agent": "Kavya Iyer",
+"start_date": "2026-02-04",
+"end_date": "2027-02-04",
+"sum_insured": 500000.0,
+"basic_premium": 6592.26,
+"total_premium_paid": 7778.87
+}
+},
+{
+"id": 83,
+"img": "data/docs/lifed_img/083.jpg",
+"look": "d1056270095fc9937b17614439d3ab4d",
+"type": "policy",
+"damage": "photocopy",
+"fields": [
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_holder",
+"label": "policy holder",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "nominee",
+"label": "nominee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agent",
+"label": "agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "start_date",
+"label": "start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "end_date",
+"label": "end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "sum_insured",
+"label": "sum insured",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "basic_premium",
+"label": "basic premium",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_premium_paid",
+"label": "total premium paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"policy_number": "SGI2761782544",
+"policy_holder": "Kavya Mehta",
+"nominee": "Gurpreet Gupta",
+"agent": "Aarav Sharma",
+"start_date": "2026-10-03",
+"end_date": "2027-10-03",
+"sum_insured": 300000.0,
+"basic_premium": 8520.7,
+"total_premium_paid": 10054.43
+}
+},
+{
+"id": 84,
+"img": "data/docs/lifed_img/084.jpg",
+"look": "7e6c4a38b4d9cf6595bba50010840830",
+"type": "policy",
+"damage": "clean",
+"fields": [
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_holder",
+"label": "policy holder",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "nominee",
+"label": "nominee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agent",
+"label": "agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "start_date",
+"label": "start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "end_date",
+"label": "end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "sum_insured",
+"label": "sum insured",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "basic_premium",
+"label": "basic premium",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_premium_paid",
+"label": "total premium paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"policy_number": "SGI3593442486",
+"policy_holder": "Rohan Patel",
+"nominee": "Arjun Das",
+"agent": "Meera Das",
+"start_date": "2026-02-11",
+"end_date": "2027-02-11",
+"sum_insured": 750000.0,
+"basic_premium": 13298.39,
+"total_premium_paid": 15692.1
+}
+},
+{
+"id": 85,
+"img": "data/docs/lifed_img/085.jpg",
+"look": "0713f48fe78a09f692bcc624d3c3c128",
+"type": "policy",
+"damage": "photocopy",
+"fields": [
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_holder",
+"label": "policy holder",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "nominee",
+"label": "nominee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agent",
+"label": "agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "start_date",
+"label": "start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "end_date",
+"label": "end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "sum_insured",
+"label": "sum insured",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "basic_premium",
+"label": "basic premium",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_premium_paid",
+"label": "total premium paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"policy_number": "SGI0163585866",
+"policy_holder": "Pooja Mehta",
+"nominee": "Kavya Verma",
+"agent": "Meera Das",
+"start_date": "2026-08-15",
+"end_date": "2027-08-15",
+"sum_insured": 300000.0,
+"basic_premium": 5239.98,
+"total_premium_paid": 6183.18
+}
+},
+{
+"id": 86,
+"img": "data/sets/exam_life/086.png",
+"look": "446f09df2325bcdf1b41d23e157bab24",
+"type": "policy",
+"damage": "phone photo",
+"fields": [
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_holder",
+"label": "policy holder",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "nominee",
+"label": "nominee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agent",
+"label": "agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "start_date",
+"label": "start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "end_date",
+"label": "end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "sum_insured",
+"label": "sum insured",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "basic_premium",
+"label": "basic premium",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_premium_paid",
+"label": "total premium paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"policy_number": "SGI3720123204",
+"policy_holder": "Sneha Bose",
+"nominee": "Pooja Mehta",
+"agent": "Ishaan Patel",
+"start_date": "2026-05-11",
+"end_date": "2027-05-11",
+"sum_insured": 300000.0,
+"basic_premium": 8552.81,
+"total_premium_paid": 10092.32
+}
+},
+{
+"id": 87,
+"img": "data/docs/lifed_img/087.jpg",
+"look": "e12cf3cc00d7f95b691242e36e9b84f4",
+"type": "policy",
+"damage": "clean",
+"fields": [
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_holder",
+"label": "policy holder",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "nominee",
+"label": "nominee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agent",
+"label": "agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "start_date",
+"label": "start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "end_date",
+"label": "end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "sum_insured",
+"label": "sum insured",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "basic_premium",
+"label": "basic premium",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_premium_paid",
+"label": "total premium paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"policy_number": "SGI3890145742",
+"policy_holder": "Gurpreet Verma",
+"nominee": "Arjun Singh",
+"agent": "Farhan Pillai",
+"start_date": "2026-10-19",
+"end_date": "2027-10-19",
+"sum_insured": 500000.0,
+"basic_premium": 7810.63,
+"total_premium_paid": 9216.54
+}
+},
+{
+"id": 88,
+"img": "data/sets/exam_life/088.png",
+"look": "e884b22ab89e125acc451e04c561755a",
+"type": "policy",
+"damage": "phone photo",
+"fields": [
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_holder",
+"label": "policy holder",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "nominee",
+"label": "nominee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agent",
+"label": "agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "start_date",
+"label": "start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "end_date",
+"label": "end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "sum_insured",
+"label": "sum insured",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "basic_premium",
+"label": "basic premium",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_premium_paid",
+"label": "total premium paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"policy_number": "SGI7008178391",
+"policy_holder": "Rohan Kulkarni",
+"nominee": "Ishaan Mehta",
+"agent": "Ishaan Kulkarni",
+"start_date": "2026-08-10",
+"end_date": "2027-08-10",
+"sum_insured": 750000.0,
+"basic_premium": 15633.79,
+"total_premium_paid": 18447.87
+}
+},
+{
+"id": 89,
+"img": "data/docs/lifed_img/089.jpg",
+"look": "e367bc8c5110e7c8b6859adf6b28cc61",
+"type": "policy",
+"damage": "photocopy",
+"fields": [
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_holder",
+"label": "policy holder",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "nominee",
+"label": "nominee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agent",
+"label": "agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "start_date",
+"label": "start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "end_date",
+"label": "end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "sum_insured",
+"label": "sum insured",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "basic_premium",
+"label": "basic premium",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_premium_paid",
+"label": "total premium paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"policy_number": "SGI9381724031",
+"policy_holder": "Pooja Khan",
+"nominee": "Sneha Yadav",
+"agent": "Divya Nair",
+"start_date": "2026-11-02",
+"end_date": "2027-11-02",
+"sum_insured": 1000000.0,
+"basic_premium": 13975.28,
+"total_premium_paid": 16490.83
+}
+},
+{
+"id": 90,
+"img": "data/docs/lifed_img/090.jpg",
+"look": "6e58ab9486a7c7ee942dffb98871906c",
+"type": "policy",
+"damage": "clean",
+"fields": [
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_holder",
+"label": "policy holder",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "nominee",
+"label": "nominee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agent",
+"label": "agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "start_date",
+"label": "start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "end_date",
+"label": "end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "sum_insured",
+"label": "sum insured",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "basic_premium",
+"label": "basic premium",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_premium_paid",
+"label": "total premium paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"policy_number": "SGI0183192059",
+"policy_holder": "Ishaan Mehta",
+"nominee": "Lakshmi Gupta",
+"agent": "Arjun Joshi",
+"start_date": "2026-03-23",
+"end_date": "2027-03-23",
+"sum_insured": 500000.0,
+"basic_premium": 12055.06,
+"total_premium_paid": 14224.97
+}
+},
+{
+"id": 91,
+"img": "data/sets/exam_life/091.png",
+"look": "49f9928b920194ca99c740b172b90478",
+"type": "policy",
+"damage": "phone photo",
+"fields": [
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_holder",
+"label": "policy holder",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "nominee",
+"label": "nominee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agent",
+"label": "agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "start_date",
+"label": "start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "end_date",
+"label": "end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "sum_insured",
+"label": "sum insured",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "basic_premium",
+"label": "basic premium",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_premium_paid",
+"label": "total premium paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"policy_number": "SGI0736327228",
+"policy_holder": "Pooja Patel",
+"nominee": "Lakshmi Yadav",
+"agent": "Arjun Singh",
+"start_date": "2026-10-18",
+"end_date": "2027-10-18",
+"sum_insured": 750000.0,
+"basic_premium": 11128.47,
+"total_premium_paid": 13131.59
+}
+},
+{
+"id": 92,
+"img": "data/docs/lifed_img/092.jpg",
+"look": "8315621dc1441ab1dbc54bdc5683411f",
+"type": "policy",
+"damage": "photocopy",
+"fields": [
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_holder",
+"label": "policy holder",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "nominee",
+"label": "nominee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agent",
+"label": "agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "start_date",
+"label": "start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "end_date",
+"label": "end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "sum_insured",
+"label": "sum insured",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "basic_premium",
+"label": "basic premium",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_premium_paid",
+"label": "total premium paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"policy_number": "SGI9425613416",
+"policy_holder": "Kavya Verma",
+"nominee": "Ishaan Pillai",
+"agent": "Vikram Kulkarni",
+"start_date": "2026-06-08",
+"end_date": "2027-06-08",
+"sum_insured": 1000000.0,
+"basic_premium": 18087.03,
+"total_premium_paid": 21342.7
+}
+},
+{
+"id": 93,
+"img": "data/docs/lifed_img/093.jpg",
+"look": "a8504f76457b1e3f6727cc91fd7ccad6",
+"type": "policy",
+"damage": "clean",
+"fields": [
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_holder",
+"label": "policy holder",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "nominee",
+"label": "nominee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agent",
+"label": "agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "start_date",
+"label": "start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "end_date",
+"label": "end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "sum_insured",
+"label": "sum insured",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "basic_premium",
+"label": "basic premium",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_premium_paid",
+"label": "total premium paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"policy_number": "SGI9191460030",
+"policy_holder": "Naveen Kulkarni",
+"nominee": "Vikram Singh",
+"agent": "Pooja Singh",
+"start_date": "2026-12-20",
+"end_date": "2027-12-20",
+"sum_insured": 500000.0,
+"basic_premium": 12512.22,
+"total_premium_paid": 14764.42
+}
+},
+{
+"id": 94,
+"img": "data/docs/lifed_img/094.jpg",
+"look": "91161dcd1141fd14835744077510aaf3",
+"type": "policy",
+"damage": "photocopy",
+"fields": [
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_holder",
+"label": "policy holder",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "nominee",
+"label": "nominee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agent",
+"label": "agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "start_date",
+"label": "start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "end_date",
+"label": "end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "sum_insured",
+"label": "sum insured",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "basic_premium",
+"label": "basic premium",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_premium_paid",
+"label": "total premium paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"policy_number": "SGI2010001655",
+"policy_holder": "Kavya Bose",
+"nominee": "Vikram Patel",
+"agent": "Farhan Joshi",
+"start_date": "2026-11-20",
+"end_date": "2027-11-20",
+"sum_insured": 500000.0,
+"basic_premium": 11549.76,
+"total_premium_paid": 13628.72
+}
+},
+{
+"id": 95,
+"img": "data/sets/exam_life/095.png",
+"look": "26d1ca1564838ec3e1c8695acb1b9d89",
+"type": "policy",
+"damage": "phone photo",
+"fields": [
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_holder",
+"label": "policy holder",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "nominee",
+"label": "nominee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agent",
+"label": "agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "start_date",
+"label": "start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "end_date",
+"label": "end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "sum_insured",
+"label": "sum insured",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "basic_premium",
+"label": "basic premium",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_premium_paid",
+"label": "total premium paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"policy_number": "SGI1119397904",
+"policy_holder": "Kavya Das",
+"nominee": "Vikram Bose",
+"agent": "Rohan Patel",
+"start_date": "2026-04-16",
+"end_date": "2027-04-16",
+"sum_insured": 300000.0,
+"basic_premium": 6879.99,
+"total_premium_paid": 8118.39
+}
+},
+{
+"id": 96,
+"img": "data/docs/lifed_img/096.jpg",
+"look": "3d37fa9b4f3c97c3292a77f9d8d38ab3",
+"type": "policy",
+"damage": "clean",
+"fields": [
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_holder",
+"label": "policy holder",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "nominee",
+"label": "nominee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agent",
+"label": "agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "start_date",
+"label": "start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "end_date",
+"label": "end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "sum_insured",
+"label": "sum insured",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "basic_premium",
+"label": "basic premium",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_premium_paid",
+"label": "total premium paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"policy_number": "SGI9138695727",
+"policy_holder": "Ritu Kulkarni",
+"nominee": "Ritu Yadav",
+"agent": "Ritu Sharma",
+"start_date": "2026-12-26",
+"end_date": "2027-12-26",
+"sum_insured": 1000000.0,
+"basic_premium": 15974.76,
+"total_premium_paid": 18850.22
+}
+},
+{
+"id": 97,
+"img": "data/sets/exam_life/097.png",
+"look": "504a776d880fe0d9df8f806557949d32",
+"type": "policy",
+"damage": "phone photo",
+"fields": [
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_holder",
+"label": "policy holder",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "nominee",
+"label": "nominee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agent",
+"label": "agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "start_date",
+"label": "start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "end_date",
+"label": "end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "sum_insured",
+"label": "sum insured",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "basic_premium",
+"label": "basic premium",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_premium_paid",
+"label": "total premium paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"policy_number": "SGI1811380393",
+"policy_holder": "Farhan Nair",
+"nominee": "Tenzin Reddy",
+"agent": "Naveen Sharma",
+"start_date": "2026-08-10",
+"end_date": "2027-08-10",
+"sum_insured": 300000.0,
+"basic_premium": 6869.26,
+"total_premium_paid": 8105.73
+}
+},
+{
+"id": 98,
+"img": "data/docs/lifed_img/098.jpg",
+"look": "9d7350abf8038454d80e86ad88e0bcab",
+"type": "policy",
+"damage": "photocopy",
+"fields": [
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_holder",
+"label": "policy holder",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "nominee",
+"label": "nominee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agent",
+"label": "agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "start_date",
+"label": "start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "end_date",
+"label": "end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "sum_insured",
+"label": "sum insured",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "basic_premium",
+"label": "basic premium",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_premium_paid",
+"label": "total premium paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"policy_number": "SGI5188035623",
+"policy_holder": "Tenzin Bose",
+"nominee": "Sneha Reddy",
+"agent": "Meera Verma",
+"start_date": "2026-07-10",
+"end_date": "2027-07-10",
+"sum_insured": 300000.0,
+"basic_premium": 6856.75,
+"total_premium_paid": 8090.96
+}
+},
+{
+"id": 99,
+"img": "data/docs/lifed_img/099.jpg",
+"look": "e162eb36e0b1b211ffd4f12219a6bbb6",
+"type": "policy",
+"damage": "clean",
+"fields": [
+{
+"key": "policy_number",
+"label": "policy number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "policy_holder",
+"label": "policy holder",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "nominee",
+"label": "nominee",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "agent",
+"label": "agent",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "start_date",
+"label": "start date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "end_date",
+"label": "end date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "sum_insured",
+"label": "sum insured",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "basic_premium",
+"label": "basic premium",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "total_premium_paid",
+"label": "total premium paid",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"policy_number": "SGI9926588232",
+"policy_holder": "Ishaan Singh",
+"nominee": "Pooja Das",
+"agent": "Ishaan Pillai",
+"start_date": "2026-03-17",
+"end_date": "2027-03-17",
+"sum_insured": 300000.0,
+"basic_premium": 7595.47,
+"total_premium_paid": 8962.65
+}
+},
+{
+"id": 100,
+"img": "data/docs/lifed_img/100.jpg",
+"look": "8ab04f8a9794a95eed2cfd88ea4806a4",
+"type": "loan",
+"damage": "clean",
+"fields": [
+{
+"key": "applicant_name",
+"label": "applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_name",
+"label": "co-applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_phone",
+"label": "applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_phone",
+"label": "co-applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_monthly_income",
+"label": "applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "co_applicant_monthly_income",
+"label": "co-applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "application_number",
+"label": "application number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "loan_amount",
+"label": "loan amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose_of_loan",
+"label": "purpose of loan",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"applicant_name": "Vikram Pillai",
+"co_applicant_name": "Tenzin Bose",
+"applicant_phone": "9837131521",
+"co_applicant_phone": "8525661697",
+"applicant_monthly_income": 29000,
+"co_applicant_monthly_income": 73000,
+"application_number": "LN98947091",
+"loan_amount": 950000,
+"purpose_of_loan": "Education"
+}
+},
+{
+"id": 101,
+"img": "data/sets/exam_life/101.png",
+"look": "5aa5e9ef847b77912390ff0ae67f67c7",
+"type": "loan",
+"damage": "phone photo",
+"fields": [
+{
+"key": "applicant_name",
+"label": "applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_name",
+"label": "co-applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_phone",
+"label": "applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_phone",
+"label": "co-applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_monthly_income",
+"label": "applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "co_applicant_monthly_income",
+"label": "co-applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "application_number",
+"label": "application number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "loan_amount",
+"label": "loan amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose_of_loan",
+"label": "purpose of loan",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"applicant_name": "Tenzin Pillai",
+"co_applicant_name": "Ritu Iyer",
+"applicant_phone": "9576818438",
+"co_applicant_phone": "6878231679",
+"applicant_monthly_income": 79000,
+"co_applicant_monthly_income": 63000,
+"application_number": "LN45897068",
+"loan_amount": 100000,
+"purpose_of_loan": "Two wheeler"
+}
+},
+{
+"id": 102,
+"img": "data/docs/lifed_img/102.jpg",
+"look": "34020cbcabfd2ed6ed049c0029241955",
+"type": "loan",
+"damage": "clean",
+"fields": [
+{
+"key": "applicant_name",
+"label": "applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_name",
+"label": "co-applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_phone",
+"label": "applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_phone",
+"label": "co-applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_monthly_income",
+"label": "applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "co_applicant_monthly_income",
+"label": "co-applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "application_number",
+"label": "application number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "loan_amount",
+"label": "loan amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose_of_loan",
+"label": "purpose of loan",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"applicant_name": "Farhan Nair",
+"co_applicant_name": "Divya Khan",
+"applicant_phone": "9248105931",
+"co_applicant_phone": "7035336872",
+"applicant_monthly_income": 37000,
+"co_applicant_monthly_income": 76000,
+"application_number": "LN07592480",
+"loan_amount": 2150000,
+"purpose_of_loan": "Two wheeler"
+}
+},
+{
+"id": 103,
+"img": "data/sets/exam_life/103.png",
+"look": "40f6b3d160d5f763764774491d875012",
+"type": "loan",
+"damage": "phone photo",
+"fields": [
+{
+"key": "applicant_name",
+"label": "applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_name",
+"label": "co-applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_phone",
+"label": "applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_phone",
+"label": "co-applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_monthly_income",
+"label": "applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "co_applicant_monthly_income",
+"label": "co-applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "application_number",
+"label": "application number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "loan_amount",
+"label": "loan amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose_of_loan",
+"label": "purpose of loan",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"applicant_name": "Tenzin Pillai",
+"co_applicant_name": "Naveen Iyer",
+"applicant_phone": "8821271170",
+"co_applicant_phone": "8307291203",
+"applicant_monthly_income": 40000,
+"co_applicant_monthly_income": 21000,
+"application_number": "LN21948393",
+"loan_amount": 950000,
+"purpose_of_loan": "Small business"
+}
+},
+{
+"id": 104,
+"img": "data/docs/lifed_img/104.jpg",
+"look": "0bee8ca237fdfca0f54260bb79850ad5",
+"type": "loan",
+"damage": "photocopy",
+"fields": [
+{
+"key": "applicant_name",
+"label": "applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_name",
+"label": "co-applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_phone",
+"label": "applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_phone",
+"label": "co-applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_monthly_income",
+"label": "applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "co_applicant_monthly_income",
+"label": "co-applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "application_number",
+"label": "application number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "loan_amount",
+"label": "loan amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose_of_loan",
+"label": "purpose of loan",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"applicant_name": "Lakshmi Nair",
+"co_applicant_name": "Arjun Bose",
+"applicant_phone": "6300328744",
+"co_applicant_phone": "9427724078",
+"applicant_monthly_income": 51000,
+"co_applicant_monthly_income": 39000,
+"application_number": "LN09616843",
+"loan_amount": 2050000,
+"purpose_of_loan": "Education"
+}
+},
+{
+"id": 105,
+"img": "data/docs/lifed_img/105.jpg",
+"look": "4f394ca87eae4e571c41d23e008ba412",
+"type": "loan",
+"damage": "clean",
+"fields": [
+{
+"key": "applicant_name",
+"label": "applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_name",
+"label": "co-applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_phone",
+"label": "applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_phone",
+"label": "co-applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_monthly_income",
+"label": "applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "co_applicant_monthly_income",
+"label": "co-applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "application_number",
+"label": "application number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "loan_amount",
+"label": "loan amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose_of_loan",
+"label": "purpose of loan",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"applicant_name": "Naveen Pillai",
+"co_applicant_name": "Pooja Iyer",
+"applicant_phone": "7077758215",
+"co_applicant_phone": "6686309921",
+"applicant_monthly_income": 33000,
+"co_applicant_monthly_income": 70000,
+"application_number": "LN71664277",
+"loan_amount": 400000,
+"purpose_of_loan": "Education"
+}
+},
+{
+"id": 106,
+"img": "data/sets/exam_life/106.png",
+"look": "330342a462315b7df0231f2cf49e6543",
+"type": "loan",
+"damage": "phone photo",
+"fields": [
+{
+"key": "applicant_name",
+"label": "applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_name",
+"label": "co-applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_phone",
+"label": "applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_phone",
+"label": "co-applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_monthly_income",
+"label": "applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "co_applicant_monthly_income",
+"label": "co-applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "application_number",
+"label": "application number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "loan_amount",
+"label": "loan amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose_of_loan",
+"label": "purpose of loan",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"applicant_name": "Gurpreet Nair",
+"co_applicant_name": "Rohan Sharma",
+"applicant_phone": "6680359270",
+"co_applicant_phone": "9088530764",
+"applicant_monthly_income": 29000,
+"co_applicant_monthly_income": 36000,
+"application_number": "LN04364810",
+"loan_amount": 1150000,
+"purpose_of_loan": "Small business"
+}
+},
+{
+"id": 107,
+"img": "data/docs/lifed_img/107.jpg",
+"look": "21c4b73e286d0939e3ae0ca6c21b10c6",
+"type": "loan",
+"damage": "photocopy",
+"fields": [
+{
+"key": "applicant_name",
+"label": "applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_name",
+"label": "co-applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_phone",
+"label": "applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_phone",
+"label": "co-applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_monthly_income",
+"label": "applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "co_applicant_monthly_income",
+"label": "co-applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "application_number",
+"label": "application number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "loan_amount",
+"label": "loan amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose_of_loan",
+"label": "purpose of loan",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"applicant_name": "Sneha Sharma",
+"co_applicant_name": "Meera Sharma",
+"applicant_phone": "6954410283",
+"co_applicant_phone": "6174998615",
+"applicant_monthly_income": 76000,
+"co_applicant_monthly_income": 12000,
+"application_number": "LN49625130",
+"loan_amount": 1700000,
+"purpose_of_loan": "Medical"
+}
+},
+{
+"id": 108,
+"img": "data/docs/lifed_img/108.jpg",
+"look": "5afe90570fc470c523b7bf6a005970bf",
+"type": "loan",
+"damage": "clean",
+"fields": [
+{
+"key": "applicant_name",
+"label": "applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_name",
+"label": "co-applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_phone",
+"label": "applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_phone",
+"label": "co-applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_monthly_income",
+"label": "applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "co_applicant_monthly_income",
+"label": "co-applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "application_number",
+"label": "application number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "loan_amount",
+"label": "loan amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose_of_loan",
+"label": "purpose of loan",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"applicant_name": "Divya Pillai",
+"co_applicant_name": "Aarav Sharma",
+"applicant_phone": "8786529674",
+"co_applicant_phone": "8283855417",
+"applicant_monthly_income": 32000,
+"co_applicant_monthly_income": 70000,
+"application_number": "LN89505145",
+"loan_amount": 1975000,
+"purpose_of_loan": "Home repair"
+}
+},
+{
+"id": 109,
+"img": "data/docs/lifed_img/109.jpg",
+"look": "d222a1876758b1eaf049cb970f5d66f3",
+"type": "loan",
+"damage": "photocopy",
+"fields": [
+{
+"key": "applicant_name",
+"label": "applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_name",
+"label": "co-applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_phone",
+"label": "applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_phone",
+"label": "co-applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_monthly_income",
+"label": "applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "co_applicant_monthly_income",
+"label": "co-applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "application_number",
+"label": "application number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "loan_amount",
+"label": "loan amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose_of_loan",
+"label": "purpose of loan",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"applicant_name": "Kavya Bose",
+"co_applicant_name": "Naveen Joshi",
+"applicant_phone": "7786748979",
+"co_applicant_phone": "8949464680",
+"applicant_monthly_income": 83000,
+"co_applicant_monthly_income": 33000,
+"application_number": "LN87205457",
+"loan_amount": 2250000,
+"purpose_of_loan": "Two wheeler"
+}
+},
+{
+"id": 110,
+"img": "data/sets/exam_life/110.png",
+"look": "a11d864020c02a320a2159bd9bca092d",
+"type": "loan",
+"damage": "phone photo",
+"fields": [
+{
+"key": "applicant_name",
+"label": "applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_name",
+"label": "co-applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_phone",
+"label": "applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_phone",
+"label": "co-applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_monthly_income",
+"label": "applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "co_applicant_monthly_income",
+"label": "co-applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "application_number",
+"label": "application number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "loan_amount",
+"label": "loan amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose_of_loan",
+"label": "purpose of loan",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"applicant_name": "Meera Joshi",
+"co_applicant_name": "Naveen Kulkarni",
+"applicant_phone": "6891780199",
+"co_applicant_phone": "6705634706",
+"applicant_monthly_income": 23000,
+"co_applicant_monthly_income": 59000,
+"application_number": "LN06703432",
+"loan_amount": 1325000,
+"purpose_of_loan": "Home repair"
+}
+},
+{
+"id": 111,
+"img": "data/docs/lifed_img/111.jpg",
+"look": "c434ad2b299310101160cdc343a50cdc",
+"type": "loan",
+"damage": "clean",
+"fields": [
+{
+"key": "applicant_name",
+"label": "applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_name",
+"label": "co-applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_phone",
+"label": "applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_phone",
+"label": "co-applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_monthly_income",
+"label": "applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "co_applicant_monthly_income",
+"label": "co-applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "application_number",
+"label": "application number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "loan_amount",
+"label": "loan amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose_of_loan",
+"label": "purpose of loan",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"applicant_name": "Tenzin Mehta",
+"co_applicant_name": "Kavya Yadav",
+"applicant_phone": "8821128363",
+"co_applicant_phone": "8282223232",
+"applicant_monthly_income": 87000,
+"co_applicant_monthly_income": 51000,
+"application_number": "LN27688277",
+"loan_amount": 1075000,
+"purpose_of_loan": "Education"
+}
+},
+{
+"id": 112,
+"img": "data/sets/exam_life/112.png",
+"look": "b4726fa3fed479536e0a768da36ca54f",
+"type": "loan",
+"damage": "phone photo",
+"fields": [
+{
+"key": "applicant_name",
+"label": "applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_name",
+"label": "co-applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_phone",
+"label": "applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_phone",
+"label": "co-applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_monthly_income",
+"label": "applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "co_applicant_monthly_income",
+"label": "co-applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "application_number",
+"label": "application number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "loan_amount",
+"label": "loan amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose_of_loan",
+"label": "purpose of loan",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"applicant_name": "Vikram Sharma",
+"co_applicant_name": "Pooja Joshi",
+"applicant_phone": "9004284322",
+"co_applicant_phone": "7491904831",
+"applicant_monthly_income": 52000,
+"co_applicant_monthly_income": 64000,
+"application_number": "LN51785771",
+"loan_amount": 425000,
+"purpose_of_loan": "Two wheeler"
+}
+},
+{
+"id": 113,
+"img": "data/docs/lifed_img/113.jpg",
+"look": "da3a58e42458c3cbf93f9251b59b4275",
+"type": "loan",
+"damage": "photocopy",
+"fields": [
+{
+"key": "applicant_name",
+"label": "applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_name",
+"label": "co-applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_phone",
+"label": "applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_phone",
+"label": "co-applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_monthly_income",
+"label": "applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "co_applicant_monthly_income",
+"label": "co-applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "application_number",
+"label": "application number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "loan_amount",
+"label": "loan amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose_of_loan",
+"label": "purpose of loan",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"applicant_name": "Rohan Joshi",
+"co_applicant_name": "Ishaan Yadav",
+"applicant_phone": "7496248568",
+"co_applicant_phone": "7949472488",
+"applicant_monthly_income": 46000,
+"co_applicant_monthly_income": 70000,
+"application_number": "LN44905732",
+"loan_amount": 1525000,
+"purpose_of_loan": "Education"
+}
+},
+{
+"id": 114,
+"img": "data/docs/lifed_img/114.jpg",
+"look": "92418baafbc02fee2db3d98d01cd95bf",
+"type": "loan",
+"damage": "clean",
+"fields": [
+{
+"key": "applicant_name",
+"label": "applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_name",
+"label": "co-applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_phone",
+"label": "applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_phone",
+"label": "co-applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_monthly_income",
+"label": "applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "co_applicant_monthly_income",
+"label": "co-applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "application_number",
+"label": "application number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "loan_amount",
+"label": "loan amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose_of_loan",
+"label": "purpose of loan",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"applicant_name": "Ritu Nair",
+"co_applicant_name": "Aarav Reddy",
+"applicant_phone": "6601873459",
+"co_applicant_phone": "7925551836",
+"applicant_monthly_income": 21000,
+"co_applicant_monthly_income": 34000,
+"application_number": "LN74350463",
+"loan_amount": 1250000,
+"purpose_of_loan": "Medical"
+}
+},
+{
+"id": 115,
+"img": "data/docs/lifed_img/115.jpg",
+"look": "32e9e1fe4d90b8d64e0a1b0274b8d8aa",
+"type": "loan",
+"damage": "photocopy",
+"fields": [
+{
+"key": "applicant_name",
+"label": "applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_name",
+"label": "co-applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_phone",
+"label": "applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_phone",
+"label": "co-applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_monthly_income",
+"label": "applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "co_applicant_monthly_income",
+"label": "co-applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "application_number",
+"label": "application number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "loan_amount",
+"label": "loan amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose_of_loan",
+"label": "purpose of loan",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"applicant_name": "Rohan Pillai",
+"co_applicant_name": "Gurpreet Verma",
+"applicant_phone": "9813937824",
+"co_applicant_phone": "6274877960",
+"applicant_monthly_income": 39000,
+"co_applicant_monthly_income": 80000,
+"application_number": "LN60125606",
+"loan_amount": 125000,
+"purpose_of_loan": "Two wheeler"
+}
+},
+{
+"id": 116,
+"img": "data/sets/exam_life/116.png",
+"look": "6c6126744088f7522351671e541359e7",
+"type": "loan",
+"damage": "phone photo",
+"fields": [
+{
+"key": "applicant_name",
+"label": "applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_name",
+"label": "co-applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_phone",
+"label": "applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_phone",
+"label": "co-applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_monthly_income",
+"label": "applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "co_applicant_monthly_income",
+"label": "co-applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "application_number",
+"label": "application number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "loan_amount",
+"label": "loan amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose_of_loan",
+"label": "purpose of loan",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"applicant_name": "Vikram Nair",
+"co_applicant_name": "Gurpreet Das",
+"applicant_phone": "8164777407",
+"co_applicant_phone": "9266193155",
+"applicant_monthly_income": 61000,
+"co_applicant_monthly_income": 73000,
+"application_number": "LN99419604",
+"loan_amount": 1450000,
+"purpose_of_loan": "Education"
+}
+},
+{
+"id": 117,
+"img": "data/docs/lifed_img/117.jpg",
+"look": "128e1c377a1643dc60191ac24b761185",
+"type": "loan",
+"damage": "clean",
+"fields": [
+{
+"key": "applicant_name",
+"label": "applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_name",
+"label": "co-applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_phone",
+"label": "applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_phone",
+"label": "co-applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_monthly_income",
+"label": "applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "co_applicant_monthly_income",
+"label": "co-applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "application_number",
+"label": "application number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "loan_amount",
+"label": "loan amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose_of_loan",
+"label": "purpose of loan",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"applicant_name": "Naveen Verma",
+"co_applicant_name": "Naveen Gupta",
+"applicant_phone": "8647368464",
+"co_applicant_phone": "6182068133",
+"applicant_monthly_income": 84000,
+"co_applicant_monthly_income": 75000,
+"application_number": "LN77064513",
+"loan_amount": 125000,
+"purpose_of_loan": "Home repair"
+}
+},
+{
+"id": 118,
+"img": "data/sets/exam_life/118.png",
+"look": "d7762e89723e438b6c80dc62e4667812",
+"type": "loan",
+"damage": "phone photo",
+"fields": [
+{
+"key": "applicant_name",
+"label": "applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_name",
+"label": "co-applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_phone",
+"label": "applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_phone",
+"label": "co-applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_monthly_income",
+"label": "applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "co_applicant_monthly_income",
+"label": "co-applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "application_number",
+"label": "application number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "loan_amount",
+"label": "loan amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose_of_loan",
+"label": "purpose of loan",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"applicant_name": "Vikram Reddy",
+"co_applicant_name": "Vikram Mehta",
+"applicant_phone": "7370812623",
+"co_applicant_phone": "9737458703",
+"applicant_monthly_income": 73000,
+"co_applicant_monthly_income": 68000,
+"application_number": "LN16154269",
+"loan_amount": 2175000,
+"purpose_of_loan": "Home repair"
+}
+},
+{
+"id": 119,
+"img": "data/docs/lifed_img/119.jpg",
+"look": "7daf82b14e3ee287b7c8ad640bfd6a0c",
+"type": "loan",
+"damage": "photocopy",
+"fields": [
+{
+"key": "applicant_name",
+"label": "applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_name",
+"label": "co-applicant name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_phone",
+"label": "applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "co_applicant_phone",
+"label": "co-applicant phone",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "applicant_monthly_income",
+"label": "applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "co_applicant_monthly_income",
+"label": "co-applicant monthly income",
+"kind": "text",
+"true": "amount"
+},
+{
+"key": "application_number",
+"label": "application number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "loan_amount",
+"label": "loan amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "purpose_of_loan",
+"label": "purpose of loan",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"applicant_name": "Rohan Yadav",
+"co_applicant_name": "Arjun Nair",
+"applicant_phone": "7956767643",
+"co_applicant_phone": "7346256184",
+"applicant_monthly_income": 43000,
+"co_applicant_monthly_income": 45000,
+"application_number": "LN76547490",
+"loan_amount": 2100000,
+"purpose_of_loan": "Small business"
+}
+}
+]

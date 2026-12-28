@@ -1,0 +1,22 @@
+Version 6, locked 28 December 2026 18:06 IST, before any of the 510 sealed pages or the 100 Korean receipts was scored.
+Learned on {'strict': {'target': 0.002, 'accepted': 2860, 'wrong': 5, 'values': 5454}, 'careful': {'target': 0.01, 'accepted': 4095, 'wrong': 40, 'values': 5454}, 'fast': {'target': 0.02, 'accepted': 4632, 'wrong': 92, 'values': 5454}}
+1e6a6c87247951eb607f915ee8e51c2cc7e3de38d38295bc60c3a36a3ec7e1b6  verify/trust.json
+32a2920f29a2de03c9ccd77e483aa64f65e62235f22e7bbcb4c8b0850d2a8426  check.py
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  verify/__init__.py
+130c48583fb4f6c8bb12a498a911af9a74c1cd2e8667ad7a33847cf809f08de0  verify/client.py
+d0d2327379320ad8c7184af607c8ed7cf89981fd2eaceaa5a463a8340395faf9  verify/decide.py
+e83f953548535bcc3d885290f66d635bf43f5c24e440d05bfaf53da965471f81  verify/flatten.py
+b6d9c9c163ede5685529bd6fd3edaf054a9fa8359c295230e658188b31980764  verify/general.py
+a16a1b317e4c07c42410b64f0d8fa07fe67fd86688d4136d2c8ccb5c783dd5c6  verify/known.py
+4521b9dde49c4a05468c3541bce6acdeffc003772b4a6cd41382c647701c559f  verify/normalize.py
+e7b196052736829425fd7046dc1612fe886ef76f0c0a43d028b6b63d28def158  verify/signals.py
+bea90e5cd987cada15310e22ea4bd221c8a2da5e50a97bf299858695b3319ef5  verify/trust.py
+547afb49983937ac242563f88e443b2e77ade19bea5612d0e09d7a888e73c06e  verify/vote.py
+308091b5534a50b2083e42a4e341f01c48c94b267804131f04a484bca69d0f6c  verify/whose.py
+a037cfcc90bc365bf72052ff487424d8e4e7d7dd11ea61cbd5277a4bd9a240e7  eval/sets.py
+c00c4b0bd8374c3a0a3c5fe346a1254063a91190fb28450da1c6bd16955e6519  eval/score.py
+bc8c222bdfbbaad98f2305adf7b56a7f60932303be2e3988e35c307f0b2bb8b3  eval/learn6.py
+53a11aa51c573e83b26b8b54cd959bc9ffb060608cf805b80b8b0d61572b5804  eval/errata.json
+
+Sealed pages: scored once, output in v6_sealed_once.txt. In that first scoring the Korean receipts show 56 wrong. 49 of these are dates and times that were read exactly as printed (26.09.09, 08:31:00) and written differently on the answer sheet (2026-09-09, 08:31). The comparison in eval/score.py was corrected, the tool was not changed: 7 are really wrong.
+Version 6.1, 28 December 2026 18:50 IST, after the scoring: one rule of version 5 was put back. When a paper shows two values that both fit the question (two people, two phone numbers), the tool always asks. This can only send more values to a person, never fewer. All tables show version 6.1.

@@ -1,0 +1,19 @@
+<section class="lead tight"><h1>Drop in your own paper.</h1><p>A bill, a form, a report, a photo from your phone. The AI reads it, we check it, and you see what you can trust.</p></section>
+<section id="try">
+  <div class="desk">
+    <div>
+      <div class="drop" id="drop" tabindex="0" role="button" aria-label="Choose a paper from your device"><div id="empty"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 6h25l13 13v39H14z"/><path d="M39 6v13h13M33 48V29M25 37l8-8 8 8"/></svg><b>Drop it here</b><span>or press to choose. PDF, JPG, PNG or WebP.</span></div><img id="tp" alt="" hidden><embed id="pdf" type="application/pdf" hidden></div>
+      <input type="file" id="file" accept="image/jpeg,image/png,image/webp,application/pdf" hidden>
+      <div class="under2"><button class="link" id="change" type="button" hidden>Choose another paper</button></div>
+      <p class="or">No paper at hand? Use one of ours:</p><div class="tabs" id="tabs"></div>
+    </div>
+    <div>
+      <label for="want">What should we look for?</label><p class="hint" id="wh">Say it your way, with commas between. Leave it empty to read everything.</p>
+      <textarea id="want" rows="2" aria-describedby="wh" placeholder="patient name, balance due, discharge date"></textarea>
+      <div class="goes"><button class="btn" id="go" type="button" disabled>Read this paper</button><span id="live" class="live" role="status"></span></div>
+      <p class="tally" id="tally" aria-live="polite"></p><div class="modes" id="modes" role="radiogroup" aria-label="How careful should it be?" hidden><button type="button" role="radio" data-m="strict">Strict</button><button type="button" role="radio" data-m="careful">Careful</button><button type="button" role="radio" data-m="fast">Fast</button><span id="msay"></span></div><ul class="rows" id="rows"></ul>
+      <p class="note" id="note"></p>
+    </div>
+  </div>
+</section>
+<section class="own"><h2>What happens to your paper?</h2><p>It goes to our machine, is read once, and is not stored. Still, please cover ID numbers, bank details and anything private. For papers that must not leave your office, run the tool on your own machine.</p><a class="link" href="{r}code/">How to run it yourself</a></section>

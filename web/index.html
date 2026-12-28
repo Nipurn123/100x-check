@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>100X Check</title>
+<style>
+:root{--ledger:#dce8df;--sheet:#fff;--ink:#16233f;--soft:#52607a;--rule:#b4c9bb;--ok:#0b6b43;--look:#b3261e;--blank:#553a98;--press:#16233f}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ledger);color:var(--ink);font:17px/1.5 Seravek,"Gill Sans Nova",Ubuntu,Calibri,"Noto Sans",sans-serif}
+h1,h2,p,ul{margin:0}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #2f63d6;outline-offset:2px}
+header{padding:22px clamp(16px,4vw,48px) 26px}.brand{font-weight:700;font-size:19px}
+h1{font-size:clamp(30px,4.6vw,54px);line-height:1.08;font-weight:700;letter-spacing:-.022em;margin:16px 0 12px;max-width:20ch;text-wrap:balance}header p:last-child{color:var(--soft);max-width:62ch;font-size:19px}
+main{display:grid;grid-template-columns:minmax(300px,5fr) minmax(340px,6fr);gap:clamp(18px,3vw,40px);padding:0 clamp(16px,4vw,48px) 56px;align-items:start}
+.paper{position:sticky;top:18px}
+.drop{display:grid;place-items:center;width:100%;min-height:min(68vh,640px);background:var(--sheet);border:2px dashed var(--rule);cursor:pointer;text-align:center;padding:18px;transition:border-color .15s}
+.drop.over,.drop:hover{border-color:var(--ink)}.drop.has{border-style:solid;padding:10px;cursor:default}
+.drop img{display:block;max-width:100%;max-height:74vh;object-fit:contain}
+.drop embed{width:100%;height:70vh;border:0}.drop b{display:block;font-size:21px}.drop span{color:var(--soft)}
+.under{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin-top:12px}
+.under span{color:var(--soft)}
+.quiet{background:none;border:0;border-bottom:1.5px solid var(--ink);padding:2px 1px;cursor:pointer}.quiet:hover{color:#2f63d6;border-color:#2f63d6}
+label.big{display:block;font-weight:700;font-size:19px;margin-bottom:2px}.hint{color:var(--soft);margin-bottom:8px}
+textarea{width:100%;min-height:84px;font:inherit;color:inherit;background:var(--sheet);border:1.5px solid var(--ink);padding:10px 12px;resize:vertical}
+.go{margin-top:10px;background:var(--press);color:#fff;border:0;padding:12px 24px;font-weight:700;font-size:18px;cursor:pointer}.go:hover{background:#263a68}.go:disabled{background:#8b96ab;cursor:default}
+#say{margin:22px 0 6px;font-size:22px;font-weight:700;line-height:1.3;min-height:1.3em;text-wrap:balance}#say.err{color:var(--look);font-size:18px}
+#rows{list-style:none;padding:0;background:var(--sheet)}
+#rows:not(:empty){border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+#rows>li{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:13px 16px;border-top:1px solid var(--rule)}#rows>li:first-child{border-top:0}
+.name{color:var(--soft);font-size:16px}.val{font-size:21px;font-weight:700;overflow-wrap:anywhere;line-height:1.3}
+.stamp{grid-row:1/3;grid-column:2;align-self:center;justify-self:end;border:2.5px solid;border-radius:5px;padding:3px 11px;font-weight:700;transform:rotate(-4deg);white-space:nowrap;min-width:112px;text-align:center}
+.accept .stamp{color:var(--ok)}.review .stamp{color:var(--look)}.blank .stamp{color:var(--blank)}.wait .stamp{color:var(--soft);border-style:dashed;transform:none}.wait .val{color:var(--soft)}.done .stamp{color:var(--ok);border-style:double;border-width:5px}
+.why{grid-column:1/-1;color:var(--soft);font-size:16px;margin-top:3px}.why summary{cursor:pointer;width:max-content}.why ul{padding-left:20px}.review .why,.blank .why{color:var(--ink)}
+.fix{grid-column:1/-1;display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}.fix input{flex:1 1 200px;min-width:0;border:1.5px solid var(--ink);padding:7px 10px;background:#fff;font-weight:700}
+.fix button{border:1.5px solid var(--ink);background:#fff;padding:7px 14px;cursor:pointer;font-weight:700}.fix button:hover{background:var(--ink);color:#fff}
+.pick{grid-column:1/-1;margin-top:8px}.pick p{font-weight:700;margin-bottom:6px}.pick button{display:grid;width:100%;text-align:left;background:#fff;border:1.5px solid var(--ink);padding:8px 12px;margin-top:-1.5px;cursor:pointer}.pick button b{font-size:18px;overflow-wrap:anywhere}.pick button span{color:var(--soft);font-size:16px}.pick button:hover,.pick button:hover span{background:var(--ink);color:#fff}
+#after{margin-top:14px}
+#record{background:var(--sheet);padding:44px clamp(16px,4vw,48px) 64px}#record h2{font-size:clamp(25px,3vw,36px);line-height:1.15;letter-spacing:-.015em;max-width:26ch;text-wrap:balance}#record>p{color:var(--soft);max-width:68ch;margin:10px 0 26px}
+.kinds{columns:2;column-gap:clamp(28px,5vw,72px);list-style:none;padding:0}.kinds li{break-inside:avoid;display:grid;grid-template-columns:minmax(0,1fr) 92px 3.2em;gap:2px 14px;align-items:center;padding:8px 0;border-top:1px solid var(--rule)}
+.kinds .bar{height:12px;background:#e3ece6}.kinds .bar i{display:block;height:100%;background:var(--ok)}.kinds b{text-align:right;font-variant-numeric:tabular-nums}.kinds small{grid-column:1/-1;color:var(--soft);font-size:15px}.kinds small.bad{color:var(--look)}
+@media(max-width:860px){.kinds{columns:1}}[hidden]{display:none!important}
+@media(max-width:860px){main{grid-template-columns:1fr}.paper{position:static}.drop{min-height:230px}.drop img{max-height:52vh}}
+@media(prefers-reduced-motion:no-preference){.stamp.new{animation:st .22s cubic-bezier(.2,1.6,.5,1) both}@keyframes st{from{transform:rotate(-4deg) scale(1.7);opacity:0}}}
+</style></head><body>
+<header><p class="brand">100X Check</p><h1>Drop in any paper. It tells you what you can trust.</h1><p>Bills, forms, reports, photos, scans. Each value comes back as accepted, or marked for a person to look at. Your papers stay on this machine.</p></header>
+<main>
+<section class="paper" aria-label="Your paper">
+ <div class="drop" id="drop" tabindex="0" role="button" aria-label="Choose a picture of a paper"><div id="empty"><b>Drop a photo or scan here</b><span>or press to choose one. PDF, JPG, PNG or WebP.</span></div><img id="pic" alt="The paper you chose" hidden><embed id="pdf" type="application/pdf" hidden></div>
+ <input type="file" id="file" accept="image/jpeg,image/png,image/webp,application/pdf" hidden>
+ <div class="under"><button class="quiet" id="change" hidden>Choose another paper</button><span id="try">Or try one of ours:</span><span id="samples" class="under" style="margin:0"></span></div>
+</section>
+<section aria-label="Results">
+ <label class="big" for="want">What should we look for?</label><p class="hint" id="h">Write it the way you would say it, with commas between. Leave it empty to read everything.</p>
+ <textarea id="want" aria-describedby="h" placeholder="patient name, balance due, discharge date"></textarea>
+ <button class="go" id="go" disabled>Read this paper</button>
+ <p id="say" role="status" aria-live="polite"></p><p id="modes" class="under" role="group" aria-label="How careful should it be?" hidden><button class="quiet" type="button" data-m="strict">Strict</button><button class="quiet" type="button" data-m="careful">Careful</button><button class="quiet" type="button" data-m="fast">Fast</button></p><ul id="rows"></ul>
+ <div id="after" hidden><button class="quiet" id="csv">Download as a spreadsheet</button></div>
+</section></main>
+<section id="record" hidden aria-labelledby="rh"><h2 id="rh"></h2><p id="rp"></p><ul class="kinds" id="kinds"></ul></section>
+<script>
+const $=i=>document.getElementById(i),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+let image=null,vals=[],fname="paper",run=0;
+const blobOf=u=>{const b=atob(u.split(",")[1]),a=new Uint8Array(b.length);for(let i=0;i<b.length;i++)a[i]=b.charCodeAt(i);return new Blob([a],{type:"application/pdf"})};
+function show(url,name){image=url;fname=name;const P=url.startsWith("data:application/pdf");$("pic").hidden=P;$("pdf").hidden=!P;if(P)$("pdf").src=URL.createObjectURL(blobOf(url));else $("pic").src=url;$("empty").hidden=true;$("drop").classList.add("has");$("change").hidden=false;$("go").disabled=false;vals=[];$("modes").hidden=true;$("rows").textContent="";$("say").textContent="";$("say").className="";$("after").hidden=true;run++}
+const load=b=>new Promise((y,n)=>{const r=new FileReader();r.onload=()=>y(r.result);r.onerror=n;r.readAsDataURL(b)});
+async function take(f){if(!f)return;if(!/^(image\/(jpeg|png|webp)|application\/pdf)$/.test(f.type))return fail("We cannot open this file. Use a PDF, JPG, PNG or WebP.");show(await load(f),f.name.replace(/\.\w+$/,""))}
+function fail(t){$("say").className="err";$("say").textContent=t}
+const open_=()=>$("file").click();
+$("drop").onclick=()=>{if(!image)open_()};$("drop").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open_()}};$("change").onclick=open_;$("file").onchange=e=>{take(e.target.files[0]);e.target.value=""};
+["dragover","dragleave","drop"].forEach(n=>addEventListener(n,e=>{e.preventDefault();$("drop").classList.toggle("over",n==="dragover");if(n==="drop")take(e.dataTransfer.files[0])}));
+const again=n=>fetch("/api/samples").then(r=>r.json()).then(S=>{$("try").hidden=!S.length;S.forEach(s=>{const b=el("button","quiet",s.name);b.onclick=async()=>{const r=await fetch("/samples/"+s.file);show(await load(await r.blob()),s.name);$("want").value=s.fields.join(", ")};$("samples").append(b)})}).catch(()=>{$("try").hidden=true;if(n)setTimeout(()=>again(n-1),3000)});again(20);
+fetch("/api/results").then(r=>r.ok?r.json():null).then(R=>{if(!R||!R.kinds)return;const K=R.kinds,v=K.reduce((a,k)=>a+k.values,0),p=K.reduce((a,k)=>a+k.pages,0);$("rh").textContent=`Tested on ${K.length} kinds of paper, and here is every one`;
+ $("rp").textContent=`${p.toLocaleString("en-IN")} pages and ${v.toLocaleString("en-IN")} values with known answers. The bar shows how many values were accepted without a person. Under it you see how many of those were wrong. Where few are accepted, the rest went to a person instead of being guessed.`;
+ $("kinds").replaceChildren(...K.map(k=>{const li=el("li"),b=el("span","bar"),i=el("i");i.style.width=100*k.accepted/k.values+"%";b.append(i);li.append(el("span","",k.kind),b,el("b","",Math.round(100*k.accepted/k.values)+"%"),el("small",k.wrong?"bad":"",`${k.accepted} accepted, ${k.wrong?k.wrong+" wrong":"none wrong"}`));return li}));$("record").hidden=false}).catch(()=>{});
+const slips=(a,b)=>{a=a.toLowerCase();b=b.toLowerCase();let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const q=[i];for(let j=1;j<=b.length;j++)q[j]=Math.min(p[j]+1,q[j-1]+1,p[j-1]+(a[i-1]!==b[j-1]));p=q}return p[b.length]};
+const ask=C=>{const[a,b]=C;return C.length===2&&a.value.length>4&&slips(a.value,b.value)<=2&&!(a.whose&&b.whose&&a.whose!==b.whose)?"We read this in two ways. Which one is right?":`This paper shows ${C.length===2?"two":"more than one"}. Which one do you mean?`};
+let mode="careful",LIM=null;const judged=v=>{if(!LIM||v.value==null||v.done)return v;const ok=!v.hard&&v.trust>=LIM[mode];v.status=ok?"accept":"review";v.why=ok?v.yes:v.no;return v};
+const setMode=m=>{mode=m;[...$("modes").children].forEach(b=>{const on=b.dataset.m===m;b.setAttribute("aria-pressed",on);b.style.cssText=on?"background:var(--ink);color:#fff":""});vals.forEach(judged);$("rows").replaceChildren(...vals.map(row));if(vals.length)tally()};$("modes").onclick=e=>e.target.dataset.m&&setMode(e.target.dataset.m);
+function tally(){const n=k=>vals.filter(v=>v.status===k).length,a=n("accept"),d=vals.filter(v=>v.done).length,r=vals.filter(v=>v.status!=="accept"&&!v.done).length;
+ $("say").textContent=(a?`${a} of ${vals.length} accepted.`:"Nothing accepted.")+(r?` ${r} ${r>1?"need":"needs"} your eye.`:d?" You have checked the rest.":" Nothing left to check.")}
+function row(v,i){const k=v.done?"done":v.status==="accept"?"accept":v.status==="review"?"review":"blank",li=el("li",k);li.append(el("span","name",v.field+(v.page?`, page ${v.page}`:"")),el("span","val",v.value??"Nothing found"));
+ li.append(el("span","stamp"+(v.drawn?"":" new"),{accept:"Accepted",review:"Please check",blank:"Not on this paper",done:"You checked"}[k]));v.drawn=true;
+ if(k==="accept"){const d=el("details","why");d.append(el("summary","","Why we trust it"));d.append(ul(v.why));li.append(d)}
+ else if(k!=="done"){const set=x=>{v.was=v.value;v.value=x;v.done=true;li.replaceWith(row(v,i));tally()},C=v.choose||[];
+  if(C.length>1){const p=el("div","pick");p.append(el("p","",ask(C)));C.forEach(c=>{const b=el("button","");b.type="button";b.append(el("b","",c.value));if(c.whose)b.append(el("span","",c.whose));b.onclick=()=>set(c.value);p.append(b)});li.append(p)}
+  else li.append(ulw(v.why));const f=el("div","fix"),n=el("input"),two=C.length>1,b=el("button","",v.value==null||two?"Save what I see":"This is right");n.value=two?"":v.value??"";if(two)n.placeholder="Or type it yourself";n.setAttribute("aria-label","Correct value for "+v.field);n.oninput=()=>b.textContent=!two&&n.value===(v.value??"")&&v.value!=null?"This is right":"Save what I see";
+  b.onclick=()=>set(n.value.trim()||null);f.append(n,b);li.append(f)}
+ return li}
+function ul(a){const u=el("ul");a.forEach(w=>u.append(el("li","plain",w)));return u}
+function ulw(a){const d=el("div","why");d.textContent=a.slice(0,3).map(w=>w[0].toUpperCase()+w.slice(1)).join(". ")+".";return d}
+$("go").onclick=async()=>{const me=++run,fields=$("want").value.split(/[,\n]/).map(x=>x.trim()).filter(Boolean);
+ $("go").disabled=true;$("rows").textContent="";$("after").hidden=true;$("say").className="";let early=false;const t0=Date.now(),tick=()=>{$("say").textContent=(early?"Found these. Now checking each one.":"Patram is reading this paper.")+` ${Math.round((Date.now()-t0)/1000)} s`};tick();const T=setInterval(tick,1000);
+ try{const r=await fetch("/api/check",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({image,fields})});
+ const rd=r.body.getReader(),dec=new TextDecoder();let buf="",last=null;
+ const line=t=>{if(!t.trim())return;const d=JSON.parse(t);if(me!==run)return;if(d.early){early=true;$("rows").replaceChildren(...d.early.map(([f,v])=>{const li=el("li","wait");li.append(el("span","name",f),el("span","val",v??"Still looking"),el("span","stamp","Checking"));return li}));tick()}else last=d};
+ for(;;){const{value,done}=await rd.read();buf+=dec.decode(value||new Uint8Array(),{stream:!done});const L=buf.split("\n");buf=L.pop();L.forEach(line);if(done)break}line(buf);
+ if(me!==run)return;clearInterval(T);if(!last||last.error){$("rows").textContent="";return fail(last?last.error:"We lost the connection. Try again.")}vals=last.values;LIM=last.limits;$("modes").hidden=false;setMode(mode);$("after").hidden=false}
+ catch(e){if(me===run)fail("We lost the connection. Check that the app is still running, then try again.")}finally{clearInterval(T);$("go").disabled=false}};
+$("csv").onclick=()=>{const q=x=>{let s=String(x??"");if(/^[=+\-@]/.test(s)&&isNaN(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'},L=[["What","Value","Status","Why"],...vals.map(v=>[v.field,v.value,v.done?"checked by a person":v.status==="accept"?"accepted":v.status==="review"?"not checked yet":"not readable, not checked yet",v.why.join("; ")])];
+ const a=el("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+L.map(r=>r.map(q).join(",")).join("\r\n")],{type:"text/csv"}));a.download=fname+".csv";a.click();URL.revokeObjectURL(a.href)};
+</script></body></html>

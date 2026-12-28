@@ -1,0 +1,11 @@
+                                    pages  values  Patram is   accepted       to a   wrong  right when   95% sure
+                                                       right                person  let in    accepted      above
+
+real/russia                            80     320      63.7%      40.3%      59.7%       3      97.67%     94.10%   only 80 of 100 pages read
+   label seller name                   80      80      35.0%       1.2%      98.8%       0     100.00%      5.00%
+   label INN tax number                80      80      37.5%       6.2%      93.8%       0     100.00%     54.93%
+   label date                          80      80      90.0%      63.7%      36.3%       1      98.04%     91.03%
+   label total amount                  80      80      92.5%      90.0%      10.0%       2      97.22%     91.51%
+   let in: 51 total amount '-474.00' | official '474.00'
+   let in: 72 total amount '-610.00' | official '610.00'
+   let in: 79 date '12.10.25' | official '17.10.25'

@@ -1,0 +1,120 @@
+{
+ "learn/receipts": {
+  "173 total": [
+   "33.00",
+   "receipt prints Grand Total 33.00; the official 60.60 is the sub-total before the coupon"
+  ],
+  "146 total": [
+   "72.95",
+   "receipt prints Total 72.93 and TTL AFT RND 72.95; 72.95 is what was paid"
+  ],
+  "296 total": [
+   "3.90",
+   "receipt prints Grand Total 3.90, payment 5.00, change 1.10; the official 25.60 is the sub-total before the coupon"
+  ],
+  "297 total": [
+   "12.40",
+   "receipt prints Grand Total 12.40, payment 12.50, change 0.10; the official 21.60 is the sub-total before the coupon"
+  ],
+  "187 total": [
+   "RM24.00",
+   "receipt prints Total (Eat In) RM24.00, cash 30.00, change 6.00; the official 22.65 is Total-Excl-GST"
+  ]
+ },
+ "learn/photos": {
+  "4 iva_amount": [
+   "1,87",
+   "receipt prints IVA 23,00% 1,87; official 187 lost the comma"
+  ],
+  "5 total": [
+   "3,99",
+   "receipt prints TOTAL FATURA 3,99, cash 4,00, change 0,01; official 4,00 is the cash"
+  ],
+  "6 invoice_number": [
+   "6 8/44977",
+   "receipt prints Numero :6 8/44977; official dropped the 6"
+  ],
+  "15 date": [
+   "02.01.19",
+   "receipt prints 02.01.19 three times; official says 02.02.19"
+  ],
+  "23 company": [
+   "BRUNO FILIPE CARVALHO MORGADO",
+   "seller named at the top with their tax number; official gives the supermarket the shop stands in"
+  ],
+  "27 date": [
+   "2019-04-16",
+   "receipt prints 2019-04-16 twice; official says 2019-04-11"
+  ],
+  "29 iva_amount": [
+   "0.60",
+   "receipt prints IVA total 0.60 (0.29 + 0.31); official took the first line"
+  ],
+  "30 invoice_number": [
+   "FA T5/3121",
+   "official 35,00 is the total"
+  ],
+  "49 company": [
+   "Dia Portugal - Sup. Soc. Unip., Lda",
+   "full printed name; official shortened it"
+  ]
+ },
+ "learn/mixed": {
+  "28 accommodation_departure_time": [
+   "4:00 P.M.",
+   "the form prints the time 4:00 P.M.; the answer sheet joins it with the date printed elsewhere"
+  ],
+  "28 accommodation_arrival_time": [
+   "7:00 P.M.",
+   "same: time only at this label"
+  ],
+  "28 event_date": [
+   "FEBRUARY 19-21, 1980",
+   "the form prints a range; the answer sheet keeps the first day"
+  ]
+ },
+ "learn/photos6": {
+  "3 date": [
+   "2019-05-17",
+   "printed invoice date 2019-05-17; official 2019-05-16 is the day the goods were handed over"
+  ],
+  "18 iva_amount": [
+   "2,99",
+   "receipt prints IVA 23,00% 2,99; official 299 lost the comma"
+  ],
+  "26 invoice_number": [
+   "VD002.0019944",
+   "receipt prints VD002.0019944; official dropped the last digit"
+  ],
+  "89 total": [
+   "10,44",
+   "receipt prints TOTAL 10,44 and VISA 10,44; official 31,26 is the discount"
+  ],
+  "46 date": [
+   "2019-03-15",
+   "receipt prints 2019-03-15; official says 2019-05-13"
+  ],
+  "62 iva_amount": [
+   "1,84",
+   "receipt prints 23% 1,84; official 0,00 is the empty 0% line above it"
+  ],
+  "54 date": [
+   "15/11/2018",
+   "receipt prints Dt:15/11/2018; official says 15/01/2018"
+  ],
+  "42 iva_amount": [
+   "5,42",
+   "receipt prints IVA 23,00% 5,42; official 542 lost the comma"
+  ]
+ },
+ "learn/receipts6": {
+  "70 total": [
+   "12.40",
+   "receipt prints Grand Total 12.40, payment 12.50, change 0.10; the official 21.60 is the sub-total before the coupon"
+  ],
+  "43 total": [
+   "RM24.00",
+   "receipt prints Total (Eat In) RM24.00, cash 30.00, change 6.00; the official 22.65 is Total-Excl-GST"
+  ]
+ }
+}

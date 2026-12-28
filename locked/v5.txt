@@ -1,0 +1,19 @@
+Version 5.1, locked 26 December 2026 16:25 IST, before any exam page was scored with version 5.
+79b8b60bd2fd8d3b1983bf84566e24cf219eec11552dacc6b03365403c60f3c0  verify/limits.json
+08c3c97545ddd5964a849b4946ae27e4cdecd0af3826bfbe97b5281b1496d8e3  check.py
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  verify/__init__.py
+81e1061103b6a7bd2d6f943bd857f20f3b8a02211a3add52f520b52891d373b0  verify/client.py
+d0d2327379320ad8c7184af607c8ed7cf89981fd2eaceaa5a463a8340395faf9  verify/decide.py
+e83f953548535bcc3d885290f66d635bf43f5c24e440d05bfaf53da965471f81  verify/flatten.py
+35b640478c50b39390b9e8931fcdbf7bd79d8c02f18266f939ad50c6e61eac85  verify/general.py
+a16a1b317e4c07c42410b64f0d8fa07fe67fd86688d4136d2c8ccb5c783dd5c6  verify/known.py
+4521b9dde49c4a05468c3541bce6acdeffc003772b4a6cd41382c647701c559f  verify/normalize.py
+e7b196052736829425fd7046dc1612fe886ef76f0c0a43d028b6b63d28def158  verify/signals.py
+547afb49983937ac242563f88e443b2e77ade19bea5612d0e09d7a888e73c06e  verify/vote.py
+308091b5534a50b2083e42a4e341f01c48c94b267804131f04a484bca69d0f6c  verify/whose.py
+904890dd08157aed6b076747d0dc791c448e35f23cd01abd298d9ea6de9fea25  eval/sets.py
+c00c4b0bd8374c3a0a3c5fe346a1254063a91190fb28450da1c6bd16955e6519  eval/score.py
+51313538e524d0f6f0e4d17a7a18e07bf6a3181c8f9ddf3ceaedb88e884ed2fb  data/docs/life.json
+After the first scoring we found that our own answer sheet left out the title 'Dr.' that the papers print (57 values). The sheet was corrected, the tool was not changed. First scoring: exam_life_once.txt.
+After locking, one change for speed only: the picture is packed once instead of once per question. The same picture goes to Patram, no decision changes.
+26 December, evening: one fix after locking. 'Paid on: 10 Oct 2024' was taken for an amount because of the word 'paid'; the tool now sees that the answer is a date. All exams were scored again: no number changed (4,689 accepted, 47 wrong).

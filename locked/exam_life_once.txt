@@ -1,0 +1,71 @@
+                                    pages  values  Patram is   accepted       to a   wrong  right when   95% sure
+                                                       right                person  let in    accepted      above
+
+exam/life                             120    1100      93.4%      96.5%       3.5%      58      94.53%     93.24%
+   type hospital_bill                  20     180      86.1%      94.4%       5.6%      19      88.82%     84.03%
+   type lab_report                     20     180      88.3%      98.3%       1.7%      20      88.70%     84.01%
+   type discharge                      20     200      89.5%      97.0%       3.0%      19      90.21%     85.96%
+   type claim_form                     20     180     100.0%      97.2%       2.8%       0     100.00%     98.30%
+   type policy                         20     180      97.2%      93.9%       6.1%       0     100.00%     98.24%
+   type loan                           20     180      99.4%      97.8%       2.2%       0     100.00%     98.31%
+   damage clean                        43     394      93.9%      97.2%       2.8%      22      94.26%     91.90%
+   damage phone photo                  40     367      93.2%      96.7%       3.3%      21      94.08%     91.59%
+   damage photocopy                    37     339      92.9%      95.3%       4.7%      15      95.36%     92.94%
+   let in: 0 consulting doctor 'Dr. Lakshmi Yadav' | official 'Lakshmi Yadav'
+   let in: 1 consulting doctor 'Dr. Farhan Yadav' | official 'Farhan Yadav'
+   let in: 3 consulting doctor 'Dr. Lakshmi Das' | official 'Lakshmi Das'
+   let in: 4 consulting doctor 'Dr. Arjun Das' | official 'Arjun Das'
+   let in: 5 consulting doctor 'Dr. Lakshmi Singh' | official 'Lakshmi Singh'
+   let in: 6 consulting doctor 'Dr. Divya Verma' | official 'Divya Verma'
+   let in: 7 consulting doctor 'Dr. Meera Gupta' | official 'Meera Gupta'
+   let in: 8 consulting doctor 'Dr. Lakshmi Das' | official 'Lakshmi Das'
+   let in: 9 consulting doctor 'Dr. Rohan Gupta' | official 'Rohan Gupta'
+   let in: 10 consulting doctor 'Dr. Sneha Khan' | official 'Sneha Khan'
+   let in: 11 consulting doctor 'Dr. Arjun Joshi' | official 'Arjun Joshi'
+   let in: 12 consulting doctor 'Dr. Farhan Bose' | official 'Farhan Bose'
+   let in: 13 consulting doctor 'Dr. Rohan Khan' | official 'Rohan Khan'
+   let in: 14 consulting doctor 'Dr. Farhan Reddy' | official 'Farhan Reddy'
+   let in: 15 consulting doctor 'Dr. Ritu Bose' | official 'Ritu Bose'
+   let in: 16 consulting doctor 'Dr. Gurpreet Khan' | official 'Gurpreet Khan'
+   let in: 17 consulting doctor 'Dr. Pooja Bose' | official 'Pooja Bose'
+   let in: 18 consulting doctor 'Dr. Ishaan Pillai' | official 'Ishaan Pillai'
+   let in: 19 consulting doctor 'Dr. Arjun Verma' | official 'Arjun Verma'
+   let in: 20 referred by 'Dr. Tenzin Nair' | official 'Tenzin Nair'
+   let in: 21 referred by 'Dr. Divya Gupta' | official 'Divya Gupta'
+   let in: 22 referred by 'Dr. Divya Das' | official 'Divya Das'
+   let in: 23 referred by 'Dr. Tenzin Reddy' | official 'Tenzin Reddy'
+   let in: 24 referred by 'Dr. Aarav Singh' | official 'Aarav Singh'
+   let in: 26 referred by 'Dr. Aarav Sharma' | official 'Aarav Sharma'
+   let in: 27 referred by 'Dr. Sneha Singh' | official 'Sneha Singh'
+   let in: 28 referred by 'Dr. Lakshmi Yadav' | official 'Lakshmi Yadav'
+   let in: 29 referred by 'Dr. Farhan Yadav' | official 'Farhan Yadav'
+   let in: 30 referred by 'Dr. Pooja Sharma' | official 'Pooja Sharma'
+   let in: 31 referred by 'Dr. Lakshmi Yadav' | official 'Lakshmi Yadav'
+   let in: 32 referred by 'Dr. Meera Patel' | official 'Meera Patel'
+   let in: 33 referred by 'Dr. Lakshmi Sharma' | official 'Lakshmi Sharma'
+   let in: 34 referred by 'Dr. Arjun Das' | official 'Arjun Das'
+   let in: 35 referred by 'Dr. Kavya Bose' | official 'Kavya Bose'
+   let in: 36 referred by 'Dr. Ritu Khan' | official 'Ritu Khan'
+   let in: 37 referred by 'Dr. Vikram Mehta' | official 'Vikram Mehta'
+   let in: 37 reported on date '24.1.2026' | official '2026-11-24'
+   let in: 38 referred by 'Dr. Ishaan Verma' | official 'Ishaan Verma'
+   let in: 39 referred by 'Dr. Pooja Gupta' | official 'Pooja Gupta'
+   let in: 41 treating doctor 'Dr. Naveen Iyer' | official 'Naveen Iyer'
+   let in: 42 treating doctor 'Dr. Pooja Yadav' | official 'Pooja Yadav'
+   let in: 43 treating doctor 'Dr. Sneha Reddy' | official 'Sneha Reddy'
+   let in: 44 treating doctor 'Dr. Tenzin Sharma' | official 'Tenzin Sharma'
+   let in: 45 treating doctor 'Dr. Sneha Khan' | official 'Sneha Khan'
+   let in: 46 treating doctor 'Dr. Divya Iyer' | official 'Divya Iyer'
+   let in: 47 treating doctor 'Dr. Aarav Nair' | official 'Aarav Nair'
+   let in: 48 treating doctor 'Dr. Aarav Verma' | official 'Aarav Verma'
+   let in: 49 treating doctor 'Dr. Naveen Yadav' | official 'Naveen Yadav'
+   let in: 50 treating doctor 'Dr. Sneha Sharma' | official 'Sneha Sharma'
+   let in: 51 treating doctor 'Dr. Ritu Sharma' | official 'Ritu Sharma'
+   let in: 52 treating doctor 'Dr. Arjun Das' | official 'Arjun Das'
+   let in: 53 treating doctor 'Dr. Lakshmi Mehta' | official 'Lakshmi Mehta'
+   let in: 54 treating doctor 'Dr. Divya Pillai' | official 'Divya Pillai'
+   let in: 55 treating doctor 'Dr. Rohan Joshi' | official 'Rohan Joshi'
+   let in: 56 treating doctor 'Dr. Naveen Khan' | official 'Naveen Khan'
+   let in: 57 treating doctor 'Dr. Rohan Reddy' | official 'Rohan Reddy'
+   let in: 58 treating doctor 'Dr. Divya Khan' | official 'Divya Khan'
+   let in: 59 treating doctor 'Dr. Gurpreet Kulkarni' | official 'Gurpreet Kulkarni'

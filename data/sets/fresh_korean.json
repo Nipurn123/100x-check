@@ -1,0 +1,4602 @@
+[
+{
+"id": 0,
+"img": "data/sets/fresh_korean/000.png",
+"look": "db705f8cfe8b3411d2b32d2d8ec53d59",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "늘봄편의점 돈암점",
+"date": "2026-09-09",
+"time": "19:49",
+"total": 6500,
+"vat": 591
+}
+},
+{
+"id": 1,
+"img": "data/sets/fresh_korean/001.png",
+"look": "3a95fb8259000d8f169ecc09945934ae",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "모퉁이마켓 성북점",
+"date": "2026-09-25",
+"time": "22:49",
+"total": 12900,
+"vat": 1173
+}
+},
+{
+"id": 2,
+"img": "data/sets/fresh_korean/002.png",
+"look": "419985de6d2a26dc9a86160874593983",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "구름커피",
+"date": "2026-06-05",
+"time": "14:40",
+"total": 31900,
+"vat": 2900
+}
+},
+{
+"id": 3,
+"img": "data/sets/fresh_korean/003.png",
+"look": "c14eb86aedf16e7eb7e8d5a6206598d2",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "모퉁이마켓 성북점",
+"date": "2026-04-04",
+"time": "07:27",
+"total": 3000,
+"vat": 273
+}
+},
+{
+"id": 4,
+"img": "data/sets/fresh_korean/004.png",
+"look": "e7a8e9ff95e012998a2aab33a7458334",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "소담김밥",
+"date": "2026-01-11",
+"time": "16:15",
+"total": 55100,
+"vat": 5009
+}
+},
+{
+"id": 5,
+"img": "data/sets/fresh_korean/005.png",
+"look": "f03a31a6cdce2c5032e6d79f4e2a55b0",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "명동칼국수 삼선점",
+"date": "2026-09-18",
+"time": "21:42",
+"total": 9500,
+"vat": 864
+}
+},
+{
+"id": 6,
+"img": "data/sets/fresh_korean/006.png",
+"look": "d06101609a270b77fb806c9bcea1d0fc",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "카페 소란",
+"date": "2026-11-07",
+"time": "18:03",
+"total": 31000,
+"vat": 2818
+}
+},
+{
+"id": 7,
+"img": "data/sets/fresh_korean/007.png",
+"look": "8b587758b56f56d9dd08d0b51a27f076",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "우리동네 식자재마트",
+"date": "2026-03-05",
+"time": "11:34",
+"total": 63300,
+"vat": 5755
+}
+},
+{
+"id": 8,
+"img": "data/sets/fresh_korean/008.png",
+"look": "e81f27067f65dd67bb4fcb35d7826875",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "별빛24 혜화점",
+"date": "2026-09-03",
+"time": "11:21",
+"total": 8600,
+"vat": 782
+}
+},
+{
+"id": 9,
+"img": "data/v6/korean/test_00009.jpg",
+"look": "daaf0d31205126616ecd2d41fa686dd0",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "커피한잔 혜화",
+"date": "2026-04-02",
+"time": "09:22",
+"total": 8100,
+"vat": 736
+}
+},
+{
+"id": 10,
+"img": "data/sets/fresh_korean/010.png",
+"look": "e0888df4267d47f9e084cf6d44a8ff3a",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "카페 소란",
+"date": "2026-04-18",
+"time": "12:16",
+"total": 25900,
+"vat": 2355
+}
+},
+{
+"id": 11,
+"img": "data/sets/fresh_korean/011.png",
+"look": "89b9d532fec62d4d7dd4cc64c203489a",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "카페 소란",
+"date": "2026-06-21",
+"time": "19:14",
+"total": 19300,
+"vat": 1755
+}
+},
+{
+"id": 12,
+"img": "data/sets/fresh_korean/012.png",
+"look": "1889cebbdc1a2827f926b7d7228090c1",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "온기식당",
+"date": "2026-11-20",
+"time": "20:42",
+"total": 3800,
+"vat": 345
+}
+},
+{
+"id": 13,
+"img": "data/v6/korean/test_00013.jpg",
+"look": "8eee000af8409be771e7dd822707c9f7",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "달빛카페 성신여대점",
+"date": "2026-05-10",
+"time": "11:03",
+"total": 40600,
+"vat": 3691
+}
+},
+{
+"id": 14,
+"img": "data/sets/fresh_korean/014.png",
+"look": "fd4112800bd68ecec3e977c93b8a637a",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "별빛24 혜화점",
+"date": "2026-11-15",
+"time": "14:00",
+"total": 6400,
+"vat": 582
+}
+},
+{
+"id": 15,
+"img": "data/sets/fresh_korean/015.png",
+"look": "bd59744350dc39e496c9e52b26106bcb",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "명동칼국수 삼선점",
+"date": "2026-10-27",
+"time": "13:26",
+"total": 22400,
+"vat": 2036
+}
+},
+{
+"id": 16,
+"img": "data/sets/fresh_korean/016.png",
+"look": "7cb2c153ba4ab7caed1316733f022d5d",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "늘봄편의점 돈암점",
+"date": "2026-06-07",
+"time": "11:24",
+"total": 20100,
+"vat": 1827
+}
+},
+{
+"id": 17,
+"img": "data/sets/fresh_korean/017.png",
+"look": "2775be417e449690fbfabdc1850ebbd9",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "바다회관",
+"date": "2026-03-01",
+"time": "20:08",
+"total": 32000,
+"vat": 2909
+}
+},
+{
+"id": 18,
+"img": "data/sets/fresh_korean/018.png",
+"look": "580a5ea67acb2e8a535d1abd923f68aa",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "커피한잔 혜화",
+"date": "2026-05-19",
+"time": "19:38",
+"total": 5500,
+"vat": 500
+}
+},
+{
+"id": 19,
+"img": "data/sets/fresh_korean/019.png",
+"look": "f0c41cb8a896811b0cb414328b9d9fe7",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "명동칼국수 삼선점",
+"date": "2026-05-26",
+"time": "12:05",
+"total": 47600,
+"vat": 4327
+}
+},
+{
+"id": 20,
+"img": "data/sets/fresh_korean/020.png",
+"look": "5d7b07679d5f01e9f25927ff51f9bcf2",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "싱싱마트 정릉점",
+"date": "2026-04-13",
+"time": "08:31",
+"total": 62600,
+"vat": 5691
+}
+},
+{
+"id": 21,
+"img": "data/sets/fresh_korean/021.png",
+"look": "cce438df2cd18074ae1b66dafcdefb3d",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "우리동네 식자재마트",
+"date": "2026-09-28",
+"time": "18:51",
+"total": 92700,
+"vat": 8427
+}
+},
+{
+"id": 22,
+"img": "data/sets/fresh_korean/022.png",
+"look": "ef19c0a7f0604d1915e30b461a434789",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "오후세시 로스터리",
+"date": "2026-07-26",
+"time": "15:02",
+"total": 25700,
+"vat": 2336
+}
+},
+{
+"id": 23,
+"img": "data/sets/fresh_korean/023.png",
+"look": "5f1af807f038a5c2301b1068baffbaf4",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "모퉁이마켓 성북점",
+"date": "2026-04-10",
+"time": "18:00",
+"total": 16300,
+"vat": 1482
+}
+},
+{
+"id": 24,
+"img": "data/sets/fresh_korean/024.png",
+"look": "18da0d3261f99202f24649f63b9cf35e",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "싱싱마트 정릉점",
+"date": "2026-11-22",
+"time": "08:07",
+"total": 80300,
+"vat": 7300
+}
+},
+{
+"id": 25,
+"img": "data/sets/fresh_korean/025.png",
+"look": "d908829fcaa9c7fad73a45d6ddf067d4",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "우리동네 식자재마트",
+"date": "2026-08-24",
+"time": "10:02",
+"total": 83900,
+"vat": 7627
+}
+},
+{
+"id": 26,
+"img": "data/v6/korean/test_00026.jpg",
+"look": "8cb821e9dd02e68e1500f29d317137be",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "카페 소란",
+"date": "2026-02-27",
+"time": "14:22",
+"total": 18000,
+"vat": 1636
+}
+},
+{
+"id": 27,
+"img": "data/sets/fresh_korean/027.png",
+"look": "3733becc78aa8a660da37947d2ab03b0",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "구름커피",
+"date": "2026-09-08",
+"time": "08:32",
+"total": 10200,
+"vat": 927
+}
+},
+{
+"id": 28,
+"img": "data/sets/fresh_korean/028.png",
+"look": "ea523ddc9f4aff18086cf32456e68ed9",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "별빛24 혜화점",
+"date": "2026-06-22",
+"time": "19:09",
+"total": 12000,
+"vat": 1091
+}
+},
+{
+"id": 29,
+"img": "data/sets/fresh_korean/029.png",
+"look": "300b6a9fdba4aa4d01bea1d2de9e58e7",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "바다회관",
+"date": "2026-09-14",
+"time": "07:46",
+"total": 22500,
+"vat": 2045
+}
+},
+{
+"id": 30,
+"img": "data/sets/fresh_korean/030.png",
+"look": "ff8356f9c6a7dbe234dae169084d7b32",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "모퉁이마켓 성북점",
+"date": "2026-04-27",
+"time": "08:47",
+"total": 4200,
+"vat": 382
+}
+},
+{
+"id": 31,
+"img": "data/sets/fresh_korean/031.png",
+"look": "6d72e374c5628dc4d9500e54957886cb",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "할매국밥",
+"date": "2026-10-04",
+"time": "16:19",
+"total": 49400,
+"vat": 4491
+}
+},
+{
+"id": 32,
+"img": "data/sets/fresh_korean/032.png",
+"look": "ba1a83e87dd4e90903b5ab4b36fa45fa",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "맛있는 분식",
+"date": "2026-07-27",
+"time": "15:12",
+"total": 13000,
+"vat": 1182
+}
+},
+{
+"id": 33,
+"img": "data/sets/fresh_korean/033.png",
+"look": "d586e431a9ee1fd3e7baaecf21ee8a98",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "초록마트",
+"date": "2026-01-25",
+"time": "19:09",
+"total": 66100,
+"vat": 6009
+}
+},
+{
+"id": 34,
+"img": "data/sets/fresh_korean/034.png",
+"look": "8a3e132077b907e27ca5a1757240c35b",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "명동칼국수 삼선점",
+"date": "2026-07-04",
+"time": "17:35",
+"total": 37100,
+"vat": 3373
+}
+},
+{
+"id": 35,
+"img": "data/sets/fresh_korean/035.png",
+"look": "d559cf6534cf630290dc17a92012bb43",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "하루편의점 삼선점",
+"date": "2026-02-22",
+"time": "12:28",
+"total": 3900,
+"vat": 355
+}
+},
+{
+"id": 36,
+"img": "data/sets/fresh_korean/036.png",
+"look": "e5689da3a87445e1d1b53dafbaf8074b",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "알뜰마트",
+"date": "2026-02-17",
+"time": "09:03",
+"total": 28700,
+"vat": 2609
+}
+},
+{
+"id": 37,
+"img": "data/sets/fresh_korean/037.png",
+"look": "2dd9435bd7d221acb0ac738c525fd8de",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "늘봄편의점 돈암점",
+"date": "2026-08-30",
+"time": "16:39",
+"total": 9800,
+"vat": 891
+}
+},
+{
+"id": 38,
+"img": "data/sets/fresh_korean/038.png",
+"look": "8795c04155967cb4dd82172ed5d4516c",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "명동칼국수 삼선점",
+"date": "2026-06-15",
+"time": "09:10",
+"total": 37900,
+"vat": 3445
+}
+},
+{
+"id": 39,
+"img": "data/sets/fresh_korean/039.png",
+"look": "dc34c96dc195a58c9381a780bfac7e56",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "달빛카페 성신여대점",
+"date": "2026-09-13",
+"time": "08:23",
+"total": 23200,
+"vat": 2109
+}
+},
+{
+"id": 40,
+"img": "data/sets/fresh_korean/040.png",
+"look": "8d322501db19e05de9210e01835197f9",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "초록마트",
+"date": "2026-04-15",
+"time": "21:35",
+"total": 14600,
+"vat": 1327
+}
+},
+{
+"id": 41,
+"img": "data/v6/korean/test_00041.jpg",
+"look": "5331ef5c71ca5099b5695062015b56de",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "별빛24 혜화점",
+"date": "2026-04-23",
+"time": "19:45",
+"total": 11000,
+"vat": 1000
+}
+},
+{
+"id": 42,
+"img": "data/sets/fresh_korean/042.png",
+"look": "a7c7620de9de8c5aa5428f75a68a43b9",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "별빛24 혜화점",
+"date": "2026-06-21",
+"time": "10:56",
+"total": 17100,
+"vat": 1555
+}
+},
+{
+"id": 43,
+"img": "data/sets/fresh_korean/043.png",
+"look": "d740fec64c742d0cb47389ed1d27d8de",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "행복마트 삼선점",
+"date": "2026-09-07",
+"time": "16:47",
+"total": 24800,
+"vat": 2255
+}
+},
+{
+"id": 44,
+"img": "data/sets/fresh_korean/044.png",
+"look": "5b23415f667329d8ae1d43854466c46a",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "명동칼국수 삼선점",
+"date": "2026-07-11",
+"time": "08:48",
+"total": 13300,
+"vat": 1209
+}
+},
+{
+"id": 45,
+"img": "data/sets/fresh_korean/045.png",
+"look": "beef205c554ee41212d02c406cbaeb4e",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "커피한잔 혜화",
+"date": "2026-04-03",
+"time": "09:23",
+"total": 12600,
+"vat": 1145
+}
+},
+{
+"id": 46,
+"img": "data/sets/fresh_korean/046.png",
+"look": "7f6b69f3be374fc3de25a98bfb468bd9",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "커피한잔 혜화",
+"date": "2026-07-15",
+"time": "22:38",
+"total": 31800,
+"vat": 2891
+}
+},
+{
+"id": 47,
+"img": "data/sets/fresh_korean/047.png",
+"look": "607b235b14163d62eb0c822de37333dd",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "카페 소란",
+"date": "2026-02-10",
+"time": "16:58",
+"total": 29000,
+"vat": 2636
+}
+},
+{
+"id": 48,
+"img": "data/sets/fresh_korean/048.png",
+"look": "4517a81af95fcf8e39406067ca904c95",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "명동칼국수 삼선점",
+"date": "2026-10-07",
+"time": "12:13",
+"total": 51300,
+"vat": 4664
+}
+},
+{
+"id": 49,
+"img": "data/v6/korean/test_00049.jpg",
+"look": "32ce99abfa8d2771d2ccfe9d60fa3ac0",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "늘봄편의점 돈암점",
+"date": "2026-11-24",
+"time": "17:42",
+"total": 11800,
+"vat": 1073
+}
+},
+{
+"id": 50,
+"img": "data/sets/fresh_korean/050.png",
+"look": "c7206235897815aef9b221bc73b8f7d7",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "할매국밥",
+"date": "2026-04-26",
+"time": "13:07",
+"total": 66400,
+"vat": 6036
+}
+},
+{
+"id": 51,
+"img": "data/sets/fresh_korean/051.png",
+"look": "31808761dc8392604906c3b3265dbd2e",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "별빛24 혜화점",
+"date": "2026-11-27",
+"time": "08:51",
+"total": 4000,
+"vat": 364
+}
+},
+{
+"id": 52,
+"img": "data/sets/fresh_korean/052.png",
+"look": "e63f281a8355e7005340b3ae5a9ad6af",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "우리동네 식자재마트",
+"date": "2026-02-10",
+"time": "17:31",
+"total": 39900,
+"vat": 3627
+}
+},
+{
+"id": 53,
+"img": "data/sets/fresh_korean/053.png",
+"look": "caeba85bbf336ed9193509d0dd839ed4",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "늘봄편의점 돈암점",
+"date": "2026-02-06",
+"time": "19:39",
+"total": 6200,
+"vat": 564
+}
+},
+{
+"id": 54,
+"img": "data/sets/fresh_korean/054.png",
+"look": "a25f9cff7b21c794977dbde42fe4c519",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "오후세시 로스터리",
+"date": "2026-09-11",
+"time": "11:08",
+"total": 17300,
+"vat": 1573
+}
+},
+{
+"id": 55,
+"img": "data/sets/fresh_korean/055.png",
+"look": "21e3b5895d8328c6ef3857d29d364c3d",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "오후세시 로스터리",
+"date": "2026-10-03",
+"time": "16:13",
+"total": 18400,
+"vat": 1673
+}
+},
+{
+"id": 56,
+"img": "data/sets/fresh_korean/056.png",
+"look": "92101a1b81f0dc70c3726fe02c291d3c",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "우리동네 식자재마트",
+"date": "2026-07-07",
+"time": "11:24",
+"total": 17000,
+"vat": 1545
+}
+},
+{
+"id": 57,
+"img": "data/v6/korean/test_00057.jpg",
+"look": "d8513eb11670db2247d53dca694ffcdc",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "우리동네 식자재마트",
+"date": "2026-01-24",
+"time": "12:18",
+"total": 93400,
+"vat": 8491
+}
+},
+{
+"id": 58,
+"img": "data/v6/korean/test_00058.jpg",
+"look": "bd868b70f762573dd543684b5562d2e9",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "오후세시 로스터리",
+"date": "2026-04-24",
+"time": "10:18",
+"total": 27000,
+"vat": 2455
+}
+},
+{
+"id": 59,
+"img": "data/sets/fresh_korean/059.png",
+"look": "7ff1d89c571bf6dcff705ec2c82a7330",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "작은정원 카페",
+"date": "2026-11-18",
+"time": "11:54",
+"total": 23500,
+"vat": 2136
+}
+},
+{
+"id": 60,
+"img": "data/sets/fresh_korean/060.png",
+"look": "5fba1a3b6d304c3a817dcec7c481666a",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "초록마트",
+"date": "2026-09-09",
+"time": "13:35",
+"total": 18400,
+"vat": 1673
+}
+},
+{
+"id": 61,
+"img": "data/sets/fresh_korean/061.png",
+"look": "b68a9da52cf43c03ce04ab151d2f9fae",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "한솥밥상 성북점",
+"date": "2026-04-12",
+"time": "21:58",
+"total": 86100,
+"vat": 7827
+}
+},
+{
+"id": 62,
+"img": "data/sets/fresh_korean/062.png",
+"look": "3620d77dbab28add807e5c2bf4210cba",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "소담김밥",
+"date": "2026-03-15",
+"time": "10:30",
+"total": 42200,
+"vat": 3836
+}
+},
+{
+"id": 63,
+"img": "data/sets/fresh_korean/063.png",
+"look": "939b944dea6fd6a206f444503e23ca73",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "초록마트",
+"date": "2026-07-31",
+"time": "18:57",
+"total": 6900,
+"vat": 627
+}
+},
+{
+"id": 64,
+"img": "data/sets/fresh_korean/064.png",
+"look": "e691c503e340e85756c57dbbb082af74",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "늘봄편의점 돈암점",
+"date": "2026-08-05",
+"time": "08:38",
+"total": 10000,
+"vat": 909
+}
+},
+{
+"id": 65,
+"img": "data/sets/fresh_korean/065.png",
+"look": "68bdcececd0f9246e2436b8ef5c2b7ee",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "커피한잔 혜화",
+"date": "2026-05-01",
+"time": "09:14",
+"total": 4600,
+"vat": 418
+}
+},
+{
+"id": 66,
+"img": "data/sets/fresh_korean/066.png",
+"look": "1a334824a035f63007fbdf656fd7d304",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "모퉁이마켓 성북점",
+"date": "2026-08-08",
+"time": "14:23",
+"total": 12100,
+"vat": 1100
+}
+},
+{
+"id": 67,
+"img": "data/sets/fresh_korean/067.png",
+"look": "2f845ced1ce846514dd6900f9299da50",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "별빛24 혜화점",
+"date": "2026-02-26",
+"time": "12:06",
+"total": 7100,
+"vat": 645
+}
+},
+{
+"id": 68,
+"img": "data/sets/fresh_korean/068.png",
+"look": "34f096f00ab5032b51c8d7e79fcb542c",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "구름커피",
+"date": "2026-02-26",
+"time": "11:50",
+"total": 15700,
+"vat": 1427
+}
+},
+{
+"id": 69,
+"img": "data/sets/fresh_korean/069.png",
+"look": "a16d8fc7a4cedefcb117364d45135fce",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "별빛24 혜화점",
+"date": "2026-01-18",
+"time": "08:30",
+"total": 7600,
+"vat": 691
+}
+},
+{
+"id": 70,
+"img": "data/v6/korean/test_00070.jpg",
+"look": "daa9d33456af05ed4d6d71366753c214",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "동네가게 정릉점",
+"date": "2026-10-18",
+"time": "15:57",
+"total": 3900,
+"vat": 355
+}
+},
+{
+"id": 71,
+"img": "data/v6/korean/test_00071.jpg",
+"look": "f60ffd657aed00ae8366b0c87a1a88de",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "오후세시 로스터리",
+"date": "2026-09-09",
+"time": "08:55",
+"total": 19300,
+"vat": 1755
+}
+},
+{
+"id": 72,
+"img": "data/sets/fresh_korean/072.png",
+"look": "fd0feba94a6d7b86690346c7dd859830",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "맛있는 분식",
+"date": "2026-02-23",
+"time": "07:57",
+"total": 114500,
+"vat": 10409
+}
+},
+{
+"id": 73,
+"img": "data/sets/fresh_korean/073.png",
+"look": "83f57ae59237725e99d1bcba26915fc6",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "소담김밥",
+"date": "2026-02-17",
+"time": "16:05",
+"total": 11300,
+"vat": 1027
+}
+},
+{
+"id": 74,
+"img": "data/sets/fresh_korean/074.png",
+"look": "b75dacf5166c086a397d5b41123f41b0",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "늘봄편의점 돈암점",
+"date": "2026-04-03",
+"time": "19:03",
+"total": 7200,
+"vat": 655
+}
+},
+{
+"id": 75,
+"img": "data/sets/fresh_korean/075.png",
+"look": "d218f930a811580b44e78920c488e191",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "알뜰마트",
+"date": "2026-03-26",
+"time": "10:09",
+"total": 22500,
+"vat": 2045
+}
+},
+{
+"id": 76,
+"img": "data/sets/fresh_korean/076.png",
+"look": "d5bbbbde90871520e2c2f737a88f7927",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "달빛카페 성신여대점",
+"date": "2026-01-12",
+"time": "08:33",
+"total": 12300,
+"vat": 1118
+}
+},
+{
+"id": 77,
+"img": "data/v6/korean/test_00077.jpg",
+"look": "2f8253f8368af270d6155cb7d438ad8a",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "우리동네 식자재마트",
+"date": "2026-01-31",
+"time": "11:15",
+"total": 7000,
+"vat": 636
+}
+},
+{
+"id": 78,
+"img": "data/sets/fresh_korean/078.png",
+"look": "a7cf694a7e347d954f63ecea705d20ee",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "모퉁이마켓 성북점",
+"date": "2026-09-26",
+"time": "15:01",
+"total": 10800,
+"vat": 982
+}
+},
+{
+"id": 79,
+"img": "data/sets/fresh_korean/079.png",
+"look": "b63635ccf35ae6f5f1bc560b78e92298",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "한솥밥상 성북점",
+"date": "2026-02-14",
+"time": "08:02",
+"total": 69800,
+"vat": 6345
+}
+},
+{
+"id": 80,
+"img": "data/sets/fresh_korean/080.png",
+"look": "de737f145ae9b2b04ab5370fb7bab835",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "초록마트",
+"date": "2026-01-17",
+"time": "15:14",
+"total": 63600,
+"vat": 5782
+}
+},
+{
+"id": 81,
+"img": "data/sets/fresh_korean/081.png",
+"look": "a58eac0333fabf9238a037bcc9f18153",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "알뜰마트",
+"date": "2026-07-12",
+"time": "21:16",
+"total": 54300,
+"vat": 4936
+}
+},
+{
+"id": 82,
+"img": "data/v6/korean/test_00082.jpg",
+"look": "6febbbff09e91f4b7d2418f54e805e9d",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "달빛카페 성신여대점",
+"date": "2026-04-24",
+"time": "08:55",
+"total": 9700,
+"vat": 882
+}
+},
+{
+"id": 83,
+"img": "data/sets/fresh_korean/083.png",
+"look": "45b0b08aefd3b3dba50582ed548c5e5d",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "초록마트",
+"date": "2026-04-23",
+"time": "15:46",
+"total": 44800,
+"vat": 4073
+}
+},
+{
+"id": 84,
+"img": "data/sets/fresh_korean/084.png",
+"look": "fc5c03e9938411bb0e54ddf707a39780",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "명동칼국수 삼선점",
+"date": "2026-03-27",
+"time": "08:20",
+"total": 10100,
+"vat": 918
+}
+},
+{
+"id": 85,
+"img": "data/sets/fresh_korean/085.png",
+"look": "1afb5c81228bff58e9577fe45ab01965",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "새벽마트24 안암점",
+"date": "2026-08-24",
+"time": "20:31",
+"total": 15300,
+"vat": 1391
+}
+},
+{
+"id": 86,
+"img": "data/sets/fresh_korean/086.png",
+"look": "2ba596fcb1aedc6302440891f77bcd66",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "오후세시 로스터리",
+"date": "2026-04-12",
+"time": "13:50",
+"total": 18100,
+"vat": 1645
+}
+},
+{
+"id": 87,
+"img": "data/v6/korean/test_00087.jpg",
+"look": "2791e01603fac40fdb8a2006cc27601d",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "한솥밥상 성북점",
+"date": "2026-11-11",
+"time": "08:10",
+"total": 20600,
+"vat": 1873
+}
+},
+{
+"id": 88,
+"img": "data/v6/korean/test_00088.jpg",
+"look": "1ae1886afbbd99a60830309331e9d4b7",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "커피한잔 혜화",
+"date": "2026-02-25",
+"time": "08:40",
+"total": 14900,
+"vat": 1355
+}
+},
+{
+"id": 89,
+"img": "data/sets/fresh_korean/089.png",
+"look": "3a3eb762338905b0583dbc3e23c16d91",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "오후세시 로스터리",
+"date": "2026-01-16",
+"time": "10:49",
+"total": 34500,
+"vat": 3136
+}
+},
+{
+"id": 90,
+"img": "data/sets/fresh_korean/090.png",
+"look": "0b3a269e1ac5e1b3d0878221830ecc29",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "새벽마트24 안암점",
+"date": "2026-06-14",
+"time": "15:24",
+"total": 13600,
+"vat": 1236
+}
+},
+{
+"id": 91,
+"img": "data/v6/korean/test_00091.jpg",
+"look": "f8879c417b08469ba2f195dc5ef5b332",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "카페 소란",
+"date": "2026-09-09",
+"time": "15:30",
+"total": 11000,
+"vat": 1000
+}
+},
+{
+"id": 92,
+"img": "data/sets/fresh_korean/092.png",
+"look": "dd41e30667610eee009c82dba8e5f554",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "초록마트",
+"date": "2026-07-27",
+"time": "22:48",
+"total": 117200,
+"vat": 10655
+}
+},
+{
+"id": 93,
+"img": "data/sets/fresh_korean/093.png",
+"look": "e757391a05f08d032f1faa42d6a6f361",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "알뜰마트",
+"date": "2026-03-23",
+"time": "08:35",
+"total": 56500,
+"vat": 5136
+}
+},
+{
+"id": 94,
+"img": "data/sets/fresh_korean/094.png",
+"look": "091e6e8e000839a0c349c536cef38706",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "늘봄편의점 돈암점",
+"date": "2026-03-25",
+"time": "19:04",
+"total": 2700,
+"vat": 245
+}
+},
+{
+"id": 95,
+"img": "data/sets/fresh_korean/095.png",
+"look": "23c173183162b36b852eabdff2c17baa",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "커피한잔 혜화",
+"date": "2026-05-07",
+"time": "12:01",
+"total": 14100,
+"vat": 1282
+}
+},
+{
+"id": 96,
+"img": "data/sets/fresh_korean/096.png",
+"look": "3c45045e0e25b0c0e294378e1a18a241",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "모퉁이마켓 성북점",
+"date": "2026-02-08",
+"time": "16:43",
+"total": 3400,
+"vat": 309
+}
+},
+{
+"id": 97,
+"img": "data/sets/fresh_korean/097.png",
+"look": "7ecd738660749ec139e422b207840051",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "오후세시 로스터리",
+"date": "2026-10-30",
+"time": "18:00",
+"total": 20600,
+"vat": 1873
+}
+},
+{
+"id": 98,
+"img": "data/v6/korean/test_00098.jpg",
+"look": "b7fcb7f30dee539b73ac856a08a749c2",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "우리동네 식자재마트",
+"date": "2026-07-14",
+"time": "21:23",
+"total": 90100,
+"vat": 8191
+}
+},
+{
+"id": 99,
+"img": "data/sets/fresh_korean/099.png",
+"look": "dc0ea59071c491c072c1c9e09024a8a4",
+"type": "korean",
+"damage": null,
+"fields": [
+{
+"key": "store",
+"label": "store name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "time",
+"label": "time",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vat",
+"label": "VAT amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"store": "싱싱마트 정릉점",
+"date": "2026-07-26",
+"time": "13:18",
+"total": 18200,
+"vat": 1655
+}
+}
+]

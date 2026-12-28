@@ -1,0 +1,7 @@
+numpy
+pillow
+rapidfuzz
+requests
+opencv-python-headless
+torch
+pypdfium2

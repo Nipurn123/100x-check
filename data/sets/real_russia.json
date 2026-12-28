@@ -1,0 +1,3902 @@
+[
+{
+"id": 0,
+"img": "data/sets/real_russia/000.png",
+"look": "bb9c65d0ae74626ebc18d41bdcb5a6b4",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О. И.",
+"inn": "782570140684",
+"date": "20.10.25 10:13",
+"total": "220.00"
+}
+},
+{
+"id": 1,
+"img": "data/sets/real_russia/001.png",
+"look": "3c760b8d1e9207ff3628e76c757bf8da",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О.И.",
+"inn": "782570140684",
+"date": "17.10.25",
+"total": "419.00"
+}
+},
+{
+"id": 2,
+"img": "data/sets/real_russia/002.png",
+"look": "97d4d23ebc86621efd6de290124d3748",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О.И.",
+"inn": "782570140684",
+"date": "17.10.25",
+"total": "394.00"
+}
+},
+{
+"id": 3,
+"img": "data/sets/real_russia/003.png",
+"look": "8852f3bb258cc94af8c24d7e281408c4",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О.И.",
+"inn": "782570140684",
+"date": "17.10.25",
+"total": "907.00"
+}
+},
+{
+"id": 4,
+"img": "data/sets/real_russia/004.png",
+"look": "d1f1f4a8f69f5dbd9b83d24f89bf335e",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "20.10.25 13:31",
+"total": "389.00"
+}
+},
+{
+"id": 5,
+"img": "data/sets/real_russia/005.png",
+"look": "7f27c861a2e880af1747dcac12e99c28",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "20.10.25 10:02",
+"total": "343.00"
+}
+},
+{
+"id": 6,
+"img": "data/sets/real_russia/006.png",
+"look": "0576e0d92fd5f5bc460ee9f4ae2ec657",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ООО \"ЛЕНТА\"",
+"inn": "7814148471",
+"date": "03.11.25",
+"total": "214.98"
+}
+},
+{
+"id": 7,
+"img": "data/sets/real_russia/007.png",
+"look": "d0ad0813f089b98b254f463f8a360f73",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ООО \"РЕДРАМ\"",
+"inn": "7841509053",
+"date": "31.10.25",
+"total": "3210.00"
+}
+},
+{
+"id": 8,
+"img": "data/v6/real/ru_IMG_2141_bin.png",
+"look": "1085a837178ed2c8bf0b2356177682db",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": null,
+"inn": null,
+"date": null,
+"total": null
+}
+},
+{
+"id": 9,
+"img": "data/sets/real_russia/009.png",
+"look": "ccc675905b0fdc06c8047b11ed9a19f5",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": null,
+"inn": null,
+"date": null,
+"total": null
+}
+},
+{
+"id": 10,
+"img": "data/v6/real/ru_IMG_2058_bin.png",
+"look": "cf33a157a59f53e631661efdd4dba1af",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": null,
+"inn": null,
+"date": null,
+"total": null
+}
+},
+{
+"id": 11,
+"img": "data/sets/real_russia/011.png",
+"look": "fb17e5fe24c9df4631abbaf4ecde9c70",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИНДИВИДУАЛЬНЫЙ ПРЕДПРИНИМАТЕЛЬ ОЛЕЙНИК АЛЕКСЕЙ ВАДИМОВИЧ",
+"inn": "744724045914",
+"date": "21.08.23",
+"total": "6600.00"
+}
+},
+{
+"id": 12,
+"img": "data/sets/real_russia/012.png",
+"look": "bcb2804180ecc35f4ca0dc568769075a",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "20.10.25",
+"total": "343.00"
+}
+},
+{
+"id": 13,
+"img": "data/sets/real_russia/013.png",
+"look": "82b746cfe19498640ccce8bef4afd89a",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "17.10.25",
+"total": "439.00"
+}
+},
+{
+"id": 14,
+"img": "data/sets/real_russia/014.png",
+"look": "dd1cebc77b2b72cbe37c2808e1fbc370",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": null,
+"inn": null,
+"date": null,
+"total": null
+}
+},
+{
+"id": 15,
+"img": "data/sets/real_russia/015.png",
+"look": "6819ddddce9dbe5c74bececf415b6c71",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": null,
+"inn": null,
+"date": null,
+"total": null
+}
+},
+{
+"id": 16,
+"img": "data/sets/real_russia/016.png",
+"look": "505dc2ee8937d14e27fd0f6ec266f1b7",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "20.10.25",
+"total": "802.00"
+}
+},
+{
+"id": 17,
+"img": "data/sets/real_russia/017.png",
+"look": "4d91814bf16433792922404edafa95a1",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О. И.",
+"inn": "782570140684",
+"date": "20.10.25 10:14",
+"total": "440.00"
+}
+},
+{
+"id": 18,
+"img": "data/sets/real_russia/018.png",
+"look": "c01d64e0f6c245aadc46483a7f256355",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Гриценко Сергей Дмитриевич",
+"inn": "026408661378",
+"date": "21.10.25",
+"total": "89.00"
+}
+},
+{
+"id": 19,
+"img": "data/sets/real_russia/019.png",
+"look": "f4dcedcc9f828b211134aed48d001de5",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ООО \"Лента\"",
+"inn": "7814148471",
+"date": "24.06.25",
+"total": "764.93"
+}
+},
+{
+"id": 20,
+"img": "data/sets/real_russia/020.png",
+"look": "881b411df0d3558c29d3e383a41c4238",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ПЕТЕРСОН АНДРЕЙ ВЛАДИНИРОВИЧ",
+"inn": "246309675106",
+"date": "04.10.25",
+"total": "390.00"
+}
+},
+{
+"id": 21,
+"img": "data/sets/real_russia/021.png",
+"look": "39392f5d54db24169540c3ed0224f35b",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "20.10.25",
+"total": "707.00"
+}
+},
+{
+"id": 22,
+"img": "data/sets/real_russia/022.png",
+"look": "5175c1123131a9655bb53eb3630c1928",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "18.10.25",
+"total": "719.00"
+}
+},
+{
+"id": 23,
+"img": "data/sets/real_russia/023.png",
+"look": "3c6558bc35c1c7dd115454bd100c9bda",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О.И.",
+"inn": "782570140684",
+"date": "17.10.25",
+"total": "389.00"
+}
+},
+{
+"id": 24,
+"img": "data/sets/real_russia/024.png",
+"look": "34a86c72ff35392a360013bfd5750fdd",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О.И.",
+"inn": "782570140684",
+"date": "17.10.25",
+"total": "587.00"
+}
+},
+{
+"id": 25,
+"img": "data/sets/real_russia/025.png",
+"look": "ead18011b8249e45a9eaf0cf216b8f0e",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О.И.",
+"inn": "782570140684",
+"date": "17.10.25",
+"total": "1038.60"
+}
+},
+{
+"id": 26,
+"img": "data/sets/real_russia/026.png",
+"look": "6c0569cd73179be92a6f02792920498c",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "СПБ ГБУК \"Государственный музей \"ИСААКИЕВСКИЙ СОБОР\"",
+"inn": "7812025107",
+"date": "24.10.25",
+"total": "1000.00"
+}
+},
+{
+"id": 27,
+"img": "data/sets/real_russia/027.png",
+"look": "08968d7fa55ae22dc9ea783c5a65c5ce",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "17.10.25",
+"total": "99.00"
+}
+},
+{
+"id": 28,
+"img": "data/sets/real_russia/028.png",
+"look": "405c509e0c66b76c969e30d8719228f2",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "АО \"СЗППК\"",
+"inn": "7839330845",
+"date": "28.10.25",
+"total": "48.00"
+}
+},
+{
+"id": 29,
+"img": "data/sets/real_russia/029.png",
+"look": "aa360a74336977ba482ad1ed59bf9be9",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "18.10.25",
+"total": "160.00"
+}
+},
+{
+"id": 30,
+"img": "data/sets/real_russia/030.png",
+"look": "f9b4e4aa3fec620c4b3ea373876166b3",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О.И.",
+"inn": "782570140684",
+"date": "не распознано",
+"total": "586.00"
+}
+},
+{
+"id": 31,
+"img": "data/sets/real_russia/031.png",
+"look": "97e21df8ff1bcff79a17ddb8aab39eb1",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": null,
+"inn": null,
+"date": null,
+"total": null
+}
+},
+{
+"id": 32,
+"img": "data/sets/real_russia/032.png",
+"look": "822edb0e6cd3a4c9d035aeedb061ed0c",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": null,
+"inn": null,
+"date": null,
+"total": null
+}
+},
+{
+"id": 33,
+"img": "data/sets/real_russia/033.png",
+"look": "88ac129691c71d9f27904419b11a4392",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ООО \"МЕЛЬНИЦА ДВ\"",
+"inn": "6500021730",
+"date": "27.10.25",
+"total": "519.00"
+}
+},
+{
+"id": 34,
+"img": "data/sets/real_russia/034.png",
+"look": "64264daafd5d8a9440102fa4658ad8b7",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "18.10.25",
+"total": "479.00"
+}
+},
+{
+"id": 35,
+"img": "data/sets/real_russia/035.png",
+"look": "9dc9f738fcf1e8d3369b11fe1cc6ce96",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "17.10.25",
+"total": "426.00"
+}
+},
+{
+"id": 36,
+"img": "data/v6/real/ru_IMG_0770_bin.jpg",
+"look": "733b3bbfb6ff82dae7d1e380f9d2cc17",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": null,
+"inn": null,
+"date": null,
+"total": null
+}
+},
+{
+"id": 37,
+"img": "data/sets/real_russia/037.png",
+"look": "53a4d5efb9ebe6cf618acad0accf4a05",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "18.10.25 13:28",
+"total": "85.00"
+}
+},
+{
+"id": 38,
+"img": "data/sets/real_russia/038.png",
+"look": "366779e9d6767f83bb51f12485042fe8",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О.И.",
+"inn": "не распознано",
+"date": "не распознано",
+"total": "552.00"
+}
+},
+{
+"id": 39,
+"img": "data/sets/real_russia/039.png",
+"look": "d59b66a2dd923bf18f69eb71b12ab5a8",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "Общество с ограниченной ответственностью \"АМ-СПБ\"",
+"inn": "7804663353",
+"date": "11.11.25",
+"total": "1424.97"
+}
+},
+{
+"id": 40,
+"img": "data/sets/real_russia/040.png",
+"look": "adf6ad0ee913917e657815b9d8cd6f8a",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ООО \"ТК ПРОГРЕС\"",
+"inn": "7838471956",
+"date": "17.10.25",
+"total": "39.99"
+}
+},
+{
+"id": 41,
+"img": "data/sets/real_russia/041.png",
+"look": "f09ac389349f3e67805e6400a3de56de",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": null,
+"inn": null,
+"date": null,
+"total": null
+}
+},
+{
+"id": 42,
+"img": "data/sets/real_russia/042.png",
+"look": "70c07d59f3b19032a3954c16b7d372d3",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "20.10.25 12:55",
+"total": "389.00"
+}
+},
+{
+"id": 43,
+"img": "data/sets/real_russia/043.png",
+"look": "4dbab0bd75b69e2b191f9de5e4b3a47b",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О.И.",
+"inn": "782570140684",
+"date": "16.10.25",
+"total": "489.00"
+}
+},
+{
+"id": 44,
+"img": "data/sets/real_russia/044.png",
+"look": "6076bda90b0c8f8b3e917e7932e329c7",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "20.10.25",
+"total": "419.00"
+}
+},
+{
+"id": 45,
+"img": "data/sets/real_russia/045.png",
+"look": "3ad7bde0a05bbb4ff65a710d8b92666f",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О.И.",
+"inn": "782570140684",
+"date": "16.10.25",
+"total": "348.00"
+}
+},
+{
+"id": 46,
+"img": "data/sets/real_russia/046.png",
+"look": "dfbc1fb47b71ce68d5b71e442502e3f0",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "18.10.25",
+"total": "2346.00"
+}
+},
+{
+"id": 47,
+"img": "data/sets/real_russia/047.png",
+"look": "ae07dd0060071a860b19abddd1aa0880",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О.И.",
+"inn": "782570140684",
+"date": "17.10.25",
+"total": "528.00"
+}
+},
+{
+"id": 48,
+"img": "data/sets/real_russia/048.png",
+"look": "f557247d6dcb53f4705a58be52a9aa99",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ООО \"Екатеринбург Яблоко\"",
+"inn": "6670381056",
+"date": "19.10.25",
+"total": "354.00"
+}
+},
+{
+"id": 49,
+"img": "data/sets/real_russia/049.png",
+"look": "da3ef492ca16b31a85c3f888a0b8a841",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": null,
+"inn": null,
+"date": null,
+"total": null
+}
+},
+{
+"id": 50,
+"img": "data/sets/real_russia/050.png",
+"look": "d31d8c304dd128a3e028ad1a328c4eae",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "не распознано",
+"total": "378.00"
+}
+},
+{
+"id": 51,
+"img": "data/sets/real_russia/051.png",
+"look": "6c3fba584e2ae33c79c92920f49aedea",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О.И.",
+"inn": "782570140684",
+"date": "17.10.25",
+"total": "474.00"
+}
+},
+{
+"id": 52,
+"img": "data/sets/real_russia/052.png",
+"look": "dbe60f71db80b5128a7d112eb0eff1d5",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ООО \"Система ПБО\"",
+"inn": "7710044140",
+"date": "05.10.25",
+"total": "244.00"
+}
+},
+{
+"id": 53,
+"img": "data/sets/real_russia/053.png",
+"look": "89c55f66c88a61cac8368db597dd1d68",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ООО \"ТК ПРОГРЕСС\"",
+"inn": "7838471956",
+"date": "15.10.25",
+"total": "89.99"
+}
+},
+{
+"id": 54,
+"img": "data/v6/real/ru_IMG_2086_bin.png",
+"look": "44d3700453de41304a9cb644adbd1c4f",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": null,
+"inn": null,
+"date": null,
+"total": null
+}
+},
+{
+"id": 55,
+"img": "data/sets/real_russia/055.png",
+"look": "38634bb4fb3592644125d868e3871694",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ООО \"Клиника ОсНова\"",
+"inn": "7814672420",
+"date": "13.03.25",
+"total": "2420.00"
+}
+},
+{
+"id": 56,
+"img": "data/sets/real_russia/056.png",
+"look": "ad441dccba624b285c276b1f23fe9ae0",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О.И.",
+"inn": "782570140684",
+"date": "17.10.25",
+"total": "762.00"
+}
+},
+{
+"id": 57,
+"img": "data/v6/real/ru_IMG_3098_bin.png",
+"look": "07fe4c47f67cc2d4700a4177f418c1d5",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": null,
+"inn": null,
+"date": null,
+"total": null
+}
+},
+{
+"id": 58,
+"img": "data/sets/real_russia/058.png",
+"look": "fc40aeeaeb590ae5965c9b976f1fcc76",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "АО \"Дикси ЮГ\" Дикси-78095",
+"inn": "5036045205",
+"date": "01.11.2025",
+"total": "113.98"
+}
+},
+{
+"id": 59,
+"img": "data/sets/real_russia/059.png",
+"look": "86d7d75257a2032f2b82ab6b9dfb6fea",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ООО \"ЛЕНТА\"",
+"inn": "7814148471",
+"date": "06.11.25",
+"total": "500.39"
+}
+},
+{
+"id": 60,
+"img": "data/sets/real_russia/060.png",
+"look": "2b9030518b1d513b4ad8f12e4356613f",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ООО \"Виза менеджмент сервис\"",
+"inn": "7704680281",
+"date": "06.10.2025",
+"total": "11830.00"
+}
+},
+{
+"id": 61,
+"img": "data/sets/real_russia/061.png",
+"look": "5fa5ccf7000c164646397ec5818d2992",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О.И.",
+"inn": "782570140684",
+"date": "16.10.25",
+"total": "574.00"
+}
+},
+{
+"id": 62,
+"img": "data/v6/real/ru_IMG_0873_bin.png",
+"look": "a7664971fd8ca4560ef14a715c132f0e",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП АХМЕТОВ Ф.Н.",
+"inn": "161403634429",
+"date": "25.11.22",
+"total": "765.00"
+}
+},
+{
+"id": 63,
+"img": "data/sets/real_russia/063.png",
+"look": "5ecf371e0e2bb668e6dfb38a77408785",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": null,
+"inn": null,
+"date": null,
+"total": null
+}
+},
+{
+"id": 64,
+"img": "data/sets/real_russia/064.png",
+"look": "9f72b17032edec94ef27a79d42a430a1",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "АО \"Тандер\"",
+"inn": "2310031475",
+"date": "28.10.25",
+"total": "194.98"
+}
+},
+{
+"id": 65,
+"img": "data/v6/real/ru_IMG_0750_bin.jpg",
+"look": "db73749608d0de8928e05f85ee8eab21",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": null,
+"inn": null,
+"date": null,
+"total": null
+}
+},
+{
+"id": 66,
+"img": "data/sets/real_russia/066.png",
+"look": "ff9bd15ad38ac0989af56d53c1162f1b",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "18.10.25 16:20",
+"total": "198.00"
+}
+},
+{
+"id": 67,
+"img": "data/sets/real_russia/067.png",
+"look": "2117892fb76b62f3aad46e7d7282d690",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "17.10.25",
+"total": "649.00"
+}
+},
+{
+"id": 68,
+"img": "data/sets/real_russia/068.png",
+"look": "3c3cd02e94a480e13867dc7f9683535e",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О.И.",
+"inn": "782570140684",
+"date": "17.10.25",
+"total": "349.00"
+}
+},
+{
+"id": 69,
+"img": "data/v6/real/ru_IMG_2059_bin.png",
+"look": "88175cd51f6c0432500bba41d0365334",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": null,
+"inn": null,
+"date": null,
+"total": null
+}
+},
+{
+"id": 70,
+"img": "data/sets/real_russia/070.png",
+"look": "1b6501b74581b206ba3b62db735b4d42",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ООО \"ГАРАНТ\"",
+"inn": "7802826404",
+"date": "27.10.25",
+"total": "860.00"
+}
+},
+{
+"id": 71,
+"img": "data/sets/real_russia/071.png",
+"look": "89e3aa195325a7d8079cf41abc247e42",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О.И.",
+"inn": "782570140684",
+"date": "17.10.25",
+"total": "69.00"
+}
+},
+{
+"id": 72,
+"img": "data/sets/real_russia/072.png",
+"look": "c8a49a009aaae0d10e5ba2fc7f939eea",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О.И.",
+"inn": "782570140684",
+"date": "17.10.25",
+"total": "610.00"
+}
+},
+{
+"id": 73,
+"img": "data/sets/real_russia/073.png",
+"look": "fa2afff077ca8e1483acd2e239e58de4",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "17.10.25",
+"total": "250.00"
+}
+},
+{
+"id": 74,
+"img": "data/v6/real/ru_IMG_3093_bin.png",
+"look": "f3ea3250eb6eafcb4e463592fc5d5a52",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": null,
+"inn": null,
+"date": null,
+"total": null
+}
+},
+{
+"id": 75,
+"img": "data/sets/real_russia/075.png",
+"look": "938623c6d20b91754e05ea8b90638b4e",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "17.10.25",
+"total": "352.00"
+}
+},
+{
+"id": 76,
+"img": "data/sets/real_russia/076.png",
+"look": "2a7ea6359ace0958eb16ea61d56b5730",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140664",
+"date": "18.10.25 14:26",
+"total": "564.00"
+}
+},
+{
+"id": 77,
+"img": "data/sets/real_russia/077.png",
+"look": "d20a886a2a9b34a7323ec9f2af992a4a",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП РУБЛИКОВ ЮРИЙ АНАТОЛЬЕВИЧ",
+"inn": "690601311614",
+"date": "02.10.25",
+"total": "2275.00"
+}
+},
+{
+"id": 78,
+"img": "data/sets/real_russia/078.png",
+"look": "a12d6f9b59fbca9860c332acc9e28a51",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ТОРГОВЫЙ ДОМ\" \"ПЕРЕКРЕСТОК\"",
+"inn": "7728029110",
+"date": "17.10.25",
+"total": "39.99"
+}
+},
+{
+"id": 79,
+"img": "data/sets/real_russia/079.png",
+"look": "d08822133018a46195bafedaca6bb496",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О.И.",
+"inn": "782570140684",
+"date": "17.10.25",
+"total": "208.00"
+}
+},
+{
+"id": 80,
+"img": "data/sets/real_russia/080.png",
+"look": "82d693b636cc29ac3242c8210eb2a48b",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "18.10.25 14:37",
+"total": "419.00"
+}
+},
+{
+"id": 81,
+"img": "data/sets/real_russia/081.png",
+"look": "7e3f447367d698721ab992c06dedff86",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": null,
+"inn": null,
+"date": null,
+"total": null
+}
+},
+{
+"id": 82,
+"img": "data/sets/real_russia/082.png",
+"look": "7f8e480750a694da6fd6c12fa29ef7db",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": null,
+"inn": null,
+"date": null,
+"total": null
+}
+},
+{
+"id": 83,
+"img": "data/sets/real_russia/083.png",
+"look": "4192dedf56ee48fb2e86c21d320a536c",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О.И.",
+"inn": "782570140684",
+"date": "17.10.25",
+"total": "463.00"
+}
+},
+{
+"id": 84,
+"img": "data/sets/real_russia/084.png",
+"look": "60cafade5b51d24cd0d437f8458738b4",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О.И.",
+"inn": "782570140684",
+"date": "17.10.25",
+"total": "512.00"
+}
+},
+{
+"id": 85,
+"img": "data/sets/real_russia/085.png",
+"look": "5b49f47f45a0a8da7b805bf93138db02",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "20.10.25",
+"total": "631.00"
+}
+},
+{
+"id": 86,
+"img": "data/sets/real_russia/086.png",
+"look": "eb94e025186f8dded6b544fe38c4388f",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ООО \"ВАЛЬДОРФ\"",
+"inn": "7810667677",
+"date": "14.10.25",
+"total": "3000.00"
+}
+},
+{
+"id": 87,
+"img": "data/sets/real_russia/087.png",
+"look": "c22780083bb519614ee2d4c8aa7b4d88",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ООО \"НОРД\"",
+"inn": "9717133240",
+"date": "21.07.2025",
+"total": "33100.00"
+}
+},
+{
+"id": 88,
+"img": "data/sets/real_russia/088.png",
+"look": "58e346d950d4d0352117d8b13f915289",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О.И.",
+"inn": "782570140684",
+"date": "16.10.25",
+"total": "506.70"
+}
+},
+{
+"id": 89,
+"img": "data/sets/real_russia/089.png",
+"look": "c17a13d51b1a9633a23290cf7934e3e2",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"АГРОТОРГ\"",
+"inn": "7825706086",
+"date": "03.11.25",
+"total": "99.99"
+}
+},
+{
+"id": 90,
+"img": "data/sets/real_russia/090.png",
+"look": "2de713b49fa77c754c68156019837b5a",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Кузнецов Матвей Александрович",
+"inn": "165110993182",
+"date": "07.11.25",
+"total": "230.00"
+}
+},
+{
+"id": 91,
+"img": "data/sets/real_russia/091.png",
+"look": "0f9e17ad81b54f687e473b5d491c3adf",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "АО ТД Перекресток",
+"inn": "7728029110",
+"date": "18.10.25",
+"total": "51.99"
+}
+},
+{
+"id": 92,
+"img": "data/sets/real_russia/092.png",
+"look": "385f489958643e1686b70bf57a71233d",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ООО \"А ТОРГ\"",
+"inn": "9726067241",
+"date": "02.11.25",
+"total": "390.00"
+}
+},
+{
+"id": 93,
+"img": "data/sets/real_russia/093.png",
+"look": "9ca772c80fd4ac85564926630796623a",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП Дейнека О. И.",
+"inn": "782570140684",
+"date": "20.10.25 09:55",
+"total": "443.00"
+}
+},
+{
+"id": 94,
+"img": "data/sets/real_russia/094.png",
+"look": "4a358bb55aa90f62252c2cd5482724d0",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "06.10.25",
+"total": "617.00"
+}
+},
+{
+"id": 95,
+"img": "data/sets/real_russia/095.png",
+"look": "55d10db86ac8430cb438952039a36e17",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "18.10.25 15:52",
+"total": "30.00"
+}
+},
+{
+"id": 96,
+"img": "data/sets/real_russia/096.png",
+"look": "1a3bb8a87a2c462f52bee37772e06f9a",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "20.10.25",
+"total": "65.00"
+}
+},
+{
+"id": 97,
+"img": "data/v6/real/ru_IMG_2128_bin.png",
+"look": "8612eddfd2a814429a1d14e1bd4c5d07",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": null,
+"inn": null,
+"date": null,
+"total": null
+}
+},
+{
+"id": 98,
+"img": "data/sets/real_russia/098.png",
+"look": "519e3bebb10a0f617a6fc107913878ca",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": "ИП ДЕЙНЕКА ОКСАНА ИВАНОВНА",
+"inn": "782570140684",
+"date": "20.10.25",
+"total": "419.00"
+}
+},
+{
+"id": 99,
+"img": "data/v6/real/ru_IMG_0758_bin.jpg",
+"look": "3b90f6abda1fe39da2e6df8274f76bfd",
+"type": "russian_real",
+"damage": null,
+"fields": [
+{
+"key": "seller",
+"label": "seller name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "inn",
+"label": "INN tax number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"seller": null,
+"inn": null,
+"date": null,
+"total": null
+}
+}
+]

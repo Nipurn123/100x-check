@@ -1,0 +1,4420 @@
+[
+{
+"id": 0,
+"img": "data/sets/fresh_bills/000.png",
+"look": "bef198ebf5c45b9d8f0897b2c20b9b11",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "16,363",
+"tax": "1,636",
+"total": "17,999",
+"paid": "50,000",
+"change": "32,001"
+}
+},
+{
+"id": 1,
+"img": "data/sets/fresh_bills/001.png",
+"look": "6e560c034f1e8e27be423adeecfc799c",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "Rp 37.800",
+"tax": "Rp 3.780",
+"total": "Rp 41.580"
+}
+},
+{
+"id": 2,
+"img": "data/sets/fresh_bills/002.png",
+"look": "b1813e22c4cea7e420f440b7cf093823",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "127,678",
+"total": "127,678"
+}
+},
+{
+"id": 3,
+"img": "data/sets/fresh_bills/003.png",
+"look": "d21f4c63a97d3774af8a5959b65f4c39",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "80.909",
+"tax": "8.091",
+"total": "89.000"
+}
+},
+{
+"id": 4,
+"img": "data/sets/fresh_bills/004.png",
+"look": "48d5c4bc25981b1494c5e3e5b80b98df",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "17,000",
+"total": "17,000",
+"change": "0"
+}
+},
+{
+"id": 5,
+"img": "data/sets/fresh_bills/005.png",
+"look": "d5cb9fc774e534e0211b45a8987e3028",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "17,000",
+"total": "17,000",
+"paid": "50,000",
+"change": "33,000"
+}
+},
+{
+"id": 6,
+"img": "data/sets/fresh_bills/006.png",
+"look": "fc6ae434ff6af4ab277c3e6f985773f5",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "482,000",
+"tax": "48,685",
+"total": "564,425",
+"change": "0"
+}
+},
+{
+"id": 7,
+"img": "data/sets/fresh_bills/007.png",
+"look": "6dc137cc9ec8481960f6f66760587902",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "30,000",
+"change": "20,000"
+}
+},
+{
+"id": 8,
+"img": "data/sets/fresh_bills/008.png",
+"look": "2fd3f09b4398f2e9900f64feedee3150",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "159,000",
+"tax": "16,854",
+"total": "185,394"
+}
+},
+{
+"id": 9,
+"img": "data/sets/fresh_bills/009.png",
+"look": "3677ec6ea89ef18fa8fd695e9c957fdc",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "62.000",
+"paid": "62.000",
+"change": "0"
+}
+},
+{
+"id": 10,
+"img": "data/sets/fresh_bills/010.png",
+"look": "069bd60fec8441b2d5e6d42ffe046f52",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "20,000",
+"paid": "20,000"
+}
+},
+{
+"id": 11,
+"img": "data/sets/fresh_bills/011.png",
+"look": "de1a6d9c1035ae3ca9056840402490c3",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "94,546",
+"tax": "9,454",
+"total": "104,000"
+}
+},
+{
+"id": 12,
+"img": "data/sets/fresh_bills/012.png",
+"look": "8698428b01203fd17acf6113686c09c5",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "43,637",
+"tax": "4,364",
+"total": "48,001",
+"paid": "100,000",
+"change": "51,999"
+}
+},
+{
+"id": 13,
+"img": "data/sets/fresh_bills/013.png",
+"look": "2188da2e023121c5feb7b6fc28195703",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "24,000",
+"paid": "50,000",
+"change": "26,000"
+}
+},
+{
+"id": 14,
+"img": "data/sets/fresh_bills/014.png",
+"look": "094be458772f6018b550e61ebe6b099b",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "38.000",
+"paid": "50.000",
+"change": "12.000"
+}
+},
+{
+"id": 15,
+"img": "data/sets/fresh_bills/015.png",
+"look": "1b3e5a94970799513d6293b2efbc2d58",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "20,000",
+"paid": "50,000",
+"change": "30,000"
+}
+},
+{
+"id": 16,
+"img": "data/sets/fresh_bills/016.png",
+"look": "ee6252d8c758ed55f9b5d9184bfb0591",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "67,273",
+"tax": "6,727",
+"total": "74,000",
+"paid": "100,000",
+"change": "26,000"
+}
+},
+{
+"id": 17,
+"img": "data/sets/fresh_bills/017.png",
+"look": "3f30d3dd790aa31c11e309232b322a14",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "28,000",
+"total": "28,000",
+"paid": "50,000",
+"change": "22,000"
+}
+},
+{
+"id": 18,
+"img": "data/sets/fresh_bills/018.png",
+"look": "48cd807390e6edfdcda18e1df4feee45",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "340,909",
+"tax": "34,091",
+"total": "375,000"
+}
+},
+{
+"id": 19,
+"img": "data/sets/fresh_bills/019.png",
+"look": "435f3b78e84931b9d42ce59a1d814bce",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "65.455",
+"tax": "6.546",
+"total": "72.001"
+}
+},
+{
+"id": 20,
+"img": "data/sets/fresh_bills/020.png",
+"look": "0e201446882d6e07c5679a4fabd7e174",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "49,000",
+"total": "49,000"
+}
+},
+{
+"id": 21,
+"img": "data/sets/fresh_bills/021.png",
+"look": "39e398939c1835f442b429364432b8f9",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "14,000",
+"paid": "20,000",
+"change": "6,000"
+}
+},
+{
+"id": 22,
+"img": "data/sets/fresh_bills/022.png",
+"look": "24c164136809cd19d55c7ec22521b50f",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "150.000",
+"tax": "15.000",
+"total": "172.500"
+}
+},
+{
+"id": 23,
+"img": "data/v6/cord/316.png",
+"look": "331345130c319a992fcde18bb18d96d0",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "437,600",
+"tax": "45,948",
+"total": "505,428"
+}
+},
+{
+"id": 24,
+"img": "data/sets/fresh_bills/024.png",
+"look": "10973a8eb0b7d90b7e9e93bd42d4088b",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "12,600",
+"total": "12,600",
+"paid": "100,700",
+"change": "88,100"
+}
+},
+{
+"id": 25,
+"img": "data/sets/fresh_bills/025.png",
+"look": "8cd459180acf20ae1f16fd6324c43c41",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "83,716",
+"total": "83,716"
+}
+},
+{
+"id": 26,
+"img": "data/sets/fresh_bills/026.png",
+"look": "e772a7b3ca8cbf243a90420cc3ec233c",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "169.000",
+"tax": "16.900",
+"total": "185.900",
+"paid": "200.000",
+"change": "14.100"
+}
+},
+{
+"id": 27,
+"img": "data/sets/fresh_bills/027.png",
+"look": "d2e3b59ad5aaac52e74ff42926842d39",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "30,000",
+"tax": "3,000",
+"total": "33,000",
+"paid": "50,000",
+"change": "17,000"
+}
+},
+{
+"id": 28,
+"img": "data/sets/fresh_bills/028.png",
+"look": "d9721e1b8d8d079515eeeff3d2d79a35",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "125,000"
+}
+},
+{
+"id": 29,
+"img": "data/sets/fresh_bills/029.png",
+"look": "47a2e65bacc9142ec22db217a9d8d689",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "40.000",
+"total": "40.000",
+"paid": "100.000",
+"change": "60.000"
+}
+},
+{
+"id": 30,
+"img": "data/sets/fresh_bills/030.png",
+"look": "bc1c46a2d3ffdd94d7c3e0de0fb78ebd",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "35,909",
+"tax": "3,591",
+"total": "39,500"
+}
+},
+{
+"id": 31,
+"img": "data/sets/fresh_bills/031.png",
+"look": "a256e0ff18f5a2a2165baf8f86514488",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "8,000",
+"total": "8.000",
+"paid": "10.000",
+"change": "2.000"
+}
+},
+{
+"id": 32,
+"img": "data/sets/fresh_bills/032.png",
+"look": "50f927cf652231263475e4dfef08d182",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "35.000",
+"paid": "50.000",
+"change": "15.000"
+}
+},
+{
+"id": 33,
+"img": "data/sets/fresh_bills/033.png",
+"look": "b2378803dac56ed249f55fcab94f9d9b",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "88,636",
+"tax": "8,865",
+"total": "97,500",
+"paid": "100,000"
+}
+},
+{
+"id": 34,
+"img": "data/sets/fresh_bills/034.png",
+"look": "917ba59d38ea993dcd564379819ff087",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "36,000",
+"paid": "35,000",
+"change": "0"
+}
+},
+{
+"id": 35,
+"img": "data/sets/fresh_bills/035.png",
+"look": "b99c14a6ba5d7bee63561ca2192acfa9",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "212,500",
+"tax": "22,525",
+"total": "247,775"
+}
+},
+{
+"id": 36,
+"img": "data/sets/fresh_bills/036.png",
+"look": "1469b46fe5edee535b8d698a84c1917a",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"tax": "7,364",
+"total": "81,000"
+}
+},
+{
+"id": 37,
+"img": "data/sets/fresh_bills/037.png",
+"look": "03668c029c1d323a744291f541ca2c0f",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "12,000",
+"total": "12,000",
+"paid": "52,000",
+"change": "40,000"
+}
+},
+{
+"id": 38,
+"img": "data/sets/fresh_bills/038.png",
+"look": "e8e4c725964da5b69c6ccdb899946a1f",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "31.000",
+"paid": "40.000",
+"change": "9.000"
+}
+},
+{
+"id": 39,
+"img": "data/sets/fresh_bills/039.png",
+"look": "01becb692e7e6a1c17873f9b30825615",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "27,272",
+"tax": "2,727",
+"total": "29,999",
+"paid": "50,000",
+"change": "20,001"
+}
+},
+{
+"id": 40,
+"img": "data/sets/fresh_bills/040.png",
+"look": "b07d5e8229ff8d924d492a10b5eaf786",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "18.000",
+"total": "18.000",
+"paid": "19.000",
+"change": "1.000"
+}
+},
+{
+"id": 41,
+"img": "data/sets/fresh_bills/041.png",
+"look": "aa9ed23e5d1f3da03eafe49ee89866d5",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "75,500.00",
+"total": "75,500.00",
+"change": "0.00"
+}
+},
+{
+"id": 42,
+"img": "data/sets/fresh_bills/042.png",
+"look": "700ddf9a575a044411220c0503ba122a",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "76.364",
+"tax": "8.056",
+"total": "88.620"
+}
+},
+{
+"id": 43,
+"img": "data/sets/fresh_bills/043.png",
+"look": "bd6f72a6932ee8af7b632006a69f28f7",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "43,110",
+"total": "43,110"
+}
+},
+{
+"id": 44,
+"img": "data/sets/fresh_bills/044.png",
+"look": "3280173f4e026622ae155882b6073e8e",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "174.000",
+"total": "201.900"
+}
+},
+{
+"id": 45,
+"img": "data/sets/fresh_bills/045.png",
+"look": "910e3f18b66358bda0bd5a7c14a397d8",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "20,000",
+"tax": "0",
+"total": "20,000",
+"paid": "20,000",
+"change": "0"
+}
+},
+{
+"id": 46,
+"img": "data/sets/fresh_bills/046.png",
+"look": "b413ef88ae383353401252aae2e13dfd",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "259,000",
+"tax": "52,416",
+"total": "302,016"
+}
+},
+{
+"id": 47,
+"img": "data/sets/fresh_bills/047.png",
+"look": "0826b71b5a04a2ba6a515b1103853135",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "22,000",
+"paid": "50,000",
+"change": "28,000"
+}
+},
+{
+"id": 48,
+"img": "data/sets/fresh_bills/048.png",
+"look": "86a1fbfa66937dd619e3d57657b2db19",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "40,909",
+"tax": "4,090",
+"total": "44,999",
+"paid": "45,000",
+"change": "0"
+}
+},
+{
+"id": 49,
+"img": "data/sets/fresh_bills/049.png",
+"look": "ab40e2d1a5c515fc1e0174d2169d7621",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "40,909",
+"tax": "4,090",
+"total": "45,000",
+"paid": "45,000",
+"change": "0"
+}
+},
+{
+"id": 50,
+"img": "data/sets/fresh_bills/050.png",
+"look": "3916971ea8f69dafd9862c6fe84d7a0d",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "28,000",
+"total": "28,000",
+"change": "0"
+}
+},
+{
+"id": 51,
+"img": "data/sets/fresh_bills/051.png",
+"look": "b24381918accc25a9b567ffcd6599073",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "28,000",
+"total": "28,000",
+"paid": "50,000",
+"change": "22,000"
+}
+},
+{
+"id": 52,
+"img": "data/sets/fresh_bills/052.png",
+"look": "c56826ebdcb85ee62c10cc7d1514e0d9",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "250,000",
+"tax": "25,000",
+"total": "275,000",
+"paid": "300,000",
+"change": "25,000"
+}
+},
+{
+"id": 53,
+"img": "data/sets/fresh_bills/053.png",
+"look": "ceac815734f0b6067ed5dddd05c9190d",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "22.000",
+"paid": "100.000",
+"change": "78.000"
+}
+},
+{
+"id": 54,
+"img": "data/sets/fresh_bills/054.png",
+"look": "c4b24effcb2d6ac1d9edc68e6d6d727a",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "34,500",
+"total": "34,500",
+"paid": "50,000",
+"change": "15,500"
+}
+},
+{
+"id": 55,
+"img": "data/sets/fresh_bills/055.png",
+"look": "7e1ad5b0bee5538ebe74d8267609988d",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "256,363",
+"tax": "25,637",
+"total": "282,000"
+}
+},
+{
+"id": 56,
+"img": "data/sets/fresh_bills/056.png",
+"look": "f13b51615491fc2b5573781db661438e",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"paid": "Rp. 250.000",
+"change": "Rp. 0000"
+}
+},
+{
+"id": 57,
+"img": "data/sets/fresh_bills/057.png",
+"look": "faf951c1a916984ad9fad3e14edd2f66",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "122,730",
+"tax": "12,273",
+"total": "135,000"
+}
+},
+{
+"id": 58,
+"img": "data/sets/fresh_bills/058.png",
+"look": "49d4952387aedb3f5fdc04c232684b33",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "46,000",
+"paid": "50,000",
+"change": "4,000"
+}
+},
+{
+"id": 59,
+"img": "data/sets/fresh_bills/059.png",
+"look": "66129fc01d2d980e3e1ae17a0433fd57",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "246.000",
+"tax": "25.646",
+"total": "245.201"
+}
+},
+{
+"id": 60,
+"img": "data/sets/fresh_bills/060.png",
+"look": "8ee38ee19d09ecb25945d3eece8795ad",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "60,000",
+"tax": "6,000",
+"total": "66,000",
+"paid": "100,000",
+"change": "34,000"
+}
+},
+{
+"id": 61,
+"img": "data/sets/fresh_bills/061.png",
+"look": "d6fb2db750ea90b2d4a56d5306ae5f90",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "38.636",
+"tax": "3,864",
+"total": "42,500",
+"paid": "50.000",
+"change": "7,500"
+}
+},
+{
+"id": 62,
+"img": "data/sets/fresh_bills/062.png",
+"look": "58ba1e225399227e3ae32463c6b997e0",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "74,000",
+"paid": "100,000",
+"change": "26,000"
+}
+},
+{
+"id": 63,
+"img": "data/sets/fresh_bills/063.png",
+"look": "08688b0103ee5955d71a8ed283e90fbe",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "63,000",
+"paid": "100,000",
+"change": "37,000"
+}
+},
+{
+"id": 64,
+"img": "data/sets/fresh_bills/064.png",
+"look": "fbde8c1073d40e7c8c8cab6e8ea7af9b",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "346,500",
+"paid": "346,500"
+}
+},
+{
+"id": 65,
+"img": "data/sets/fresh_bills/065.png",
+"look": "942fadbfdbf6cc306eaca78bae11f479",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "64.181",
+"tax": "6,418",
+"total": "70.599",
+"paid": "70.599",
+"change": "0"
+}
+},
+{
+"id": 66,
+"img": "data/sets/fresh_bills/066.png",
+"look": "9c165610916bb148be454dcf035ae122",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"paid": "167.000"
+}
+},
+{
+"id": 67,
+"img": "data/sets/fresh_bills/067.png",
+"look": "4400eb46b6d4670c89d2b49d36874f9c",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "43,181",
+"tax": "4,318",
+"total": "TOTAL 47,499",
+"paid": "48.000",
+"change": "501"
+}
+},
+{
+"id": 68,
+"img": "data/sets/fresh_bills/068.png",
+"look": "bd6d4ca7987b171bb3bd835743c8d88a",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "85,000",
+"paid": "100,000",
+"change": "15,000"
+}
+},
+{
+"id": 69,
+"img": "data/sets/fresh_bills/069.png",
+"look": "1f049c9fe673965f7cee5432dd1445f1",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "28,000",
+"total": "28,000",
+"paid": "50,000",
+"change": "22,000"
+}
+},
+{
+"id": 70,
+"img": "data/sets/fresh_bills/070.png",
+"look": "c0db1f046c1c5cda37b8d9b957fcc246",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "32,000",
+"paid": "35,000",
+"change": "3,000"
+}
+},
+{
+"id": 71,
+"img": "data/sets/fresh_bills/071.png",
+"look": "51a474ad9d56510cfb1e4d6dda265927",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "28,000",
+"total": "28,000",
+"paid": "50,000",
+"change": "22,000"
+}
+},
+{
+"id": 72,
+"img": "data/sets/fresh_bills/072.png",
+"look": "0ce2d78602289990bc157feea80a4a4b",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "40.000",
+"paid": "50.000",
+"change": "10.000"
+}
+},
+{
+"id": 73,
+"img": "data/sets/fresh_bills/073.png",
+"look": "c69bf7457a245259ad1b5fa8528949f9",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "31,500",
+"paid": "52,000",
+"change": "20,500"
+}
+},
+{
+"id": 74,
+"img": "data/sets/fresh_bills/074.png",
+"look": "4723212d10b8f2d293bde53d4ed8c54f",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "52.727",
+"tax": "5.273",
+"total": "58.000"
+}
+},
+{
+"id": 75,
+"img": "data/sets/fresh_bills/075.png",
+"look": "999a3b8f984c54a031dda1469ef3e2eb",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "28,000",
+"paid": "28,000",
+"change": "0"
+}
+},
+{
+"id": 76,
+"img": "data/sets/fresh_bills/076.png",
+"look": "291eb6d7f6270746f8fdad0ca0a659e5",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "369,000",
+"tax": "38,745",
+"total": "426,195"
+}
+},
+{
+"id": 77,
+"img": "data/sets/fresh_bills/077.png",
+"look": "8206ad133bab8a3e24089644718f8026",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "23,000",
+"paid": "23,000",
+"change": "0"
+}
+},
+{
+"id": 78,
+"img": "data/sets/fresh_bills/078.png",
+"look": "eb0188bb76e1613831b36f56a555c8e5",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "48,182",
+"tax": "10% 4,818",
+"total": "53,000"
+}
+},
+{
+"id": 79,
+"img": "data/sets/fresh_bills/079.png",
+"look": "4360b832472ffad9ea34d37dc51b5727",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "90,000",
+"paid": "100,000",
+"change": "10,000"
+}
+},
+{
+"id": 80,
+"img": "data/sets/fresh_bills/080.png",
+"look": "ce4183b282edfb307026a2ff4ff8e69e",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "121,000.00",
+"tax": "11,000.00",
+"total": "121,000.00",
+"change": "0.00"
+}
+},
+{
+"id": 81,
+"img": "data/sets/fresh_bills/081.png",
+"look": "ab259055dc20fa4d6537324e34ec30cc",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "492,500",
+"tax": "52,205",
+"total": "574,255"
+}
+},
+{
+"id": 82,
+"img": "data/sets/fresh_bills/082.png",
+"look": "ac96bc7e41e5142c6930fee7286d5b2f",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "22.000"
+}
+},
+{
+"id": 83,
+"img": "data/sets/fresh_bills/083.png",
+"look": "fa8bc8819f42485251fa25b17f46dacb",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "404.000",
+"tax": "42.420",
+"total": "466.620"
+}
+},
+{
+"id": 84,
+"img": "data/sets/fresh_bills/084.png",
+"look": "71913820eaa01e9617e9eb18c872f025",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "13,000",
+"paid": "50,000",
+"change": "37,000"
+}
+},
+{
+"id": 85,
+"img": "data/sets/fresh_bills/085.png",
+"look": "dcfc0c2c99f27bab9ce43f2c7451a7c9",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "975,000.00"
+}
+},
+{
+"id": 86,
+"img": "data/sets/fresh_bills/086.png",
+"look": "a1b9ddf7f15d6b2ff248c47a21dce60c",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "80,000"
+}
+},
+{
+"id": 87,
+"img": "data/sets/fresh_bills/087.png",
+"look": "e9af1c4f203ab03325945c0ddefd9c34",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "770,000",
+"paid": "770,000"
+}
+},
+{
+"id": 88,
+"img": "data/sets/fresh_bills/088.png",
+"look": "bb66c3914462f776b3cda43d322bf53b",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "29,090",
+"tax": "2,909",
+"total": "32,000"
+}
+},
+{
+"id": 89,
+"img": "data/sets/fresh_bills/089.png",
+"look": "a0774c151aed4b0fd98035a74fe7e971",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "80,000"
+}
+},
+{
+"id": 90,
+"img": "data/sets/fresh_bills/090.png",
+"look": "7f08df7922da3c2f7c3a778aed880d77",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "90.000",
+"total": "90.000"
+}
+},
+{
+"id": 91,
+"img": "data/sets/fresh_bills/091.png",
+"look": "0431973025f63045b91b3daf16d83125",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "161.000",
+"paid": "161.000",
+"change": "0"
+}
+},
+{
+"id": 92,
+"img": "data/sets/fresh_bills/092.png",
+"look": "0005c2fbd449177c0478458566f3ba63",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "49.500",
+"tax": "5.198",
+"total": "57.173"
+}
+},
+{
+"id": 93,
+"img": "data/sets/fresh_bills/093.png",
+"look": "c26cea4c1942ed1e6f1cab8e041acfc1",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "107,272.00",
+"tax": "10,727.00",
+"total": "117,999.00",
+"change": "0.00"
+}
+},
+{
+"id": 94,
+"img": "data/sets/fresh_bills/094.png",
+"look": "2e94d1cd600bd1b18fce2f068f3640ab",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"total": "13,500",
+"paid": "13,500",
+"change": "0"
+}
+},
+{
+"id": 95,
+"img": "data/sets/fresh_bills/095.png",
+"look": "301e43180336dc2d4281da2f7833aac0",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "17,000",
+"total": "17,000",
+"paid": "52,000",
+"change": "35,000"
+}
+},
+{
+"id": 96,
+"img": "data/sets/fresh_bills/096.png",
+"look": "ef6e8c571abaf4cd6c4c42e1b83941b2",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"tax": "4,909",
+"total": "53,999",
+"paid": "54,000"
+}
+},
+{
+"id": 97,
+"img": "data/sets/fresh_bills/097.png",
+"look": "674f1fda047bdf2d815a36e137206085",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "261,000",
+"tax": "27,666",
+"total": "304,326"
+}
+},
+{
+"id": 98,
+"img": "data/sets/fresh_bills/098.png",
+"look": "dc07342262b108f7ec2defcdbe6e568d",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "273,000",
+"total": "300,300"
+}
+},
+{
+"id": 99,
+"img": "data/sets/fresh_bills/099.png",
+"look": "f0c8c54f43ae15f94943472b15073c42",
+"type": "bills",
+"damage": null,
+"fields": [
+{
+"key": "subtotal",
+"label": "subtotal",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "paid",
+"label": "cash paid by the customer",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "change",
+"label": "change given back",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"subtotal": "30,000",
+"total": "30,000"
+}
+}
+]

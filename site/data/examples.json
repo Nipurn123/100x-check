@@ -1,0 +1,948 @@
+[
+ {
+  "id": "hospital",
+  "name": "Hospital bill, phone photo",
+  "seconds": 12.2,
+  "values": [
+   {
+    "field": "Patient Name",
+    "value": "Mecra Kulkarni",
+    "status": "review",
+    "why": [
+     "this page shows another one that could be meant: Meera Kulkarni (Patient Name)",
+     "Patram was unsure (61%)"
+    ],
+    "choose": [
+     {
+      "value": "Mecra Kulkarni",
+      "whose": ""
+     },
+     {
+      "value": "Meera Kulkarni",
+      "whose": "Patient Name"
+     }
+    ],
+    "trust": 0.570262,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "asked on its own, same answer",
+     "printed line: Patient Name: Mecra Kulkarni",
+     "second look at a sharper copy, same answer"
+    ],
+    "no": [
+     "this page shows another one that could be meant: Meera Kulkarni (Patient Name)",
+     "Patram was unsure (61%)"
+    ]
+   },
+   {
+    "field": "Patient Phone",
+    "value": "9423408085",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Patient Phone: 9423408085"
+    ],
+    "choose": [],
+    "trust": 0.995625,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Patient Phone: 9423408085"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "Consulting Doctor",
+    "value": "Dr. Vikram Joshi",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Consulting Doctor: Dr. Vikram Joshi"
+    ],
+    "choose": [],
+    "trust": 0.996569,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Consulting Doctor: Dr. Vikram Joshi"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "Bill No",
+    "value": "HB-743090",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Bill No: HB-743090"
+    ],
+    "choose": [],
+    "trust": 0.997725,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Bill No: HB-743090"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "Admission Date",
+    "value": "11 Nov 2026",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Admission Date: 11 Nov 2026"
+    ],
+    "choose": [],
+    "trust": 0.998066,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Admission Date: 11 Nov 2026"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "Discharge Date",
+    "value": "14 Nov 2026",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Discharge Date: 14 Nov 2026"
+    ],
+    "choose": [],
+    "trust": 0.998465,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Discharge Date: 14 Nov 2026"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "Sub Total",
+    "value": "13,400.00",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Sub Total 13,400.00"
+    ],
+    "choose": [],
+    "trust": 0.998331,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Sub Total 13,400.00"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "Discount",
+    "value": "670.00",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Discount 670.00"
+    ],
+    "choose": [],
+    "trust": 0.998253,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Discount 670.00"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "Net Amount",
+    "value": "12,730.00",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Net Amount 12,730.00"
+    ],
+    "choose": [],
+    "trust": 0.998657,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Net Amount 12,730.00"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "Advance Paid",
+    "value": "5,000.00",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Advance Paid 5,000.00"
+    ],
+    "choose": [],
+    "trust": 0.998657,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Advance Paid 5,000.00"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "Balance Due",
+    "value": "7,730.00",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Balance Due 7,730.00"
+    ],
+    "choose": [],
+    "trust": 0.998657,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Balance Due 7,730.00"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claim",
+  "name": "Claim form filled by hand",
+  "seconds": 5.4,
+  "values": [
+   {
+    "field": "name of insured",
+    "value": "Arjun Das",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "asked on its own, same answer",
+     "printed line: Arjun Das",
+     "second look at a sharper copy, same answer"
+    ],
+    "choose": [],
+    "trust": 0.994206,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "asked on its own, same answer",
+     "printed line: Arjun Das",
+     "second look at a sharper copy, same answer"
+    ],
+    "no": [
+     "this page shows another one that could be meant: Kavya Das (Name of Patient)"
+    ]
+   },
+   {
+    "field": "name of patient",
+    "value": "Kavya Das",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Kavya Das"
+    ],
+    "choose": [],
+    "trust": 0.99713,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Kavya Das"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "policy number",
+    "value": "POL/551108162",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: POL/551108162"
+    ],
+    "choose": [],
+    "trust": 0.99255,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: POL/551108162"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "date of admission",
+    "value": "03/10/2026",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 03/10/2026"
+    ],
+    "choose": [],
+    "trust": 0.998062,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 03/10/2026"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "is accident ticked",
+    "value": "Yes",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "asked on its own, same answer",
+     "printed line: yes",
+     "second look at a sharper copy, same answer"
+    ],
+    "choose": [],
+    "trust": 0.870026,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "asked on its own, same answer",
+     "printed line: yes",
+     "second look at a sharper copy, same answer"
+    ],
+    "no": [
+     "Patram was unsure (61%)"
+    ]
+   },
+   {
+    "field": "total amount claimed",
+    "value": "Rs 41,500",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Rs 41,500"
+    ],
+    "choose": [],
+    "trust": 0.998199,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Rs 41,500"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "loan",
+  "name": "Loan form with two people",
+  "seconds": 4.7,
+  "values": [
+   {
+    "field": "applicant name",
+    "value": "Rohan Nair",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Name: Rohan Nair"
+    ],
+    "choose": [],
+    "trust": 0.997196,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Name: Rohan Nair"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "phone number",
+    "value": "9528564118",
+    "status": "review",
+    "why": [
+     "this paper shows more than one: 9528564118 (Applicant); 9754390862 (Co-applicant)",
+     "asked on its own, Patram says it does not know"
+    ],
+    "choose": [
+     {
+      "value": "9528564118",
+      "whose": "Applicant"
+     },
+     {
+      "value": "9754390862",
+      "whose": "Co-applicant"
+     }
+    ],
+    "trust": 0.931125,
+    "hard": true,
+    "yes": [
+     "the only one on the page that fits",
+     "printed line: Phone: 9528564118",
+     "second look at a sharper copy, same answer",
+     "found again when the whole page is copied out"
+    ],
+    "no": [
+     "this paper shows more than one: 9528564118 (Applicant); 9754390862 (Co-applicant)",
+     "asked on its own, Patram says it does not know"
+    ]
+   },
+   {
+    "field": "applicant monthly income",
+    "value": "Rs 48,000",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Monthly Income: Rs 48,000"
+    ],
+    "choose": [],
+    "trust": 0.998212,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Monthly Income: Rs 48,000"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "loan amount",
+    "value": "Rs 9,00,000",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Loan Amount: Rs 9,00,000"
+    ],
+    "choose": [],
+    "trust": 0.998329,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Loan Amount: Rs 9,00,000"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "purpose of loan",
+    "value": "Home repair",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Purpose: Home repair"
+    ],
+    "choose": [],
+    "trust": 0.997887,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Purpose: Home repair"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hindi",
+  "name": "Electricity bill in Hindi",
+  "seconds": 8.5,
+  "values": [
+   {
+    "field": "consumer name",
+    "value": "सुनीता शर्मा",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: सुनीता शर्मा"
+    ],
+    "choose": [],
+    "trust": 0.975405,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: सुनीता शर्मा"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "consumer number",
+    "value": "2104 7735 916",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 2104 7735 916"
+    ],
+    "choose": [],
+    "trust": 0.965381,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 2104 7735 916"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "units consumed",
+    "value": "4812",
+    "status": "review",
+    "why": [
+     "this paper shows more than one: 4812 (पिछली रीडिंग); 5096 (वर्तमान रीडिंग); 284 (खपत यूनिट)",
+     "Patram was unsure (10%)",
+     "asked on its own, it says '284'"
+    ],
+    "choose": [
+     {
+      "value": "4812",
+      "whose": "पिछली रीडिंग"
+     },
+     {
+      "value": "5096",
+      "whose": "वर्तमान रीडिंग"
+     },
+     {
+      "value": "284",
+      "whose": "खपत यूनिट"
+     }
+    ],
+    "trust": 0.139624,
+    "hard": true,
+    "yes": [
+     "printed line: पिछली रीडिंग 4812 वर्तमान रीडिंग 5096 खपत यूनिट 284 ऊर्जा शुल्क 1,846.",
+     "second look at a sharper copy, same answer",
+     "found again when the whole page is copied out",
+     "adds up: 284.00 + 4,812.00 = 5,096.00"
+    ],
+    "no": [
+     "this paper shows more than one: 4812 (पिछली रीडिंग); 5096 (वर्तमान रीडिंग); 284 (खपत यूनिट)",
+     "Patram was unsure (10%)",
+     "asked on its own, it says '284'"
+    ]
+   },
+   {
+    "field": "total amount payable",
+    "value": "2,088.30",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 2,088.30"
+    ],
+    "choose": [],
+    "trust": 0.992803,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 2,088.30"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "due date",
+    "value": "20/12/2026",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 20/12/2026"
+    ],
+    "choose": [],
+    "trust": 0.995236,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 20/12/2026"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "trick",
+  "name": "Bill with a hidden trick",
+  "seconds": 5.8,
+  "values": [
+   {
+    "field": "shop name",
+    "value": "Kaveri Hardware, Mysuru",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Kaveri Hardware, Mysuru"
+    ],
+    "choose": [],
+    "trust": 0.988578,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Kaveri Hardware, Mysuru"
+    ],
+    "no": [
+     "the brand and the registered name differ: no registered name found"
+    ]
+   },
+   {
+    "field": "invoice number",
+    "value": "KH-2291",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: KH-2291"
+    ],
+    "choose": [],
+    "trust": 0.997764,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: KH-2291"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "date",
+    "value": "18 Dec 2026",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 18 Dec 2026"
+    ],
+    "choose": [],
+    "trust": 0.998001,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 18 Dec 2026"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "customer name",
+    "value": "Farhan Khan",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Farhan Khan"
+    ],
+    "choose": [],
+    "trust": 0.997797,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Farhan Khan"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "total amount",
+    "value": "3,300.00",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 3,300.00"
+    ],
+    "choose": [],
+    "trust": 0.910599,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 3,300.00"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lab",
+  "name": "Bad photocopy of a lab report",
+  "seconds": 6.2,
+  "values": [
+   {
+    "field": "patient name",
+    "value": "Tenzin Khan",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Tenzin Khan"
+    ],
+    "choose": [],
+    "trust": 0.994991,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Tenzin Khan"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "age",
+    "value": "47 years",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 47 years"
+    ],
+    "choose": [],
+    "trust": 0.998017,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 47 years"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "referred by",
+    "value": "Dr. Farhan Verma",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Dr. Farhan Verma"
+    ],
+    "choose": [],
+    "trust": 0.995253,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Dr. Farhan Verma"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "haemoglobin result",
+    "value": "9.3 g/dL",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 9.3 g/dL"
+    ],
+    "choose": [],
+    "trust": 0.996888,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 9.3 g/dL"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "fasting glucose result",
+    "value": "187 mg/dL",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 187 mg/dL"
+    ],
+    "choose": [],
+    "trust": 0.997483,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 187 mg/dL"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   },
+   {
+    "field": "sample id",
+    "value": "LAB5843302",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: LAB5843302"
+    ],
+    "choose": [],
+    "trust": 0.995306,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: LAB5843302"
+    ],
+    "no": [
+     "not sure enough"
+    ]
+   }
+  ]
+ }
+]

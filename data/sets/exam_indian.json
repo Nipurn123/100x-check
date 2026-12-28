@@ -1,0 +1,3812 @@
+[
+{
+"id": 0,
+"img": "data/docs/exam/invoice_00.png",
+"look": "292ef5bc9b35263a43b43b57f237686f",
+"type": "invoice",
+"damage": null,
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "buyer_name",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst_amount",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "round_off",
+"label": "round off",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vehicle_number",
+"label": "vehicle number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"invoice_number": "INV-12782",
+"invoice_date": "2024-06-04",
+"buyer_name": "Naveen Khan",
+"taxable_value": 2489.0,
+"cgst_amount": 224.01,
+"round_off": -0.02,
+"grand_total": 2937,
+"vehicle_number": "RJ35 GA 9075"
+}
+},
+{
+"id": 1,
+"img": "data/docs/exam/invoice_01.png",
+"look": "a7a7b4ea1322c4205355ab66080c906b",
+"type": "invoice",
+"damage": null,
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "buyer_name",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst_amount",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "round_off",
+"label": "round off",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vehicle_number",
+"label": "vehicle number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"invoice_number": null,
+"invoice_date": "2024-07-11",
+"buyer_name": "Arjun Joshi",
+"taxable_value": 7171.5,
+"cgst_amount": 645.43,
+"round_off": -0.36,
+"grand_total": 8462,
+"vehicle_number": "RJ54 GA 1377"
+}
+},
+{
+"id": 2,
+"img": "data/docs/exam/invoice_02.png",
+"look": "16eec801c7506a9b0cdabf13169b6ffb",
+"type": "invoice",
+"damage": null,
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "buyer_name",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst_amount",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "round_off",
+"label": "round off",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vehicle_number",
+"label": "vehicle number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"invoice_number": "INV-51385",
+"invoice_date": "2024-11-09",
+"buyer_name": "Farhan Bose",
+"taxable_value": 6023,
+"cgst_amount": 542.07,
+"round_off": -0.14,
+"grand_total": 7107,
+"vehicle_number": "RJ11 GA 4547"
+}
+},
+{
+"id": 3,
+"img": "data/docs/exam/invoice_03.png",
+"look": "fe2a796dd92d233c0e85e37de55e4372",
+"type": "invoice",
+"damage": null,
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "buyer_name",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst_amount",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "round_off",
+"label": "round off",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vehicle_number",
+"label": "vehicle number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"invoice_number": null,
+"invoice_date": "2025-06-16",
+"buyer_name": "Vikram Nair",
+"taxable_value": 21075,
+"cgst_amount": 1896.75,
+"round_off": -0.5,
+"grand_total": 24868,
+"vehicle_number": "RJ24 GA 5229"
+}
+},
+{
+"id": 4,
+"img": "data/docs/exam/invoice_04.png",
+"look": "5be66434cbb734a81aaf977d5543bf57",
+"type": "invoice",
+"damage": null,
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "buyer_name",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst_amount",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "round_off",
+"label": "round off",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vehicle_number",
+"label": "vehicle number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"invoice_number": "INV-22106",
+"invoice_date": "2024-11-13",
+"buyer_name": "Sneha Gupta",
+"taxable_value": 2700.0,
+"cgst_amount": 243.0,
+"round_off": 0.0,
+"grand_total": 3186,
+"vehicle_number": "RJ49 GA 9038"
+}
+},
+{
+"id": 5,
+"img": "data/docs/exam/invoice_05.png",
+"look": "84cec46599ded0ef247d81d37dc36401",
+"type": "invoice",
+"damage": null,
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "buyer_name",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst_amount",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "round_off",
+"label": "round off",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vehicle_number",
+"label": "vehicle number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"invoice_number": "INV-15781",
+"invoice_date": "2026-02-27",
+"buyer_name": "Ritu Pillai",
+"taxable_value": 5799.0,
+"cgst_amount": 521.91,
+"round_off": 0.18,
+"grand_total": 6843,
+"vehicle_number": "RJ12 GA 3663"
+}
+},
+{
+"id": 6,
+"img": "data/docs/exam/invoice_06.png",
+"look": "01b61dd77346e8d6693fbe36381f6f56",
+"type": "invoice",
+"damage": null,
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "buyer_name",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst_amount",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "round_off",
+"label": "round off",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vehicle_number",
+"label": "vehicle number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"invoice_number": "INV-85049",
+"invoice_date": "2026-03-27",
+"buyer_name": "Rohan Nair",
+"taxable_value": 10405.0,
+"cgst_amount": 936.45,
+"round_off": 0.1,
+"grand_total": 12278,
+"vehicle_number": "RJ20 GA 3051"
+}
+},
+{
+"id": 7,
+"img": "data/sets/exam_indian/007.png",
+"look": "fef28b0a878744121e5d52043aeece5b",
+"type": "invoice",
+"damage": null,
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "buyer_name",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst_amount",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "round_off",
+"label": "round off",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vehicle_number",
+"label": "vehicle number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"invoice_number": "INV-6556",
+"invoice_date": "2026-03-02",
+"buyer_name": "Vikram Joshi",
+"taxable_value": 10174.5,
+"cgst_amount": 915.7,
+"round_off": 0.1,
+"grand_total": 12006,
+"vehicle_number": "RJ32 GA 9822"
+}
+},
+{
+"id": 8,
+"img": "data/docs/exam/invoice_08.png",
+"look": "71ba70287b58897767284abf214f085d",
+"type": "invoice",
+"damage": null,
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "buyer_name",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst_amount",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "round_off",
+"label": "round off",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vehicle_number",
+"label": "vehicle number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"invoice_number": "INV-20253",
+"invoice_date": "2024-12-22",
+"buyer_name": "Ritu Reddy",
+"taxable_value": 26760,
+"cgst_amount": 2408.4,
+"round_off": 0.2,
+"grand_total": 31577,
+"vehicle_number": "RJ16 GA 5118"
+}
+},
+{
+"id": 9,
+"img": "data/docs/exam/invoice_09.png",
+"look": "6e6a6c7cbc6fd8c8cfc2d8726b9c64ec",
+"type": "invoice",
+"damage": null,
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "buyer_name",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst_amount",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "round_off",
+"label": "round off",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vehicle_number",
+"label": "vehicle number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"invoice_number": "INV-1934",
+"invoice_date": "2024-01-18",
+"buyer_name": "Divya Iyer",
+"taxable_value": 6817,
+"cgst_amount": 613.53,
+"round_off": -0.06,
+"grand_total": 8044,
+"vehicle_number": "RJ10 GA 3990"
+}
+},
+{
+"id": 10,
+"img": "data/sets/exam_indian/010.png",
+"look": "f93e7a8e394200a38762bff9b6b1a295",
+"type": "invoice",
+"damage": null,
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "buyer_name",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst_amount",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "round_off",
+"label": "round off",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vehicle_number",
+"label": "vehicle number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"invoice_number": null,
+"invoice_date": "2025-04-28",
+"buyer_name": "Aarav Reddy",
+"taxable_value": 28141,
+"cgst_amount": 2532.69,
+"round_off": -0.38,
+"grand_total": 33206,
+"vehicle_number": "RJ44 GA 2946"
+}
+},
+{
+"id": 11,
+"img": "data/docs/exam/invoice_11.png",
+"look": "111f3f9114c675af8a5b7a73ebdee7e8",
+"type": "invoice",
+"damage": null,
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "buyer_name",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst_amount",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "round_off",
+"label": "round off",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vehicle_number",
+"label": "vehicle number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"invoice_number": "INV-53725",
+"invoice_date": "2024-11-27",
+"buyer_name": "Naveen Nair",
+"taxable_value": 15977.0,
+"cgst_amount": 1437.93,
+"round_off": 0.14,
+"grand_total": 18853,
+"vehicle_number": "RJ49 GA 1384"
+}
+},
+{
+"id": 12,
+"img": "data/docs/exam/invoice_12.png",
+"look": "3c8e67ed7a8846dafa317780f77823c0",
+"type": "invoice",
+"damage": null,
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "buyer_name",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst_amount",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "round_off",
+"label": "round off",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vehicle_number",
+"label": "vehicle number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"invoice_number": null,
+"invoice_date": "2024-06-09",
+"buyer_name": "Ishaan Patel",
+"taxable_value": 6608,
+"cgst_amount": 594.72,
+"round_off": -0.44,
+"grand_total": 7797,
+"vehicle_number": "RJ44 GA 5988"
+}
+},
+{
+"id": 13,
+"img": "data/sets/exam_indian/013.png",
+"look": "c5344e2e6df4a7b4bbc5e34ac232fbcb",
+"type": "invoice",
+"damage": null,
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "buyer_name",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst_amount",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "round_off",
+"label": "round off",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vehicle_number",
+"label": "vehicle number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"invoice_number": "INV-76863",
+"invoice_date": "2026-02-11",
+"buyer_name": "Farhan Mehta",
+"taxable_value": 2678,
+"cgst_amount": 241.02,
+"round_off": -0.04,
+"grand_total": 3160,
+"vehicle_number": "RJ40 GA 4598"
+}
+},
+{
+"id": 14,
+"img": "data/docs/exam/invoice_14.png",
+"look": "d4b8cc13b299929f7f67b70d7ad4a9c1",
+"type": "invoice",
+"damage": null,
+"fields": [
+{
+"key": "invoice_number",
+"label": "invoice number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "invoice_date",
+"label": "invoice date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "buyer_name",
+"label": "buyer name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "taxable_value",
+"label": "taxable value",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "cgst_amount",
+"label": "CGST amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "round_off",
+"label": "round off",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "grand_total",
+"label": "grand total",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "vehicle_number",
+"label": "vehicle number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"invoice_number": "INV-58601",
+"invoice_date": "2026-10-07",
+"buyer_name": "Naveen Khan",
+"taxable_value": 10233.0,
+"cgst_amount": 920.97,
+"round_off": 0.06,
+"grand_total": 12075,
+"vehicle_number": "RJ17 GA 8425"
+}
+},
+{
+"id": 15,
+"img": "data/docs/exam/property_tax_00.png",
+"look": "953d0ce0f18e5d09c9963030dfe0320c",
+"type": "property_tax",
+"damage": null,
+"fields": [
+{
+"key": "owner_name",
+"label": "owner name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property_id",
+"label": "property id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "built_up_area",
+"label": "built up area",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "property_tax",
+"label": "property tax",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "rebate",
+"label": "rebate",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_paid",
+"label": "total paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "payment_date",
+"label": "payment date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "ward_number",
+"label": "ward number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"owner_name": "Ishaan Gupta",
+"property_id": "W20-80381",
+"built_up_area": 2710,
+"property_tax": 4878.0,
+"rebate": 243.9,
+"total_paid": 5169.1,
+"payment_date": "2024-10-10",
+"ward_number": "60"
+}
+},
+{
+"id": 16,
+"img": "data/sets/exam_indian/016.png",
+"look": "286356ad05e920effc5cb7e77b40b6a6",
+"type": "property_tax",
+"damage": null,
+"fields": [
+{
+"key": "owner_name",
+"label": "owner name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property_id",
+"label": "property id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "built_up_area",
+"label": "built up area",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "property_tax",
+"label": "property tax",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "rebate",
+"label": "rebate",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_paid",
+"label": "total paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "payment_date",
+"label": "payment date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "ward_number",
+"label": "ward number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"owner_name": null,
+"property_id": "W14-77056",
+"built_up_area": 814,
+"property_tax": 1465.2,
+"rebate": 73.26,
+"total_paid": 1751.94,
+"payment_date": "2026-03-08",
+"ward_number": "33"
+}
+},
+{
+"id": 17,
+"img": "data/docs/exam/property_tax_02.png",
+"look": "48e6eccbf2212992dae5e042445f3a22",
+"type": "property_tax",
+"damage": null,
+"fields": [
+{
+"key": "owner_name",
+"label": "owner name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property_id",
+"label": "property id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "built_up_area",
+"label": "built up area",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "property_tax",
+"label": "property tax",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "rebate",
+"label": "rebate",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_paid",
+"label": "total paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "payment_date",
+"label": "payment date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "ward_number",
+"label": "ward number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"owner_name": "Pooja Iyer",
+"property_id": "W14-82744",
+"built_up_area": 1449,
+"property_tax": 4636.8,
+"rebate": 231.84,
+"total_paid": 4819.96,
+"payment_date": null,
+"ward_number": "57"
+}
+},
+{
+"id": 18,
+"img": "data/docs/exam/property_tax_03.png",
+"look": "22415334e1bd49218d7ea3f4596a3b06",
+"type": "property_tax",
+"damage": null,
+"fields": [
+{
+"key": "owner_name",
+"label": "owner name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property_id",
+"label": "property id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "built_up_area",
+"label": "built up area",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "property_tax",
+"label": "property tax",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "rebate",
+"label": "rebate",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_paid",
+"label": "total paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "payment_date",
+"label": "payment date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "ward_number",
+"label": "ward number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"owner_name": "Meera Mehta",
+"property_id": "W24-90527",
+"built_up_area": 1331,
+"property_tax": 2395.8,
+"rebate": 119.79,
+"total_paid": 2636.01,
+"payment_date": "2025-04-12",
+"ward_number": "50"
+}
+},
+{
+"id": 19,
+"img": "data/sets/exam_indian/019.png",
+"look": "9b10f6bb32dfdf14932d485c24c17161",
+"type": "property_tax",
+"damage": null,
+"fields": [
+{
+"key": "owner_name",
+"label": "owner name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property_id",
+"label": "property id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "built_up_area",
+"label": "built up area",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "property_tax",
+"label": "property tax",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "rebate",
+"label": "rebate",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_paid",
+"label": "total paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "payment_date",
+"label": "payment date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "ward_number",
+"label": "ward number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"owner_name": "Farhan Nair",
+"property_id": "W85-89046",
+"built_up_area": 4190,
+"property_tax": 13408.0,
+"rebate": 670.4,
+"total_paid": 13152.6,
+"payment_date": "2025-01-13",
+"ward_number": "27"
+}
+},
+{
+"id": 20,
+"img": "data/docs/exam/property_tax_05.png",
+"look": "f4ba587cdd1993b9807d77ca92b0c78f",
+"type": "property_tax",
+"damage": null,
+"fields": [
+{
+"key": "owner_name",
+"label": "owner name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property_id",
+"label": "property id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "built_up_area",
+"label": "built up area",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "property_tax",
+"label": "property tax",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "rebate",
+"label": "rebate",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_paid",
+"label": "total paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "payment_date",
+"label": "payment date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "ward_number",
+"label": "ward number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"owner_name": "Divya Das",
+"property_id": "W02-19046",
+"built_up_area": 1739,
+"property_tax": 3130.2,
+"rebate": 156.51,
+"total_paid": 3508.69,
+"payment_date": "2025-10-20",
+"ward_number": "89"
+}
+},
+{
+"id": 21,
+"img": "data/docs/exam/property_tax_06.png",
+"look": "5b790eea6a7c2716b3a16c16cfdda886",
+"type": "property_tax",
+"damage": null,
+"fields": [
+{
+"key": "owner_name",
+"label": "owner name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property_id",
+"label": "property id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "built_up_area",
+"label": "built up area",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "property_tax",
+"label": "property tax",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "rebate",
+"label": "rebate",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_paid",
+"label": "total paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "payment_date",
+"label": "payment date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "ward_number",
+"label": "ward number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"owner_name": "Meera Khan",
+"property_id": "W45-77349",
+"built_up_area": 2339,
+"property_tax": 5613.6,
+"rebate": 280.68,
+"total_paid": 5867.92,
+"payment_date": "2026-03-15",
+"ward_number": "91"
+}
+},
+{
+"id": 22,
+"img": "data/sets/exam_indian/022.png",
+"look": "cba06c00635f0b941ec18b1d1a43c84f",
+"type": "property_tax",
+"damage": null,
+"fields": [
+{
+"key": "owner_name",
+"label": "owner name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property_id",
+"label": "property id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "built_up_area",
+"label": "built up area",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "property_tax",
+"label": "property tax",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "rebate",
+"label": "rebate",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_paid",
+"label": "total paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "payment_date",
+"label": "payment date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "ward_number",
+"label": "ward number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"owner_name": "Pooja Yadav",
+"property_id": "W82-18413",
+"built_up_area": 1524,
+"property_tax": 3657.6,
+"rebate": 182.88,
+"total_paid": 3834.72,
+"payment_date": null,
+"ward_number": "47"
+}
+},
+{
+"id": 23,
+"img": "data/docs/exam/property_tax_08.png",
+"look": "e3475d587a60b770139e4227c9a00582",
+"type": "property_tax",
+"damage": null,
+"fields": [
+{
+"key": "owner_name",
+"label": "owner name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property_id",
+"label": "property id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "built_up_area",
+"label": "built up area",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "property_tax",
+"label": "property tax",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "rebate",
+"label": "rebate",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_paid",
+"label": "total paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "payment_date",
+"label": "payment date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "ward_number",
+"label": "ward number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"owner_name": "Naveen Nair",
+"property_id": "W44-23378",
+"built_up_area": 661,
+"property_tax": 1586.4,
+"rebate": 79.32,
+"total_paid": 1867.08,
+"payment_date": "2025-05-19",
+"ward_number": "99"
+}
+},
+{
+"id": 24,
+"img": "data/docs/exam/property_tax_09.png",
+"look": "a1b50cc35727666a5b1bdba94cd5a8e6",
+"type": "property_tax",
+"damage": null,
+"fields": [
+{
+"key": "owner_name",
+"label": "owner name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property_id",
+"label": "property id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "built_up_area",
+"label": "built up area",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "property_tax",
+"label": "property tax",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "rebate",
+"label": "rebate",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_paid",
+"label": "total paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "payment_date",
+"label": "payment date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "ward_number",
+"label": "ward number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"owner_name": "Tenzin Iyer",
+"property_id": "W47-32336",
+"built_up_area": 3561,
+"property_tax": 11395.2,
+"rebate": 569.76,
+"total_paid": 11185.44,
+"payment_date": "2024-11-22",
+"ward_number": "60"
+}
+},
+{
+"id": 25,
+"img": "data/sets/exam_indian/025.png",
+"look": "8c9dd0908f353761cee6d913afe26f42",
+"type": "property_tax",
+"damage": null,
+"fields": [
+{
+"key": "owner_name",
+"label": "owner name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property_id",
+"label": "property id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "built_up_area",
+"label": "built up area",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "property_tax",
+"label": "property tax",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "rebate",
+"label": "rebate",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_paid",
+"label": "total paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "payment_date",
+"label": "payment date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "ward_number",
+"label": "ward number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"owner_name": "Lakshmi Das",
+"property_id": "W67-86584",
+"built_up_area": 3994,
+"property_tax": 7189.2,
+"rebate": 359.46,
+"total_paid": 7069.74,
+"payment_date": "2026-08-03",
+"ward_number": "27"
+}
+},
+{
+"id": 26,
+"img": "data/docs/exam/property_tax_11.png",
+"look": "b186f8334a44e4c239ea19734df09281",
+"type": "property_tax",
+"damage": null,
+"fields": [
+{
+"key": "owner_name",
+"label": "owner name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property_id",
+"label": "property id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "built_up_area",
+"label": "built up area",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "property_tax",
+"label": "property tax",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "rebate",
+"label": "rebate",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_paid",
+"label": "total paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "payment_date",
+"label": "payment date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "ward_number",
+"label": "ward number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"owner_name": "Ritu Patel",
+"property_id": "W03-58616",
+"built_up_area": 1283,
+"property_tax": 4105.6,
+"rebate": 205.28,
+"total_paid": 4435.32,
+"payment_date": "2025-02-25",
+"ward_number": "47"
+}
+},
+{
+"id": 27,
+"img": "data/docs/exam/property_tax_12.png",
+"look": "98c4fc8305578a72d6e86a631d146284",
+"type": "property_tax",
+"damage": null,
+"fields": [
+{
+"key": "owner_name",
+"label": "owner name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property_id",
+"label": "property id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "built_up_area",
+"label": "built up area",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "property_tax",
+"label": "property tax",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "rebate",
+"label": "rebate",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_paid",
+"label": "total paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "payment_date",
+"label": "payment date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "ward_number",
+"label": "ward number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"owner_name": "Kavya Joshi",
+"property_id": "W38-56237",
+"built_up_area": 2677,
+"property_tax": 8566.4,
+"rebate": 428.32,
+"total_paid": 8378.08,
+"payment_date": "2024-04-19",
+"ward_number": "32"
+}
+},
+{
+"id": 28,
+"img": "data/sets/exam_indian/028.png",
+"look": "c9bd71d06f9bbd049cca491c2b748395",
+"type": "property_tax",
+"damage": null,
+"fields": [
+{
+"key": "owner_name",
+"label": "owner name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property_id",
+"label": "property id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "built_up_area",
+"label": "built up area",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "property_tax",
+"label": "property tax",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "rebate",
+"label": "rebate",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_paid",
+"label": "total paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "payment_date",
+"label": "payment date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "ward_number",
+"label": "ward number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"owner_name": "Sneha Mehta",
+"property_id": "W80-90242",
+"built_up_area": 2481,
+"property_tax": 4465.8,
+"rebate": 223.29,
+"total_paid": 4482.51,
+"payment_date": "2026-10-05",
+"ward_number": "92"
+}
+},
+{
+"id": 29,
+"img": "data/docs/exam/property_tax_14.png",
+"look": "54d8ed81e86f1cb5f850ca85804122f6",
+"type": "property_tax",
+"damage": null,
+"fields": [
+{
+"key": "owner_name",
+"label": "owner name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "property_id",
+"label": "property id",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "built_up_area",
+"label": "built up area",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "property_tax",
+"label": "property tax",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "rebate",
+"label": "rebate",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_paid",
+"label": "total paid",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "payment_date",
+"label": "payment date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "ward_number",
+"label": "ward number",
+"kind": "text",
+"true": "text"
+}
+],
+"gt": {
+"owner_name": "Ishaan Kulkarni",
+"property_id": "W54-49253",
+"built_up_area": 1241,
+"property_tax": 2978.4,
+"rebate": 148.92,
+"total_paid": 3244.48,
+"payment_date": "2025-08-04",
+"ward_number": "11"
+}
+},
+{
+"id": 30,
+"img": "data/docs/exam/courier_00.png",
+"look": "fcfa1dafb632498f3a425f8c1f00a45b",
+"type": "courier",
+"damage": null,
+"fields": [
+{
+"key": "tracking_number",
+"label": "tracking number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_name",
+"label": "sender name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_name",
+"label": "receiver name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_pin_code",
+"label": "receiver pin code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "booking_date",
+"label": "booking date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_charge",
+"label": "total charge",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"tracking_number": "351676565710",
+"sender_name": "Divya Verma",
+"receiver_name": "Sneha Kulkarni",
+"receiver_pin_code": "682071",
+"booking_date": "2025-10-24",
+"weight_in_kg": 0.5,
+"total_charge": 196.77
+}
+},
+{
+"id": 31,
+"img": "data/docs/exam/courier_01.png",
+"look": "e916b3fad18508e417a980a50f05c00d",
+"type": "courier",
+"damage": null,
+"fields": [
+{
+"key": "tracking_number",
+"label": "tracking number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_name",
+"label": "sender name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_name",
+"label": "receiver name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_pin_code",
+"label": "receiver pin code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "booking_date",
+"label": "booking date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_charge",
+"label": "total charge",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"tracking_number": "705691095359",
+"sender_name": "Gurpreet Joshi",
+"receiver_name": "Vikram Verma",
+"receiver_pin_code": "411041",
+"booking_date": "2026-12-17",
+"weight_in_kg": 2.75,
+"total_charge": 196.77
+}
+},
+{
+"id": 32,
+"img": "data/docs/exam/courier_02.png",
+"look": "517cb347f2451fbb8b6d5f5fd30aa726",
+"type": "courier",
+"damage": null,
+"fields": [
+{
+"key": "tracking_number",
+"label": "tracking number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_name",
+"label": "sender name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_name",
+"label": "receiver name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_pin_code",
+"label": "receiver pin code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "booking_date",
+"label": "booking date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_charge",
+"label": "total charge",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"tracking_number": "116345052244",
+"sender_name": "Ishaan Pillai",
+"receiver_name": "Ishaan Kulkarni",
+"receiver_pin_code": "226080",
+"booking_date": "2026-05-03",
+"weight_in_kg": 2.75,
+"total_charge": 196.77
+}
+},
+{
+"id": 33,
+"img": "data/docs/exam/courier_03.png",
+"look": "695ba2469fc98da266cafa7a05b92e79",
+"type": "courier",
+"damage": null,
+"fields": [
+{
+"key": "tracking_number",
+"label": "tracking number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_name",
+"label": "sender name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_name",
+"label": "receiver name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_pin_code",
+"label": "receiver pin code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "booking_date",
+"label": "booking date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_charge",
+"label": "total charge",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"tracking_number": "121726761751",
+"sender_name": "Meera Bose",
+"receiver_name": "Meera Khan",
+"receiver_pin_code": "226051",
+"booking_date": "2026-11-11",
+"weight_in_kg": 0.5,
+"total_charge": 352.82
+}
+},
+{
+"id": 34,
+"img": "data/docs/exam/courier_04.png",
+"look": "33b551ba662c0b154cd2f7d4a09b78da",
+"type": "courier",
+"damage": null,
+"fields": [
+{
+"key": "tracking_number",
+"label": "tracking number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_name",
+"label": "sender name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_name",
+"label": "receiver name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_pin_code",
+"label": "receiver pin code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "booking_date",
+"label": "booking date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_charge",
+"label": "total charge",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"tracking_number": "066377668718",
+"sender_name": "Sneha Gupta",
+"receiver_name": "Vikram Sharma",
+"receiver_pin_code": "452045",
+"booking_date": "2025-08-09",
+"weight_in_kg": 1.2,
+"total_charge": 122.13
+}
+},
+{
+"id": 35,
+"img": "data/docs/exam/courier_05.png",
+"look": "54e220f35a3028a8b9f0357b78067785",
+"type": "courier",
+"damage": null,
+"fields": [
+{
+"key": "tracking_number",
+"label": "tracking number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_name",
+"label": "sender name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_name",
+"label": "receiver name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_pin_code",
+"label": "receiver pin code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "booking_date",
+"label": "booking date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_charge",
+"label": "total charge",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"tracking_number": "173456904146",
+"sender_name": "Pooja Das",
+"receiver_name": "Naveen Iyer",
+"receiver_pin_code": "226072",
+"booking_date": "2025-07-23",
+"weight_in_kg": 5.4,
+"total_charge": 196.77
+}
+},
+{
+"id": 36,
+"img": "data/docs/exam/courier_06.png",
+"look": "e6a76b17521337b6df0136c1c10948cc",
+"type": "courier",
+"damage": null,
+"fields": [
+{
+"key": "tracking_number",
+"label": "tracking number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_name",
+"label": "sender name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_name",
+"label": "receiver name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_pin_code",
+"label": "receiver pin code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "booking_date",
+"label": "booking date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_charge",
+"label": "total charge",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"tracking_number": "059287572754",
+"sender_name": null,
+"receiver_name": "Rohan Das",
+"receiver_pin_code": "781026",
+"booking_date": "2024-09-10",
+"weight_in_kg": 1.2,
+"total_charge": 352.82
+}
+},
+{
+"id": 37,
+"img": "data/sets/exam_indian/037.png",
+"look": "708a6aa11765d0ff37d4dd52381fef59",
+"type": "courier",
+"damage": null,
+"fields": [
+{
+"key": "tracking_number",
+"label": "tracking number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_name",
+"label": "sender name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_name",
+"label": "receiver name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_pin_code",
+"label": "receiver pin code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "booking_date",
+"label": "booking date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_charge",
+"label": "total charge",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"tracking_number": "135028444482",
+"sender_name": "Arjun Pillai",
+"receiver_name": "Kavya Nair",
+"receiver_pin_code": "570004",
+"booking_date": "2025-12-28",
+"weight_in_kg": 0.5,
+"total_charge": 352.82
+}
+},
+{
+"id": 38,
+"img": "data/docs/exam/courier_08.png",
+"look": "0dafe0b6f9df510a595ab823efaba70d",
+"type": "courier",
+"damage": null,
+"fields": [
+{
+"key": "tracking_number",
+"label": "tracking number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_name",
+"label": "sender name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_name",
+"label": "receiver name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_pin_code",
+"label": "receiver pin code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "booking_date",
+"label": "booking date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_charge",
+"label": "total charge",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"tracking_number": "944065837755",
+"sender_name": "Vikram Nair",
+"receiver_name": "Gurpreet Singh",
+"receiver_pin_code": "462010",
+"booking_date": "2026-11-25",
+"weight_in_kg": 0.5,
+"total_charge": 352.82
+}
+},
+{
+"id": 39,
+"img": "data/docs/exam/courier_09.png",
+"look": "2081b172959f80a484cf001fc2a2c5aa",
+"type": "courier",
+"damage": null,
+"fields": [
+{
+"key": "tracking_number",
+"label": "tracking number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_name",
+"label": "sender name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_name",
+"label": "receiver name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_pin_code",
+"label": "receiver pin code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "booking_date",
+"label": "booking date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_charge",
+"label": "total charge",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"tracking_number": "120692881682",
+"sender_name": "Kavya Bose",
+"receiver_name": "Tenzin Das",
+"receiver_pin_code": "682091",
+"booking_date": "2024-03-28",
+"weight_in_kg": 1.2,
+"total_charge": 196.77
+}
+},
+{
+"id": 40,
+"img": "data/sets/exam_indian/040.png",
+"look": "f891fe86d40ed8a5a671bc6a647856aa",
+"type": "courier",
+"damage": null,
+"fields": [
+{
+"key": "tracking_number",
+"label": "tracking number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_name",
+"label": "sender name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_name",
+"label": "receiver name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_pin_code",
+"label": "receiver pin code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "booking_date",
+"label": "booking date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_charge",
+"label": "total charge",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"tracking_number": "428260979999",
+"sender_name": "Farhan Reddy",
+"receiver_name": null,
+"receiver_pin_code": "682005",
+"booking_date": "2026-04-11",
+"weight_in_kg": 0.5,
+"total_charge": 122.13
+}
+},
+{
+"id": 41,
+"img": "data/docs/exam/courier_11.png",
+"look": "8cfaeccf97cca317edd88f4f592acc1a",
+"type": "courier",
+"damage": null,
+"fields": [
+{
+"key": "tracking_number",
+"label": "tracking number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_name",
+"label": "sender name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_name",
+"label": "receiver name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_pin_code",
+"label": "receiver pin code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "booking_date",
+"label": "booking date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_charge",
+"label": "total charge",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"tracking_number": "655356034095",
+"sender_name": null,
+"receiver_name": "Ritu Singh",
+"receiver_pin_code": "452054",
+"booking_date": "2024-07-07",
+"weight_in_kg": 0.5,
+"total_charge": 196.77
+}
+},
+{
+"id": 42,
+"img": "data/docs/exam/courier_12.png",
+"look": "5ef60208aaf14b717a94151f353e672b",
+"type": "courier",
+"damage": null,
+"fields": [
+{
+"key": "tracking_number",
+"label": "tracking number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_name",
+"label": "sender name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_name",
+"label": "receiver name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_pin_code",
+"label": "receiver pin code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "booking_date",
+"label": "booking date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_charge",
+"label": "total charge",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"tracking_number": "902431485303",
+"sender_name": "Kavya Iyer",
+"receiver_name": "Pooja Yadav",
+"receiver_pin_code": "570028",
+"booking_date": "2025-10-17",
+"weight_in_kg": 1.2,
+"total_charge": 352.82
+}
+},
+{
+"id": 43,
+"img": "data/sets/exam_indian/043.png",
+"look": "bd76df56c2bebcbd9f196cc55b148a55",
+"type": "courier",
+"damage": null,
+"fields": [
+{
+"key": "tracking_number",
+"label": "tracking number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_name",
+"label": "sender name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_name",
+"label": "receiver name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_pin_code",
+"label": "receiver pin code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "booking_date",
+"label": "booking date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_charge",
+"label": "total charge",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"tracking_number": "364891700706",
+"sender_name": "Kavya Mehta",
+"receiver_name": "Sneha Patel",
+"receiver_pin_code": "570009",
+"booking_date": null,
+"weight_in_kg": 5.4,
+"total_charge": 122.13
+}
+},
+{
+"id": 44,
+"img": "data/docs/exam/courier_14.png",
+"look": "3acd788680e72e8997f2e2c70a6a6c30",
+"type": "courier",
+"damage": null,
+"fields": [
+{
+"key": "tracking_number",
+"label": "tracking number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "sender_name",
+"label": "sender name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_name",
+"label": "receiver name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "receiver_pin_code",
+"label": "receiver pin code",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "booking_date",
+"label": "booking date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "weight_in_kg",
+"label": "weight in kg",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total_charge",
+"label": "total charge",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"tracking_number": "375514212501",
+"sender_name": "Divya Gupta",
+"receiver_name": "Sneha Khan",
+"receiver_pin_code": "411036",
+"booking_date": "2026-12-05",
+"weight_in_kg": 2.75,
+"total_charge": 122.13
+}
+},
+{
+"id": 45,
+"img": "data/docs/exam/land_00.png",
+"look": "167453f328277514a694a270414f5ead",
+"type": "land",
+"damage": null,
+"fields": [
+{
+"key": "holder_name",
+"label": "holder name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "khata_number",
+"label": "khata number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "village",
+"label": "village",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "tehsil",
+"label": "tehsil",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_area_in_hectares",
+"label": "total area in hectares",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "area_of_survey_17",
+"label": "area of survey 17",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"holder_name": "Meera Joshi",
+"khata_number": "40",
+"village": "Kheri Kalan",
+"tehsil": "Mohanlalganj",
+"total_area_in_hectares": 5.4,
+"area_of_survey_17": 1.76,
+"issue_date": "2026-06-06"
+}
+},
+{
+"id": 46,
+"img": "data/sets/exam_indian/046.png",
+"look": "e435c44d16ae0affbce46579e18aae7c",
+"type": "land",
+"damage": null,
+"fields": [
+{
+"key": "holder_name",
+"label": "holder name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "khata_number",
+"label": "khata number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "village",
+"label": "village",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "tehsil",
+"label": "tehsil",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_area_in_hectares",
+"label": "total area in hectares",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "area_of_survey_557",
+"label": "area of survey 557",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"holder_name": "Naveen Pillai",
+"khata_number": "27",
+"village": null,
+"tehsil": "Mohanlalganj",
+"total_area_in_hectares": 1.65,
+"area_of_survey_557": 0.62,
+"issue_date": "2024-01-01"
+}
+},
+{
+"id": 47,
+"img": "data/docs/exam/land_02.png",
+"look": "854f66563e79bf48af06659ac857759e",
+"type": "land",
+"damage": null,
+"fields": [
+{
+"key": "holder_name",
+"label": "holder name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "khata_number",
+"label": "khata number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "village",
+"label": "village",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "tehsil",
+"label": "tehsil",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_area_in_hectares",
+"label": "total area in hectares",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "area_of_survey_257",
+"label": "area of survey 257",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"holder_name": "Ritu Nair",
+"khata_number": null,
+"village": "Chandpur",
+"tehsil": "Mohanlalganj",
+"total_area_in_hectares": 2.24,
+"area_of_survey_257": 1.44,
+"issue_date": "2026-09-14"
+}
+},
+{
+"id": 48,
+"img": "data/docs/exam/land_03.png",
+"look": "798f7a04c28905a3601f79a01682d262",
+"type": "land",
+"damage": null,
+"fields": [
+{
+"key": "holder_name",
+"label": "holder name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "khata_number",
+"label": "khata number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "village",
+"label": "village",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "tehsil",
+"label": "tehsil",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_area_in_hectares",
+"label": "total area in hectares",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "area_of_survey_291",
+"label": "area of survey 291",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"holder_name": "Lakshmi Sharma",
+"khata_number": "328",
+"village": "Kheri Kalan",
+"tehsil": null,
+"total_area_in_hectares": 2.37,
+"area_of_survey_291": 0.29,
+"issue_date": "2026-12-16"
+}
+},
+{
+"id": 49,
+"img": "data/docs/exam/land_04.png",
+"look": "5888f115dfdef7c15e7f7eb75f08488f",
+"type": "land",
+"damage": null,
+"fields": [
+{
+"key": "holder_name",
+"label": "holder name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "khata_number",
+"label": "khata number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "village",
+"label": "village",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "tehsil",
+"label": "tehsil",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_area_in_hectares",
+"label": "total area in hectares",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "area_of_survey_552",
+"label": "area of survey 552",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"holder_name": "Vikram Khan",
+"khata_number": "227",
+"village": "Kheri Kalan",
+"tehsil": "Haveli",
+"total_area_in_hectares": 1.04,
+"area_of_survey_552": 0.21,
+"issue_date": "2025-01-26"
+}
+},
+{
+"id": 50,
+"img": "data/docs/exam/land_05.png",
+"look": "2b6c9c89d2107e0b28d134ea8388d27e",
+"type": "land",
+"damage": null,
+"fields": [
+{
+"key": "holder_name",
+"label": "holder name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "khata_number",
+"label": "khata number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "village",
+"label": "village",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "tehsil",
+"label": "tehsil",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_area_in_hectares",
+"label": "total area in hectares",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "area_of_survey_202",
+"label": "area of survey 202",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"holder_name": "Arjun Joshi",
+"khata_number": "332",
+"village": "Devgaon",
+"tehsil": "Bassi",
+"total_area_in_hectares": 3.65,
+"area_of_survey_202": 0.5,
+"issue_date": "2026-04-22"
+}
+},
+{
+"id": 51,
+"img": "data/docs/exam/land_06.png",
+"look": "54a7571561a1ecc02730747e172b4a30",
+"type": "land",
+"damage": null,
+"fields": [
+{
+"key": "holder_name",
+"label": "holder name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "khata_number",
+"label": "khata number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "village",
+"label": "village",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "tehsil",
+"label": "tehsil",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_area_in_hectares",
+"label": "total area in hectares",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "area_of_survey_660",
+"label": "area of survey 660",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"holder_name": "Arjun Reddy",
+"khata_number": "34",
+"village": "Chandpur",
+"tehsil": "Sanganer",
+"total_area_in_hectares": 2.84,
+"area_of_survey_660": 1.86,
+"issue_date": "2025-07-28"
+}
+},
+{
+"id": 52,
+"img": "data/sets/exam_indian/052.png",
+"look": "a7a35fbbf4e46a0c93fec8d829ba1f27",
+"type": "land",
+"damage": null,
+"fields": [
+{
+"key": "holder_name",
+"label": "holder name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "khata_number",
+"label": "khata number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "village",
+"label": "village",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "tehsil",
+"label": "tehsil",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_area_in_hectares",
+"label": "total area in hectares",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "area_of_survey_231",
+"label": "area of survey 231",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"holder_name": "Meera Patel",
+"khata_number": "197",
+"village": "Kheri Kalan",
+"tehsil": "Haveli",
+"total_area_in_hectares": 3.27,
+"area_of_survey_231": 1.39,
+"issue_date": "2024-04-26"
+}
+},
+{
+"id": 53,
+"img": "data/docs/exam/land_08.png",
+"look": "1b9af58152d7e026abbec1c88cb33bb3",
+"type": "land",
+"damage": null,
+"fields": [
+{
+"key": "holder_name",
+"label": "holder name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "khata_number",
+"label": "khata number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "village",
+"label": "village",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "tehsil",
+"label": "tehsil",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_area_in_hectares",
+"label": "total area in hectares",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "area_of_survey_476",
+"label": "area of survey 476",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"holder_name": "Ishaan Pillai",
+"khata_number": "397",
+"village": null,
+"tehsil": "Haveli",
+"total_area_in_hectares": 1.04,
+"area_of_survey_476": 0.22,
+"issue_date": "2024-01-03"
+}
+},
+{
+"id": 54,
+"img": "data/docs/exam/land_09.png",
+"look": "80352064d918aae576d7b8737cf92a70",
+"type": "land",
+"damage": null,
+"fields": [
+{
+"key": "holder_name",
+"label": "holder name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "khata_number",
+"label": "khata number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "village",
+"label": "village",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "tehsil",
+"label": "tehsil",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_area_in_hectares",
+"label": "total area in hectares",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "area_of_survey_221",
+"label": "area of survey 221",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"holder_name": "Tenzin Mehta",
+"khata_number": "209",
+"village": "Chandpur",
+"tehsil": "Mohanlalganj",
+"total_area_in_hectares": 5.04,
+"area_of_survey_221": 1.76,
+"issue_date": "2025-07-04"
+}
+},
+{
+"id": 55,
+"img": "data/docs/exam/land_10.png",
+"look": "59bdf1cc20bfc1d3e171a622fc5a3fae",
+"type": "land",
+"damage": null,
+"fields": [
+{
+"key": "holder_name",
+"label": "holder name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "khata_number",
+"label": "khata number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "village",
+"label": "village",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "tehsil",
+"label": "tehsil",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_area_in_hectares",
+"label": "total area in hectares",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "area_of_survey_275",
+"label": "area of survey 275",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"holder_name": "Vikram Nair",
+"khata_number": "393",
+"village": "Rampura",
+"tehsil": null,
+"total_area_in_hectares": 1.95,
+"area_of_survey_275": 1.54,
+"issue_date": "2025-02-14"
+}
+},
+{
+"id": 56,
+"img": "data/docs/exam/land_11.png",
+"look": "5c3d4cf8e879458553340d0a878d2624",
+"type": "land",
+"damage": null,
+"fields": [
+{
+"key": "holder_name",
+"label": "holder name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "khata_number",
+"label": "khata number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "village",
+"label": "village",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "tehsil",
+"label": "tehsil",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_area_in_hectares",
+"label": "total area in hectares",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "area_of_survey_698",
+"label": "area of survey 698",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"holder_name": "Lakshmi Sharma",
+"khata_number": "316",
+"village": "Kheri Kalan",
+"tehsil": "Bassi",
+"total_area_in_hectares": 2.24,
+"area_of_survey_698": 0.85,
+"issue_date": "2025-10-02"
+}
+},
+{
+"id": 57,
+"img": "data/docs/exam/land_12.png",
+"look": "cec92b4b954f364f79c0709286cff6e8",
+"type": "land",
+"damage": null,
+"fields": [
+{
+"key": "holder_name",
+"label": "holder name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "khata_number",
+"label": "khata number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "village",
+"label": "village",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "tehsil",
+"label": "tehsil",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_area_in_hectares",
+"label": "total area in hectares",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "area_of_survey_312",
+"label": "area of survey 312",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"holder_name": "Arjun Verma",
+"khata_number": "12",
+"village": "Rampura",
+"tehsil": "Haveli",
+"total_area_in_hectares": 3.2,
+"area_of_survey_312": 0.51,
+"issue_date": "2024-07-24"
+}
+},
+{
+"id": 58,
+"img": "data/sets/exam_indian/058.png",
+"look": "0f841cdb9f8eef231f27e82fc1bae118",
+"type": "land",
+"damage": null,
+"fields": [
+{
+"key": "holder_name",
+"label": "holder name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "khata_number",
+"label": "khata number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "village",
+"label": "village",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "tehsil",
+"label": "tehsil",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_area_in_hectares",
+"label": "total area in hectares",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "area_of_survey_894",
+"label": "area of survey 894",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"holder_name": "Lakshmi Iyer",
+"khata_number": "156",
+"village": "Devgaon",
+"tehsil": null,
+"total_area_in_hectares": 2.94,
+"area_of_survey_894": 1.23,
+"issue_date": "2026-07-22"
+}
+},
+{
+"id": 59,
+"img": "data/docs/exam/land_14.png",
+"look": "cbe1ad77e2b9d2b6f8ac181413d17204",
+"type": "land",
+"damage": null,
+"fields": [
+{
+"key": "holder_name",
+"label": "holder name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "khata_number",
+"label": "khata number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "village",
+"label": "village",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "tehsil",
+"label": "tehsil",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "total_area_in_hectares",
+"label": "total area in hectares",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "area_of_survey_577",
+"label": "area of survey 577",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "issue_date",
+"label": "issue date",
+"kind": "date",
+"true": "date"
+}
+],
+"gt": {
+"holder_name": "Lakshmi Singh",
+"khata_number": "365",
+"village": "Kheri Kalan",
+"tehsil": "Haveli",
+"total_area_in_hectares": 3.17,
+"area_of_survey_577": 0.82,
+"issue_date": "2026-02-09"
+}
+}
+]

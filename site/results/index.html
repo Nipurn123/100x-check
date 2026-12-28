@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Results on 37 kinds of paper: 100X Check</title>
+<meta name="description" content="An AI can read your bills and forms, but it does not say when it is wrong. 100X Check accepts the answers that are safe and asks you about the rest. Tested on 37 kinds of paper.">
+<meta property="og:title" content="Results on 37 kinds of paper: 100X Check"><meta property="og:description" content="Drop in any paper. It tells you what you can trust."><meta property="og:image" content="../img/share.jpg"><meta name="theme-color" content="#0f1a35">
+<link rel="icon" href="../img/mark.svg" type="image/svg+xml"><link rel="preload" href="../fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../style.css"></head>
+<body data-root="../" class="p-results"><a class="skip" href="#main">Skip to the page</a>
+<header class="top"><a class="brand" href="../">100X Check</a><nav aria-label="Main"><a href="../how-it-works/">How<span> it works</span></a><a href="../results/" aria-current=page>Results</a><a href="../languages/">Languages</a><a href="../data/">Data</a><a href="../try/">Try it</a><a href="../code/">Code</a></nav></header>
+<main id="main">
+<section id="proof" class="stage night" aria-label="The result">
+  <div class="pin">
+    <canvas id="dots" role="img" aria-label="8,866 dots, one for each value we tested"></canvas>
+    <div class="steps"><div class="step on"><h1 id="n0"></h1><p>Each dot is one value on a test page, with a known right answer. Keep scrolling.</p></div>
+    <div class="step"><h2 id="n1"></h2><p>That is what you get if you trust the AI alone. It does not tell you which.</p></div>
+    <div class="step"><h2 id="n2"></h2><p id="n2p"></p></div></div>
+  </div>
+</section>
+
+<section id="any">
+  <div class="head"><h2>Every kind of paper we tested.</h2>
+  <p>Thirty-seven kinds. Green is the share it accepted without a person. The best come first and the worst come last. None is left out.</p></div>
+  <p class="tell" id="tell" aria-live="polite"></p>
+  <ul class="wall" id="wall"></ul>
+</section>
+
+<section id="dial"><div class="head"><h2>You choose how careful it is.</h2><p>Pull the slider. More to the right, it accepts more by itself and asks you less, and a few more mistakes get through. This runs on every value we tested, in your browser.</p></div>
+  <div class="knob"><label for="care">How careful?</label><input type="range" id="care" min="0" max="100" step="1"><div class="marks" aria-hidden="true"><button type="button" id="ms">Strict</button><button type="button" id="mc">Careful</button><button type="button" id="mf">Fast</button></div></div>
+  <div class="mix" aria-hidden="true"><i id="mxa"></i><i id="mxw"></i><i id="mxq"></i></div>
+  <div class="reads" aria-live="polite"><p><b id="ka"></b><span>accepted, nobody has to look</span></p><p><b id="kr"></b><span>of those are right</span></p><p><b id="kw"></b><span id="kwt"></span></p><p><b id="kq"></b><span>it asks a person about</span></p></div>
+</section>
+
+<section id="versus"><div class="head"><h2>Is it better than something simpler?</h2><p>Same pages, same AI answers. How many values can each way accept if 1 in 100 may be wrong?</p></div>
+  <ul class="bars" id="bars"></ul>
+  <p class="more">Ask for almost no mistakes, 2 in 1,000, and ours still accepts 53 of 100 values. Asking the AI twice accepts 37.</p>
+</section>
+
+<section id="damage">
+  <div class="head"><h2>When the page gets worse, it says less. It does not guess more.</h2><p>We took 40 receipts and ruined them in seven ways. The pictures show the kind of damage.</p></div>
+  <ul class="ruin" id="ruin"></ul>
+</section>
+
+<section id="weak">
+  <h2>Where it still fails</h2>
+  <div class="three" id="fails"></div>
+  <ul class="cases"><li><b>A bill with no line called total</b><span>We accepted the change, 22,000, as the total. It was 198,000.</span></li><li><b>Paid by card, not cash</b><span>We accepted 75,000 as cash paid. Cash was 0.</span></li><li><b>A thin 1 in a date</b><span>24.11.2026 came back as 24.1.2026, every time we asked.</span></li></ul>
+  <p class="more">The hospital, insurance and loan papers were made by computer, because real ones are private. Real papers will be harder. The <a href="../report.pdf">2-page report</a> has the details.</p>
+</section>
+<a class="next" href="../languages/"><span>Tamil, Korean, Arabic and more</span><b>Languages</b></a>
+</main>
+<footer><p>100X Check by 100X Prompt. Built on Patram 1.5, the document model by BharatGen. <a href="../report.pdf">Report</a></p><p>Every paper shown here is invented. The people do not exist.</p></footer>
+<script src="../data.js"></script><script src="../app.js"></script></body></html>

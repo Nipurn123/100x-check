@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Try it: 100X Check</title>
+<meta name="description" content="An AI can read your bills and forms, but it does not say when it is wrong. 100X Check accepts the answers that are safe and asks you about the rest. Tested on 37 kinds of paper.">
+<meta property="og:title" content="Try it: 100X Check"><meta property="og:description" content="Drop in any paper. It tells you what you can trust."><meta property="og:image" content="../img/share.jpg"><meta name="theme-color" content="#dce8df">
+<link rel="icon" href="../img/mark.svg" type="image/svg+xml"><link rel="preload" href="../fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../style.css"></head>
+<body data-root="../" class="p-try"><a class="skip" href="#main">Skip to the page</a>
+<header class="top"><a class="brand" href="../">100X Check</a><nav aria-label="Main"><a href="../how-it-works/">How<span> it works</span></a><a href="../results/">Results</a><a href="../languages/">Languages</a><a href="../data/">Data</a><a href="../try/" aria-current=page>Try it</a><a href="../code/">Code</a></nav></header>
+<main id="main">
+<section class="lead tight"><h1>Drop in your own paper.</h1><p>A bill, a form, a report, a photo from your phone. The AI reads it, we check it, and you see what you can trust.</p></section>
+<section id="try">
+  <div class="desk">
+    <div>
+      <div class="drop" id="drop" tabindex="0" role="button" aria-label="Choose a paper from your device"><div id="empty"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 6h25l13 13v39H14z"/><path d="M39 6v13h13M33 48V29M25 37l8-8 8 8"/></svg><b>Drop it here</b><span>or press to choose. PDF, JPG, PNG or WebP.</span></div><img id="tp" alt="" hidden><embed id="pdf" type="application/pdf" hidden></div>
+      <input type="file" id="file" accept="image/jpeg,image/png,image/webp,application/pdf" hidden>
+      <div class="under2"><button class="link" id="change" type="button" hidden>Choose another paper</button></div>
+      <p class="or">No paper at hand? Use one of ours:</p><div class="tabs" id="tabs"></div>
+    </div>
+    <div>
+      <label for="want">What should we look for?</label><p class="hint" id="wh">Say it your way, with commas between. Leave it empty to read everything.</p>
+      <textarea id="want" rows="2" aria-describedby="wh" placeholder="patient name, balance due, discharge date"></textarea>
+      <div class="goes"><button class="btn" id="go" type="button" disabled>Read this paper</button><span id="live" class="live" role="status"></span></div>
+      <p class="tally" id="tally" aria-live="polite"></p><div class="modes" id="modes" role="radiogroup" aria-label="How careful should it be?" hidden><button type="button" role="radio" data-m="strict">Strict</button><button type="button" role="radio" data-m="careful">Careful</button><button type="button" role="radio" data-m="fast">Fast</button><span id="msay"></span></div><ul class="rows" id="rows"></ul>
+      <p class="note" id="note"></p>
+    </div>
+  </div>
+</section>
+<section class="own"><h2>What happens to your paper?</h2><p>It goes to our machine, is read once, and is not stored. Still, please cover ID numbers, bank details and anything private. For papers that must not leave your office, run the tool on your own machine.</p><a class="link" href="../code/">How to run it yourself</a></section>
+<a class="next" href="../code/"><span>Repeat every number yourself</span><b>Code</b></a>
+</main>
+<footer><p>100X Check by 100X Prompt. Built on Patram 1.5, the document model by BharatGen. <a href="../report.pdf">Report</a></p><p>Every paper shown here is invented. The people do not exist.</p></footer>
+<script src="../data.js"></script><script src="../app.js"></script></body></html>

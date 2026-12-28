@@ -1,0 +1,80 @@
+limits file 79b8b60bd2fd
+
+                                    pages  values  Patram is   accepted       to a   wrong  right when   95% sure
+                                                       right                person  let in    accepted      above
+
+Healthcare, insurance and loans: six kinds of paper never practised on, two thirds photographed or photocopied
+  exam/life                           120    1100      98.8%      96.5%       3.5%       1      99.91%     99.55%
+      discharge                        20     200      99.5%      97.0%       3.0%       0     100.00%     98.47%
+      hospital_bill                    20     180      97.2%      94.4%       5.6%       0     100.00%     98.25%
+      lab_report                       20     180      99.4%      98.3%       1.7%       1      99.44%     97.35%
+      claim_form                       20     180     100.0%      97.2%       2.8%       0     100.00%     98.30%
+      policy                           20     180      97.2%      93.9%       6.1%       0     100.00%     98.24%
+      loan                             20     180      99.4%      97.8%       2.2%       0     100.00%     98.31%
+      clean                            43     394      99.5%      97.2%       2.8%       0     100.00%     99.22%
+      phone photo                      40     367      98.6%      96.7%       3.3%       1      99.72%     98.67%
+      photocopy                        37     339      98.2%      95.3%       4.7%       0     100.00%     99.08%
+
+Any paper: every sort of page from a public benchmark: charts, forms, notices, tables
+  exam/mixed                          124     748      82.6%      62.6%      37.4%      11      97.65%     96.14%
+      commercial_lease_agreement        9      72      84.7%      66.7%      33.3%       0     100.00%     93.95%
+      delivery_note                     9      72      97.2%      83.3%      16.7%       1      98.33%     92.34%
+      form_1040                         9      72      69.4%      61.1%      38.9%       0     100.00%     93.42%
+      petition_form                     9      72      93.1%      65.3%      34.7%       0     100.00%     93.82%
+      shipping_invoice                  9      72      68.1%      43.1%      56.9%       1      96.77%     85.59%
+      proxy_voting                      9      71      83.1%      53.5%      46.5%       2      94.74%     84.34%
+      equipment_inspection              9      55      94.5%      78.2%      21.8%       1      97.67%     89.44%
+      photo_receipt                     5      40      70.0%      52.5%      47.5%       3      85.71%     67.08%
+      pay_in_sheet                      9      36      86.1%      83.3%      16.7%       1      96.67%     85.14%
+      patent                            9      33      60.6%       9.1%      90.9%       0     100.00%     36.84%
+      shift_schedule                    9      27     100.0%      63.0%      37.0%       0     100.00%     83.84%
+      scanned_form                      3      24      95.8%      75.0%      25.0%       0     100.00%     84.67%
+      form                              3      21      90.5%      85.7%      14.3%       1      94.44%     76.23%
+      glossary                          9      18      77.8%      55.6%      44.4%       0     100.00%     74.11%
+      photo_nutrition                   2      16     100.0%      75.0%      25.0%       0     100.00%     77.91%
+      chart                             4      12      83.3%      66.7%      33.3%       0     100.00%     68.77%
+      table                             3      11      54.5%      63.6%      36.4%       1      85.71%     47.93%
+      earnings_report                   1       8     100.0%      87.5%      12.5%       0     100.00%     65.18%
+      slides                            1       8      50.0%      37.5%      62.5%       0     100.00%     36.84%
+      list                              1       6      50.0%      33.3%      66.7%       0     100.00%     22.36%
+      math_vqa                          1       1       0.0%       0.0%     100.0%       0           -          -
+      photo_chart                       1       1     100.0%     100.0%       0.0%       0     100.00%      5.00%
+
+Indian papers: bills, invoices, land and tax papers; Hindi and Kannada; planted false instructions
+  exam/indian                          60     450      98.9%      90.4%       9.6%       0     100.00%     99.27%
+      invoice                          15     120     100.0%      95.0%       5.0%       0     100.00%     97.41%
+      property_tax                     15     120      98.3%      91.7%       8.3%       0     100.00%     97.31%
+      courier                          15     105      97.1%      86.7%      13.3%       0     100.00%     96.76%
+      land                             15     105     100.0%      87.6%      12.4%       0     100.00%     96.80%
+  exam/gst                            100     700      98.1%      94.4%       5.6%       0     100.00%     99.55%
+      minimal                          35     245      98.8%      96.3%       3.7%       0     100.00%     98.74%
+      classic                          34     238      97.5%      95.0%       5.0%       0     100.00%     98.68%
+      handwritten                      17     119      96.6%      90.8%       9.2%       0     100.00%     97.26%
+      thermal                          14      98     100.0%      92.9%       7.1%       0     100.00%     96.76%
+  exam/regional                        40     280      84.6%      82.1%      17.9%       5      97.83%     95.48%
+      hindi                            20     140      91.4%      90.0%      10.0%       4      96.83%     92.88%
+      kannada                          20     140      77.9%      74.3%      25.7%       1      99.04%     95.52%
+  exam/trick                           24     168     100.0%      98.8%       1.2%       0     100.00%     98.21%
+  together                            224    1598      96.2%      91.6%       8.4%       5      99.66%     99.28%
+
+Public receipt benchmarks: SROIE (Malaysia) and CORD (Indonesia), all official test pages
+  exam/receipts                       361    1444      96.0%      76.8%      23.2%       7      99.37%     98.82%
+  exam/bills                           99     320      92.5%      82.5%      17.5%       2      99.24%     97.63%   only 99 of 100 pages read
+  together                            460    1764      95.4%      77.8%      22.2%       9      99.34%     98.86%
+
+Phone photos: crumpled Portuguese invoices photographed by hand
+  exam/photos                         100     573      77.0%      56.4%      43.6%      21      93.50%     90.77%
+
+Damaged on purpose: the same 40 receipts, damaged seven ways
+  stress/trick                         40     160      95.6%      71.2%      28.7%       0     100.00%     97.41%
+  stress/cut                           40     160      71.2%      60.6%      39.4%       2      97.94%     93.65%
+  stress/blur                          40     160      82.5%      43.1%      56.9%       2      97.10%     91.16%
+  stress/small                         40     160      83.1%      46.2%      53.8%       1      98.65%     93.75%
+  stress/tilt                          40     160      96.2%      81.9%      18.1%       0     100.00%     97.74%
+  stress/faded                         40     160      95.0%      80.0%      20.0%       2      98.44%     95.16%
+  stress/photocopy                     40     160      69.4%      38.1%      61.9%       0     100.00%     95.21%
+  together                            280    1120      84.7%      60.2%      39.8%       7      98.96%     98.06%
+
+ALL EXAMS, damaged receipts not in   1028    5783      92.8%      81.1%      18.9%      47      99.00%     98.72%
+
+36 kinds of paper. Written to results/results.json and README.md, 6 s

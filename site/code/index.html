@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Code and report: 100X Check</title>
+<meta name="description" content="An AI can read your bills and forms, but it does not say when it is wrong. 100X Check accepts the answers that are safe and asks you about the rest. Tested on 37 kinds of paper.">
+<meta property="og:title" content="Code and report: 100X Check"><meta property="og:description" content="Drop in any paper. It tells you what you can trust."><meta property="og:image" content="../img/share.jpg"><meta name="theme-color" content="#dce8df">
+<link rel="icon" href="../img/mark.svg" type="image/svg+xml"><link rel="preload" href="../fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../style.css"></head>
+<body data-root="../" class="p-code"><a class="skip" href="#main">Skip to the page</a>
+<header class="top"><a class="brand" href="../">100X Check</a><nav aria-label="Main"><a href="../how-it-works/">How<span> it works</span></a><a href="../results/">Results</a><a href="../languages/">Languages</a><a href="../data/">Data</a><a href="../try/">Try it</a><a href="../code/" aria-current=page>Code</a></nav></header>
+<main id="main">
+<section class="lead"><h1>Every number can be repeated with one command.</h1><p id="cost"></p><div class="acts"><a class="btn" id="repo" href="https://github.com/Nipurn123/100x-check">Get the code</a><a class="link" href="../report.pdf">Read the 2-page report</a></div></section>
+<section id="run"><div class="cols">
+  <div><h2>Check our numbers</h2><p>No special computer. About 15 seconds.</p><pre><code>pip install numpy pillow rapidfuzz requests
+python reproduce.py</code></pre></div>
+  <div><h2>Run it on your papers</h2><p>You need one NVIDIA graphics card with 24 GB or more.</p><pre><code>pip install -r requirements.txt
+bash scripts/serve.sh
+python app.py</code></pre></div></div>
+  <div class="paper2"><a class="sheet" href="../report.pdf" aria-label="Open the 2-page report"><img src="../img/report.webp" loading="lazy" alt="First page of the report"></a>
+  <div><h2>What is inside</h2><ul class="plain"><li>The tool and its screen</li><li>Every answer the AI gave, saved</li><li>The questions and right answers for all test pages</li><li>The scripts that made our test papers</li><li>The locked limits, with fingerprints and the time they were locked</li></ul>
+  <p class="more">Free to use under the MIT licence. Built on Patram 1.5 by BharatGen, UVDoc for flattening pages, and a small direction model from PaddleOCR. Test pages from SROIE, CORD, OmniAI and others, each under its own licence.</p></div></div>
+</section>
+<a class="next" href="../"><span>Back to the story</span><b>Home</b></a>
+</main>
+<footer><p>100X Check by 100X Prompt. Built on Patram 1.5, the document model by BharatGen. <a href="../report.pdf">Report</a></p><p>Every paper shown here is invented. The people do not exist.</p></footer>
+<script src="../data.js"></script><script src="../app.js"></script></body></html>

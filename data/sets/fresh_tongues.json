@@ -1,0 +1,5522 @@
+[
+{
+"id": 0,
+"img": "data/v6/tongues/tamil_0.png",
+"look": "7341c3a8b1238d33bf4e6c590a71926a",
+"type": "tamil",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "லட்சுமி மளிகை",
+"number": "BA-80469",
+"date": "2025-10-27",
+"tax": 223.2,
+"total": 4687.2
+}
+},
+{
+"id": 1,
+"img": "data/v6/tongues/tamil_1.png",
+"look": "f0df6b2a5b71e6b5275cdb224a4f1413",
+"type": "tamil",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "முருகன் ஸ்டோர்ஸ்",
+"number": "KS-13723",
+"date": "2025-11-22",
+"tax": 1006.02,
+"total": 6595.02
+}
+},
+{
+"id": 2,
+"img": "data/v6/tongues/tamil_2.png",
+"look": "8854f6ee2df8c3163f0fa6434e1ff184",
+"type": "tamil",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "முருகன் ஸ்டோர்ஸ்",
+"number": "RR-72860",
+"date": "2025-12-28",
+"tax": 35.15,
+"total": 738.15
+}
+},
+{
+"id": 3,
+"img": "data/sets/fresh_tongues/003.png",
+"look": "df0a6bc66267eafd851955aa881f377c",
+"type": "tamil",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "லட்சுமி மளிகை",
+"number": "KS-75110",
+"date": "2026-03-26",
+"tax": 111.8,
+"total": 1229.8
+}
+},
+{
+"id": 4,
+"img": "data/sets/fresh_tongues/004.png",
+"look": "bc3c9a2eb714f9baa7d988ddd3ef8a0e",
+"type": "tamil",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "லட்சுமி மளிகை",
+"number": "RS-74926",
+"date": "2025-09-28",
+"tax": 278.0,
+"total": 3058.0
+}
+},
+{
+"id": 5,
+"img": "data/sets/fresh_tongues/005.png",
+"look": "1418d33734efd22897cce6961bc5d0a6",
+"type": "tamil",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "லட்சுமி மளிகை",
+"number": "AB-92972",
+"date": "2026-09-16",
+"tax": 169.6,
+"total": 1865.6
+}
+},
+{
+"id": 6,
+"img": "data/v6/tongues/tamil_6_d.jpg",
+"look": "f34b0cb776186c7500de02dd59a93ec3",
+"type": "tamil",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "முருகன் ஸ்டோர்ஸ்",
+"number": "AS-94092",
+"date": "2025-12-19",
+"tax": 106.7,
+"total": 2240.7
+}
+},
+{
+"id": 7,
+"img": "data/v6/tongues/tamil_7_d.jpg",
+"look": "94fc72e33673ac4f34675f6f2b08cc40",
+"type": "tamil",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "முருகன் ஸ்டோர்ஸ்",
+"number": "KB-30667",
+"date": "2026-02-20",
+"tax": 376.5,
+"total": 4141.5
+}
+},
+{
+"id": 8,
+"img": "data/v6/tongues/telugu_0.png",
+"look": "73197d299cc8f9aaa497e2f4e7265ac5",
+"type": "telugu",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "లక్ష్మీ కిరాణా",
+"number": "RK-71897",
+"date": "2026-02-24",
+"tax": 249.72,
+"total": 2330.72
+}
+},
+{
+"id": 9,
+"img": "data/v6/tongues/telugu_1.png",
+"look": "a1c5b87374d6c6997c0f84ace64a8ca3",
+"type": "telugu",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "లక్ష్మీ కిరాణా",
+"number": "AR-31825",
+"date": "2026-08-27",
+"tax": 131.2,
+"total": 2755.2
+}
+},
+{
+"id": 10,
+"img": "data/v6/tongues/telugu_2.png",
+"look": "dbbbc5334ce7266ec97cd8ad6e7fad99",
+"type": "telugu",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "లక్ష్మీ కిరాణా",
+"number": "BR-45880",
+"date": "2025-10-25",
+"tax": 58.15,
+"total": 1221.15
+}
+},
+{
+"id": 11,
+"img": "data/sets/fresh_tongues/011.png",
+"look": "90e61801008dd4188af9ba009f0dfe88",
+"type": "telugu",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "శ్రీనివాస స్టోర్స్",
+"number": "BB-87152",
+"date": "2025-10-14",
+"tax": 330.3,
+"total": 2165.3
+}
+},
+{
+"id": 12,
+"img": "data/sets/fresh_tongues/012.png",
+"look": "64106702946e3e03e1b3097e52137061",
+"type": "telugu",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "శ్రీనివాస స్టోర్స్",
+"number": "BA-80537",
+"date": "2026-05-18",
+"tax": 123.12,
+"total": 1149.12
+}
+},
+{
+"id": 13,
+"img": "data/sets/fresh_tongues/013.png",
+"look": "2ba4687bf20c7d05b45529887e755d25",
+"type": "telugu",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "శ్రీనివాస స్టోర్స్",
+"number": "AS-23835",
+"date": "2025-01-22",
+"tax": 146.9,
+"total": 1615.9
+}
+},
+{
+"id": 14,
+"img": "data/v6/tongues/telugu_6_d.jpg",
+"look": "c45ba0d0f212ab043aaa4318cc6ba2f6",
+"type": "telugu",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "శ్రీనివాస స్టోర్స్",
+"number": "BA-47343",
+"date": "2025-11-28",
+"tax": 359.64,
+"total": 2357.64
+}
+},
+{
+"id": 15,
+"img": "data/v6/tongues/telugu_7_d.jpg",
+"look": "7c6a0fbccf266559889d70e2b5964806",
+"type": "telugu",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "లక్ష్మీ కిరాణా",
+"number": "AS-34449",
+"date": "2025-01-14",
+"tax": 198.24,
+"total": 1850.24
+}
+},
+{
+"id": 16,
+"img": "data/v6/tongues/bengali_0.png",
+"look": "dee3abe5261633ea7bce5e2a04bc4ebf",
+"type": "bengali",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "সোনার বাংলা ভাণ্ডার",
+"number": "KS-24735",
+"date": "2025-06-19",
+"tax": 97.8,
+"total": 1075.8
+}
+},
+{
+"id": 17,
+"img": "data/v6/tongues/bengali_1.png",
+"look": "67c7e436035bf60d0bf4b8a85e9f884a",
+"type": "bengali",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "সোনার বাংলা ভাণ্ডার",
+"number": "RR-77405",
+"date": "2026-02-25",
+"tax": 356.6,
+"total": 3922.6
+}
+},
+{
+"id": 18,
+"img": "data/v6/tongues/bengali_2.png",
+"look": "3049282fb8b28cf1168a94f64cf9954e",
+"type": "bengali",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "সোনার বাংলা ভাণ্ডার",
+"number": "AR-68451",
+"date": "2026-01-16",
+"tax": 461.04,
+"total": 4303.04
+}
+},
+{
+"id": 19,
+"img": "data/sets/fresh_tongues/019.png",
+"look": "24bda5b4420e8541d573c32a57204349",
+"type": "bengali",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "মা তারা স্টোর্স",
+"number": "BB-48981",
+"date": "2025-04-19",
+"tax": 443.2,
+"total": 2659.2
+}
+},
+{
+"id": 20,
+"img": "data/sets/fresh_tongues/020.png",
+"look": "f1cb1c207214d2fbc39d14db1489f13b",
+"type": "bengali",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "সোনার বাংলা ভাণ্ডার",
+"number": "KR-91881",
+"date": "2025-02-16",
+"tax": 371.64,
+"total": 3468.64
+}
+},
+{
+"id": 21,
+"img": "data/sets/fresh_tongues/021.png",
+"look": "bb4c8b6431c1957032d18560b78d3470",
+"type": "bengali",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "সোনার বাংলা ভাণ্ডার",
+"number": "RS-72402",
+"date": "2025-06-13",
+"tax": 493.2,
+"total": 3233.2
+}
+},
+{
+"id": 22,
+"img": "data/v6/tongues/bengali_6_d.jpg",
+"look": "049270d22416259c47b8ebf8f8e1fd6f",
+"type": "bengali",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "সোনার বাংলা ভাণ্ডার",
+"number": "BS-55145",
+"date": "2026-04-21",
+"tax": 362.28,
+"total": 3381.28
+}
+},
+{
+"id": 23,
+"img": "data/v6/tongues/bengali_7_d.jpg",
+"look": "e2983535fa1e7544f62dc3616f265c7a",
+"type": "bengali",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "সোনার বাংলা ভাণ্ডার",
+"number": "BR-15037",
+"date": "2026-10-28",
+"tax": 474.66,
+"total": 3111.66
+}
+},
+{
+"id": 24,
+"img": "data/v6/tongues/marathi_0.png",
+"look": "79ea083651cb731ef01902b4f32987a5",
+"type": "marathi",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "साई स्टोअर्स",
+"number": "KR-47544",
+"date": "2026-06-22",
+"tax": 608.22,
+"total": 3987.22
+}
+},
+{
+"id": 25,
+"img": "data/v6/tongues/marathi_1.png",
+"look": "3cd304694f1cd9ee95c1bc29689f681f",
+"type": "marathi",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "गणेश किराणा",
+"number": "SA-17148",
+"date": "2025-10-18",
+"tax": 419.94,
+"total": 2752.94
+}
+},
+{
+"id": 26,
+"img": "data/v6/tongues/marathi_2.png",
+"look": "73bc48135291f0a5c9dcb40843f0f7f6",
+"type": "marathi",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "साई स्टोअर्स",
+"number": "BA-67355",
+"date": "2025-12-28",
+"tax": 149.1,
+"total": 1640.1
+}
+},
+{
+"id": 27,
+"img": "data/sets/fresh_tongues/027.png",
+"look": "ed4db9857def58b1f9a4d0877d250c60",
+"type": "marathi",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "साई स्टोअर्स",
+"number": "BK-77820",
+"date": "2026-03-27",
+"tax": 74.05,
+"total": 1555.05
+}
+},
+{
+"id": 28,
+"img": "data/sets/fresh_tongues/028.png",
+"look": "d7d8fd179e947b60f2f9c0b5e83ddb6e",
+"type": "marathi",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "गणेश किराणा",
+"number": "KR-81873",
+"date": "2026-07-23",
+"tax": 92.5,
+"total": 1942.5
+}
+},
+{
+"id": 29,
+"img": "data/sets/fresh_tongues/029.png",
+"look": "09759573da3768f419298551c07d719f",
+"type": "marathi",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "गणेश किराणा",
+"number": "BR-96960",
+"date": "2025-01-13",
+"tax": 714.78,
+"total": 4685.78
+}
+},
+{
+"id": 30,
+"img": "data/v6/tongues/marathi_6_d.jpg",
+"look": "8ed36fea282f7cb5988ba0e64c0f85d5",
+"type": "marathi",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "गणेश किराणा",
+"number": "KS-48831",
+"date": "2026-05-20",
+"tax": 48.25,
+"total": 1013.25
+}
+},
+{
+"id": 31,
+"img": "data/v6/tongues/marathi_7_d.jpg",
+"look": "e2bd88101343e5ad3bfe404f935d3048",
+"type": "marathi",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "गणेश किराणा",
+"number": "BS-54831",
+"date": "2025-06-28",
+"tax": 159.48,
+"total": 1488.48
+}
+},
+{
+"id": 32,
+"img": "data/v6/tongues/gujarati_0.png",
+"look": "1dcd2c2d53149ebefc392bfd07ef2cbe",
+"type": "gujarati",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "જય કિરાણા",
+"number": "BB-32662",
+"date": "2026-05-17",
+"tax": 110.8,
+"total": 1218.8
+}
+},
+{
+"id": 33,
+"img": "data/v6/tongues/gujarati_1.png",
+"look": "b4f8ee4330b89ad786cb34a120bb0e7c",
+"type": "gujarati",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "જય કિરાણા",
+"number": "AB-24717",
+"date": "2025-04-21",
+"tax": 209.1,
+"total": 2300.1
+}
+},
+{
+"id": 34,
+"img": "data/v6/tongues/gujarati_2.png",
+"look": "eff0c1c8657bca49b0554a4a499e0d0d",
+"type": "gujarati",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "અંબિકા સ્ટોર્સ",
+"number": "BR-88500",
+"date": "2025-08-23",
+"tax": 169.6,
+"total": 1865.6
+}
+},
+{
+"id": 35,
+"img": "data/sets/fresh_tongues/035.png",
+"look": "22463c68e098053b7e18477eb7e4c3a7",
+"type": "gujarati",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "અંબિકા સ્ટોર્સ",
+"number": "AK-53156",
+"date": "2026-09-13",
+"tax": 848.0,
+"total": 5088.0
+}
+},
+{
+"id": 36,
+"img": "data/sets/fresh_tongues/036.png",
+"look": "580be6d61221f48a74f72607db9247ba",
+"type": "gujarati",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "જય કિરાણા",
+"number": "KR-97181",
+"date": "2025-10-27",
+"tax": 179.9,
+"total": 1978.9
+}
+},
+{
+"id": 37,
+"img": "data/sets/fresh_tongues/037.png",
+"look": "647ece4982223b28cfda14e45eb6a6a8",
+"type": "gujarati",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "જય કિરાણા",
+"number": "KA-22249",
+"date": "2025-08-26",
+"tax": 156.0,
+"total": 3276.0
+}
+},
+{
+"id": 38,
+"img": "data/v6/tongues/gujarati_6_d.jpg",
+"look": "fb0b5ed609b826e28a14f24150614469",
+"type": "gujarati",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "અંબિકા સ્ટોર્સ",
+"number": "AB-49279",
+"date": "2025-02-16",
+"tax": 231.6,
+"total": 2547.6
+}
+},
+{
+"id": 39,
+"img": "data/v6/tongues/gujarati_7_d.jpg",
+"look": "ff26ff23b82f17c80bac6b699c09427f",
+"type": "gujarati",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "અંબિકા સ્ટોર્સ",
+"number": "AK-57497",
+"date": "2026-07-27",
+"tax": 75.35,
+"total": 1582.35
+}
+},
+{
+"id": 40,
+"img": "data/v6/tongues/malayalam_0.png",
+"look": "6b77835ba850a7af960fd5a8ae37285e",
+"type": "malayalam",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "ഭാരത് പലചരക്ക്",
+"number": "AA-86248",
+"date": "2025-11-13",
+"tax": 317.8,
+"total": 1906.8
+}
+},
+{
+"id": 41,
+"img": "data/v6/tongues/malayalam_1.png",
+"look": "b79f1fbcfc1220c678424bf5768490f0",
+"type": "malayalam",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "കേരള സ്റ്റോഴ്സ്",
+"number": "AA-97004",
+"date": "2025-03-13",
+"tax": 109.65,
+"total": 2302.65
+}
+},
+{
+"id": 42,
+"img": "data/v6/tongues/malayalam_2.png",
+"look": "cdf39a4db558399e2f7de18e8aa3b43d",
+"type": "malayalam",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "കേരള സ്റ്റോഴ്സ്",
+"number": "RK-20333",
+"date": "2026-04-15",
+"tax": 343.7,
+"total": 3780.7
+}
+},
+{
+"id": 43,
+"img": "data/sets/fresh_tongues/043.png",
+"look": "af4f17ef759ad14e75e0bdaf8dd432df",
+"type": "malayalam",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "കേരള സ്റ്റോഴ്സ്",
+"number": "SB-38975",
+"date": "2025-09-26",
+"tax": 315.84,
+"total": 2947.84
+}
+},
+{
+"id": 44,
+"img": "data/sets/fresh_tongues/044.png",
+"look": "347c2b98d9b8898cd97814efb5c0a01b",
+"type": "malayalam",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "ഭാരത് പലചരക്ക്",
+"number": "RR-28430",
+"date": "2025-10-13",
+"tax": 421.6,
+"total": 4637.6
+}
+},
+{
+"id": 45,
+"img": "data/sets/fresh_tongues/045.png",
+"look": "cb3eba012355035ddd835f39f1053dfe",
+"type": "malayalam",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "ഭാരത് പലചരക്ക്",
+"number": "BA-29259",
+"date": "2025-12-18",
+"tax": 421.2,
+"total": 2527.2
+}
+},
+{
+"id": 46,
+"img": "data/v6/tongues/malayalam_6_d.jpg",
+"look": "ee4f519ee3c95710bd9541175ddbb78f",
+"type": "malayalam",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "കേരള സ്റ്റോഴ്സ്",
+"number": "BK-75031",
+"date": "2026-10-28",
+"tax": 430.2,
+"total": 4015.2
+}
+},
+{
+"id": 47,
+"img": "data/v6/tongues/malayalam_7_d.jpg",
+"look": "9654e2d6d39cf8ac6b392d559cdca6ca",
+"type": "malayalam",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "കേരള സ്റ്റോഴ്സ്",
+"number": "SK-90458",
+"date": "2025-04-14",
+"tax": 858.42,
+"total": 5627.42
+}
+},
+{
+"id": 48,
+"img": "data/v6/tongues/punjabi_0.png",
+"look": "d5e8a443052d233365762b9a528aa295",
+"type": "punjabi",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "ਪੰਜਾਬ ਸਟੋਰ",
+"number": "RB-74463",
+"date": "2026-09-13",
+"tax": 488.52,
+"total": 4559.52
+}
+},
+{
+"id": 49,
+"img": "data/v6/tongues/punjabi_1.png",
+"look": "59f0c7a7df81a94663e61f8d262e8faf",
+"type": "punjabi",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "ਪੰਜਾਬ ਸਟੋਰ",
+"number": "BB-37635",
+"date": "2026-06-16",
+"tax": 196.9,
+"total": 2165.9
+}
+},
+{
+"id": 50,
+"img": "data/v6/tongues/punjabi_2.png",
+"look": "1fd2d37d216c63ffbfdf5f20b2f93f51",
+"type": "punjabi",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "ਗੁਰੂ ਕਰਿਆਨਾ",
+"number": "RR-94181",
+"date": "2026-06-18",
+"tax": 391.6,
+"total": 2349.6
+}
+},
+{
+"id": 51,
+"img": "data/sets/fresh_tongues/051.png",
+"look": "e36dbc7d93f9fc00f04fcfeca8dd32c2",
+"type": "punjabi",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "ਗੁਰੂ ਕਰਿਆਨਾ",
+"number": "KK-48722",
+"date": "2026-09-17",
+"tax": 43.5,
+"total": 913.5
+}
+},
+{
+"id": 52,
+"img": "data/sets/fresh_tongues/052.png",
+"look": "5e31cacf4c06f5b4164563caa28a480c",
+"type": "punjabi",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "ਪੰਜਾਬ ਸਟੋਰ",
+"number": "KR-75761",
+"date": "2026-06-27",
+"tax": 257.76,
+"total": 1689.76
+}
+},
+{
+"id": 53,
+"img": "data/sets/fresh_tongues/053.png",
+"look": "29671c24e9272761b7ef45de0c68294b",
+"type": "punjabi",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "ਪੰਜਾਬ ਸਟੋਰ",
+"number": "BS-20824",
+"date": "2026-05-19",
+"tax": 190.15,
+"total": 3993.15
+}
+},
+{
+"id": 54,
+"img": "data/v6/tongues/punjabi_6_d.jpg",
+"look": "cefdadd369c5c3ea0432de08dbbeb60e",
+"type": "punjabi",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "ਗੁਰੂ ਕਰਿਆਨਾ",
+"number": "SA-72162",
+"date": "2026-06-23",
+"tax": 346.0,
+"total": 2076.0
+}
+},
+{
+"id": 55,
+"img": "data/v6/tongues/punjabi_7_d.jpg",
+"look": "880c46ad267e1eaf096b463641417458",
+"type": "punjabi",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "ਪੰਜਾਬ ਸਟੋਰ",
+"number": "RS-89414",
+"date": "2025-09-23",
+"tax": 130.55,
+"total": 2741.55
+}
+},
+{
+"id": 56,
+"img": "data/v6/tongues/urdu_0.png",
+"look": "1dd798e0a5c15a306601d952ff848e83",
+"type": "urdu",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "نور کریانہ",
+"number": "SR-37277",
+"date": "2026-06-28",
+"tax": 374.7,
+"total": 4121.7
+}
+},
+{
+"id": 57,
+"img": "data/v6/tongues/urdu_1.png",
+"look": "d80ec2ee3a449244303f4cd3f8552b43",
+"type": "urdu",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "کریم اسٹور",
+"number": "BR-31504",
+"date": "2025-11-28",
+"tax": 129.1,
+"total": 1420.1
+}
+},
+{
+"id": 58,
+"img": "data/v6/tongues/urdu_2.png",
+"look": "3f90420a8d450eab8d0e3cfa19c4484a",
+"type": "urdu",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "کریم اسٹور",
+"number": "KS-81341",
+"date": "2025-12-26",
+"tax": 158.0,
+"total": 1738.0
+}
+},
+{
+"id": 59,
+"img": "data/sets/fresh_tongues/059.png",
+"look": "63f6afcd6bbd144fd1cea31aa2ea195a",
+"type": "urdu",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "کریم اسٹور",
+"number": "KB-69614",
+"date": "2025-12-26",
+"tax": 676.2,
+"total": 4057.2
+}
+},
+{
+"id": 60,
+"img": "data/sets/fresh_tongues/060.png",
+"look": "34995ba3e68baf76c4225e23c413ec2a",
+"type": "urdu",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "کریم اسٹور",
+"number": "KR-89748",
+"date": "2025-01-20",
+"tax": 142.7,
+"total": 1569.7
+}
+},
+{
+"id": 61,
+"img": "data/sets/fresh_tongues/061.png",
+"look": "f93cf6febc5fd8a7217372eff7d0f850",
+"type": "urdu",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "نور کریانہ",
+"number": "BK-10009",
+"date": "2026-04-26",
+"tax": 360.72,
+"total": 2364.72
+}
+},
+{
+"id": 62,
+"img": "data/sets/fresh_tongues/062.png",
+"look": "ec64e330bf3d263db36ef1c07d2e828a",
+"type": "urdu",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "کریم اسٹور",
+"number": "SR-69866",
+"date": "2026-05-15",
+"tax": 98.3,
+"total": 2064.3
+}
+},
+{
+"id": 63,
+"img": "data/v6/tongues/urdu_7_d.jpg",
+"look": "68f4b9cb4cad34fa857dd878ba3591a4",
+"type": "urdu",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "نور کریانہ",
+"number": "SK-95449",
+"date": "2026-10-16",
+"tax": 648.0,
+"total": 3888.0
+}
+},
+{
+"id": 64,
+"img": "data/v6/tongues/french_0.png",
+"look": "d2a684cbeb7e812ac285c92333a91d8b",
+"type": "french",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Boulangerie Léon",
+"number": "RR-42888",
+"date": "2025-05-22",
+"tax": 263.3,
+"total": 2896.3
+}
+},
+{
+"id": 65,
+"img": "data/v6/tongues/french_1.png",
+"look": "a56ce68e63c65a7622846e730e5523e1",
+"type": "french",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Boulangerie Léon",
+"number": "RS-57275",
+"date": "2025-11-24",
+"tax": 301.4,
+"total": 1808.4
+}
+},
+{
+"id": 66,
+"img": "data/v6/tongues/french_2.png",
+"look": "2fe23ba09b3c624d20c1fe59a813f7c9",
+"type": "french",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Épicerie du Marché",
+"number": "SR-28881",
+"date": "2025-06-19",
+"tax": 275.52,
+"total": 2571.52
+}
+},
+{
+"id": 67,
+"img": "data/sets/fresh_tongues/067.png",
+"look": "8bd894a5d92d6d3fa2f25540dafcf927",
+"type": "french",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Boulangerie Léon",
+"number": "RA-83850",
+"date": "2025-09-15",
+"tax": 217.32,
+"total": 2028.32
+}
+},
+{
+"id": 68,
+"img": "data/sets/fresh_tongues/068.png",
+"look": "dc5e1bf6cebb46af908527438afef5d1",
+"type": "french",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Boulangerie Léon",
+"number": "RK-31996",
+"date": "2025-04-16",
+"tax": 84.65,
+"total": 1777.65
+}
+},
+{
+"id": 69,
+"img": "data/sets/fresh_tongues/069.png",
+"look": "dbbad4fa3931473a2207d4891f4157bf",
+"type": "french",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Boulangerie Léon",
+"number": "BA-88878",
+"date": "2025-03-28",
+"tax": 364.68,
+"total": 3403.68
+}
+},
+{
+"id": 70,
+"img": "data/v6/tongues/french_6_d.jpg",
+"look": "e8f4534785df0ed5595dff32a489f3ec",
+"type": "french",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Boulangerie Léon",
+"number": "KB-12129",
+"date": "2025-01-18",
+"tax": 829.6,
+"total": 4977.6
+}
+},
+{
+"id": 71,
+"img": "data/v6/tongues/french_7_d.jpg",
+"look": "b10e831d50a9f1de15e85e638bc07504",
+"type": "french",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Épicerie du Marché",
+"number": "RS-78487",
+"date": "2026-08-17",
+"tax": 88.05,
+"total": 1849.05
+}
+},
+{
+"id": 72,
+"img": "data/v6/tongues/german_0.png",
+"look": "add3f0e41406eb6fff8ef91b14562497",
+"type": "german",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Bäckerei Schäfer",
+"number": "BB-86692",
+"date": "2025-06-25",
+"tax": 122.88,
+"total": 1146.88
+}
+},
+{
+"id": 73,
+"img": "data/v6/tongues/german_1.png",
+"look": "042dd43e34c37c4cbf6ac6d36d88ed01",
+"type": "german",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Bäckerei Schäfer",
+"number": "BA-26722",
+"date": "2025-08-17",
+"tax": 53.75,
+"total": 1128.75
+}
+},
+{
+"id": 74,
+"img": "data/v6/tongues/german_2.png",
+"look": "ba24d23943090470f794085d9cfee51f",
+"type": "german",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Bäckerei Schäfer",
+"number": "BS-87560",
+"date": "2026-07-14",
+"tax": 237.4,
+"total": 2611.4
+}
+},
+{
+"id": 75,
+"img": "data/sets/fresh_tongues/075.png",
+"look": "9df68985a6100c25843d47b3baf32d17",
+"type": "german",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Bäckerei Schäfer",
+"number": "RA-7267",
+"date": "2025-04-21",
+"tax": 410.22,
+"total": 2689.22
+}
+},
+{
+"id": 76,
+"img": "data/sets/fresh_tongues/076.png",
+"look": "ac5f14aaa5858b508a31d198fdefad31",
+"type": "german",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Markt am Tor",
+"number": "SB-42857",
+"date": "2025-10-14",
+"tax": 442.8,
+"total": 2902.8
+}
+},
+{
+"id": 77,
+"img": "data/sets/fresh_tongues/077.png",
+"look": "178e4450d317ef06c35ac1e66a5d4ce7",
+"type": "german",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Markt am Tor",
+"number": "SA-28081",
+"date": "2025-02-23",
+"tax": 547.38,
+"total": 3588.38
+}
+},
+{
+"id": 78,
+"img": "data/v6/tongues/german_6_d.jpg",
+"look": "bd1c7858a3c8272d7243b8430b3d219b",
+"type": "german",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Bäckerei Schäfer",
+"number": "AK-85924",
+"date": "2025-01-15",
+"tax": 405.54,
+"total": 2658.54
+}
+},
+{
+"id": 79,
+"img": "data/v6/tongues/german_7_d.jpg",
+"look": "0305319a3f7c15639072d218757ee0d7",
+"type": "german",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Markt am Tor",
+"number": "BK-31198",
+"date": "2025-12-22",
+"tax": 244.2,
+"total": 2686.2
+}
+},
+{
+"id": 80,
+"img": "data/v6/tongues/spanish_0.png",
+"look": "d235ba1c8248e0d85409ac8859286f7e",
+"type": "spanish",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Tienda Doña Inés",
+"number": "AS-97648",
+"date": "2026-10-18",
+"tax": 848.52,
+"total": 5562.52
+}
+},
+{
+"id": 81,
+"img": "data/v6/tongues/spanish_1.png",
+"look": "66c36b011705abe05d73d13b71d70bf2",
+"type": "spanish",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Tienda Doña Inés",
+"number": "SR-65548",
+"date": "2025-09-20",
+"tax": 65.88,
+"total": 431.88
+}
+},
+{
+"id": 82,
+"img": "data/v6/tongues/spanish_2.png",
+"look": "dcb682753aa52a980f3e37991f91ce77",
+"type": "spanish",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Tienda Doña Inés",
+"number": "SS-18109",
+"date": "2026-11-21",
+"tax": 468.0,
+"total": 2808.0
+}
+},
+{
+"id": 83,
+"img": "data/sets/fresh_tongues/083.png",
+"look": "264941a1aa58346770c5eceeddf5b5ed",
+"type": "spanish",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Tienda Doña Inés",
+"number": "AS-32434",
+"date": "2025-03-27",
+"tax": 578.88,
+"total": 3794.88
+}
+},
+{
+"id": 84,
+"img": "data/sets/fresh_tongues/084.png",
+"look": "358fbd5abe72a1690aa93950685fe108",
+"type": "spanish",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Panadería El Sol",
+"number": "KR-2986",
+"date": "2026-07-20",
+"tax": 183.42,
+"total": 1202.42
+}
+},
+{
+"id": 85,
+"img": "data/sets/fresh_tongues/085.png",
+"look": "9f352c5f01ef18ad227d15b99c3e0391",
+"type": "spanish",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Tienda Doña Inés",
+"number": "RA-64267",
+"date": "2026-05-18",
+"tax": 322.08,
+"total": 3006.08
+}
+},
+{
+"id": 86,
+"img": "data/v6/tongues/spanish_6_d.jpg",
+"look": "4926525b5a960fe453e68002caaf7fb3",
+"type": "spanish",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Tienda Doña Inés",
+"number": "SS-40345",
+"date": "2026-11-15",
+"tax": 147.15,
+"total": 3090.15
+}
+},
+{
+"id": 87,
+"img": "data/v6/tongues/spanish_7_d.jpg",
+"look": "99088ada010a441ab265a468b310b726",
+"type": "spanish",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Tienda Doña Inés",
+"number": "SB-17155",
+"date": "2026-01-16",
+"tax": 361.44,
+"total": 3373.44
+}
+},
+{
+"id": 88,
+"img": "data/v6/tongues/japanese_0.png",
+"look": "9a97f2317a664ef15258c69c0d29e22c",
+"type": "japanese",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "さくら商店",
+"number": "RA-54424",
+"date": "2026-05-24",
+"tax": 3335,
+"total": 36685
+}
+},
+{
+"id": 89,
+"img": "data/v6/tongues/japanese_1.png",
+"look": "cb1a513da5b1223f68fd4b782bc870ab",
+"type": "japanese",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "山田食品",
+"number": "BR-29131",
+"date": "2025-05-19",
+"tax": 463,
+"total": 9723
+}
+},
+{
+"id": 90,
+"img": "data/v6/tongues/japanese_2.png",
+"look": "26627642b53a4681eecd651e22cdb809",
+"type": "japanese",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "さくら商店",
+"number": "BS-36025",
+"date": "2026-12-21",
+"tax": 1166,
+"total": 24486
+}
+},
+{
+"id": 91,
+"img": "data/sets/fresh_tongues/091.png",
+"look": "23565d581e9e18bd33c6aaac59aeef3d",
+"type": "japanese",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "さくら商店",
+"number": "KB-37401",
+"date": "2025-11-17",
+"tax": 1872,
+"total": 20592
+}
+},
+{
+"id": 92,
+"img": "data/sets/fresh_tongues/092.png",
+"look": "2a874e6bac0b068c66b89cd05d67e542",
+"type": "japanese",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "山田食品",
+"number": "KB-19654",
+"date": "2026-07-16",
+"tax": 3703,
+"total": 34563
+}
+},
+{
+"id": 93,
+"img": "data/sets/fresh_tongues/093.png",
+"look": "021b44f5382a7a55cf0e2ea15a5d60fa",
+"type": "japanese",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "山田食品",
+"number": "AB-68199",
+"date": "2025-05-23",
+"tax": 3242,
+"total": 30262
+}
+},
+{
+"id": 94,
+"img": "data/v6/tongues/japanese_6_d.jpg",
+"look": "00a5f9493ad5f06aaa51997d47b986ef",
+"type": "japanese",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "さくら商店",
+"number": "KR-34166",
+"date": "2025-09-17",
+"tax": 2689,
+"total": 17629
+}
+},
+{
+"id": 95,
+"img": "data/v6/tongues/japanese_7_d.jpg",
+"look": "97fc45ba032364a7d74f4d9b19cf2fbe",
+"type": "japanese",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "山田食品",
+"number": "SR-51609",
+"date": "2026-09-19",
+"tax": 6735,
+"total": 44155
+}
+},
+{
+"id": 96,
+"img": "data/v6/tongues/chinese_0.png",
+"look": "bbda41fd4e2a91f8bd0389b249929347",
+"type": "chinese",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "东方食品店",
+"number": "BS-88742",
+"date": "2025-11-27",
+"tax": 119,
+"total": 1314
+}
+},
+{
+"id": 97,
+"img": "data/v6/tongues/chinese_1.png",
+"look": "a1b784d2a11926e8920039f8efb61a9c",
+"type": "chinese",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "幸福超市",
+"number": "RA-71243",
+"date": "2025-09-20",
+"tax": 35,
+"total": 331
+}
+},
+{
+"id": 98,
+"img": "data/v6/tongues/chinese_2.png",
+"look": "a6c527287fc5c21d809414175ce3abcc",
+"type": "chinese",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "东方食品店",
+"number": "AB-38331",
+"date": "2025-03-18",
+"tax": 136,
+"total": 2868
+}
+},
+{
+"id": 99,
+"img": "data/sets/fresh_tongues/099.png",
+"look": "5ddd499c1d2e200df32d445c32c73d3c",
+"type": "chinese",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "东方食品店",
+"number": "BK-73734",
+"date": "2025-09-17",
+"tax": 608,
+"total": 3988
+}
+},
+{
+"id": 100,
+"img": "data/sets/fresh_tongues/100.png",
+"look": "68baff0899f58f57f8a95fa110b92cc1",
+"type": "chinese",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "东方食品店",
+"number": "SK-2549",
+"date": "2025-04-22",
+"tax": 216,
+"total": 2380
+}
+},
+{
+"id": 101,
+"img": "data/sets/fresh_tongues/101.png",
+"look": "a4162772aa1476271b6f32156c66bf3a",
+"type": "chinese",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "东方食品店",
+"number": "RK-75525",
+"date": "2026-03-27",
+"tax": 759,
+"total": 4554
+}
+},
+{
+"id": 102,
+"img": "data/v6/tongues/chinese_6_d.jpg",
+"look": "a0e58907a0edb27e69abb402df1d11a2",
+"type": "chinese",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "幸福超市",
+"number": "SB-45965",
+"date": "2026-05-22",
+"tax": 303,
+"total": 6367
+}
+},
+{
+"id": 103,
+"img": "data/v6/tongues/chinese_7_d.jpg",
+"look": "f3c82442a39264191752ce8d13ecfd94",
+"type": "chinese",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "幸福超市",
+"number": "KA-69819",
+"date": "2025-03-14",
+"tax": 75,
+"total": 452
+}
+},
+{
+"id": 104,
+"img": "data/v6/tongues/arabic_0.png",
+"look": "a8b9b56ff771063552c1f1bbf87c73c8",
+"type": "arabic",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "بقالة السلام",
+"number": "AK-4386",
+"date": "2025-05-22",
+"tax": 12.72,
+"total": 118.72
+}
+},
+{
+"id": 105,
+"img": "data/v6/tongues/arabic_1.png",
+"look": "6a26be40172e8a77a93eb426fc7addac",
+"type": "arabic",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "بقالة السلام",
+"number": "BB-83060",
+"date": "2025-04-15",
+"tax": 99.72,
+"total": 930.72
+}
+},
+{
+"id": 106,
+"img": "data/v6/tongues/arabic_2.png",
+"look": "01ca515d10b6816a105913d518929004",
+"type": "arabic",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "متجر النور",
+"number": "SK-55273",
+"date": "2026-11-20",
+"tax": 311.2,
+"total": 3423.2
+}
+},
+{
+"id": 107,
+"img": "data/sets/fresh_tongues/107.png",
+"look": "c9e31fc5be2535d0c95cdf74bcbc935a",
+"type": "arabic",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "متجر النور",
+"number": "KA-95540",
+"date": "2026-06-23",
+"tax": 242.4,
+"total": 1454.4
+}
+},
+{
+"id": 108,
+"img": "data/sets/fresh_tongues/108.png",
+"look": "6a28922b33706f340d350f96ac76d179",
+"type": "arabic",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "بقالة السلام",
+"number": "SS-3751",
+"date": "2026-06-13",
+"tax": 387.4,
+"total": 2324.4
+}
+},
+{
+"id": 109,
+"img": "data/sets/fresh_tongues/109.png",
+"look": "2da946cfff8dafa55c8d0cb83f0f578b",
+"type": "arabic",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "متجر النور",
+"number": "KR-27328",
+"date": "2026-12-25",
+"tax": 246.96,
+"total": 1618.96
+}
+},
+{
+"id": 110,
+"img": "data/v6/tongues/arabic_6_d.jpg",
+"look": "6609022efaee9707706e6b569599c0e2",
+"type": "arabic",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "بقالة السلام",
+"number": "SK-40525",
+"date": "2025-05-14",
+"tax": 462.6,
+"total": 2775.6
+}
+},
+{
+"id": 111,
+"img": "data/v6/tongues/arabic_7_d.jpg",
+"look": "ca7bcfb431567dd22523216bbbf504f9",
+"type": "arabic",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "بقالة السلام",
+"number": "BB-62019",
+"date": "2026-02-16",
+"tax": 240.3,
+"total": 2643.3
+}
+},
+{
+"id": 112,
+"img": "data/v6/tongues/russian_0.png",
+"look": "a1ab78ff4b9ad923808df6715290eacb",
+"type": "russian",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Продукты у дома",
+"number": "RK-33176",
+"date": "2026-03-25",
+"tax": 101.28,
+"total": 945.28
+}
+},
+{
+"id": 113,
+"img": "data/v6/tongues/russian_1.png",
+"look": "a80c2f4afb58e2946d6b4eee83a5c373",
+"type": "russian",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Магазин Берёзка",
+"number": "KR-73568",
+"date": "2025-06-15",
+"tax": 125.2,
+"total": 2629.2
+}
+},
+{
+"id": 114,
+"img": "data/v6/tongues/russian_2.png",
+"look": "f102461a2c57239b7e87625735495ccd",
+"type": "russian",
+"damage": "clean",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Продукты у дома",
+"number": "SB-1659",
+"date": "2025-04-13",
+"tax": 87.0,
+"total": 812.0
+}
+},
+{
+"id": 115,
+"img": "data/sets/fresh_tongues/115.png",
+"look": "16475a362cde639c25ca381daa42963a",
+"type": "russian",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Магазин Берёзка",
+"number": "RB-28293",
+"date": "2026-01-15",
+"tax": 300.78,
+"total": 1971.78
+}
+},
+{
+"id": 116,
+"img": "data/sets/fresh_tongues/116.png",
+"look": "462d74e3d700d8c037afc82d76a5df7e",
+"type": "russian",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Магазин Берёзка",
+"number": "AB-19291",
+"date": "2025-12-27",
+"tax": 19.7,
+"total": 413.7
+}
+},
+{
+"id": 117,
+"img": "data/sets/fresh_tongues/117.png",
+"look": "36b0b3f6d4e5f0c58a81953b07b40399",
+"type": "russian",
+"damage": "phone photo",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Продукты у дома",
+"number": "SS-20955",
+"date": "2026-12-24",
+"tax": 61.7,
+"total": 1295.7
+}
+},
+{
+"id": 118,
+"img": "data/v6/tongues/russian_6_d.jpg",
+"look": "8f4215dcbdfe01257a8fdb86483cf232",
+"type": "russian",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Продукты у дома",
+"number": "KS-56519",
+"date": "2025-09-15",
+"tax": 331.0,
+"total": 1986.0
+}
+},
+{
+"id": 119,
+"img": "data/v6/tongues/russian_7_d.jpg",
+"look": "7ba7f5921d2fc7c7700869a8b02057ec",
+"type": "russian",
+"damage": "photocopy",
+"fields": [
+{
+"key": "shop",
+"label": "shop name",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "number",
+"label": "receipt number",
+"kind": "text",
+"true": "text"
+},
+{
+"key": "date",
+"label": "date",
+"kind": "date",
+"true": "date"
+},
+{
+"key": "tax",
+"label": "tax amount",
+"kind": "amount",
+"true": "amount"
+},
+{
+"key": "total",
+"label": "total amount",
+"kind": "amount",
+"true": "amount"
+}
+],
+"gt": {
+"shop": "Продукты у дома",
+"number": "SK-62936",
+"date": "2025-12-21",
+"tax": 253.6,
+"total": 1521.6
+}
+}
+]

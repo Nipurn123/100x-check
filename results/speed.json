@@ -1,0 +1,11 @@
+{
+ "alone": 15.1,
+ "alone_slowest": 37.5,
+ "bulk": 4.34,
+ "pages_per_minute": 13.8,
+ "values_per_page": 6.4,
+ "price": 2.242,
+ "per_1000_pages": 2.7,
+ "gpu": "NVIDIA L40S 48 GB, AWS g6e.2xlarge",
+ "pages": 44
+}

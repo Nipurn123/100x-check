@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Data: 100X Check</title>
+<meta name="description" content="An AI can read your bills and forms, but it does not say when it is wrong. 100X Check accepts the answers that are safe and asks you about the rest. Tested on 37 kinds of paper.">
+<meta property="og:title" content="Data: 100X Check"><meta property="og:description" content="Drop in any paper. It tells you what you can trust."><meta property="og:image" content="../img/share.jpg"><meta name="theme-color" content="#dce8df">
+<link rel="icon" href="../img/mark.svg" type="image/svg+xml"><link rel="preload" href="../fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../style.css"></head>
+<body data-root="../" class="p-data"><a class="skip" href="#main">Skip to the page</a>
+<header class="top"><a class="brand" href="../">100X Check</a><nav aria-label="Main"><a href="../how-it-works/">How<span> it works</span></a><a href="../results/">Results</a><a href="../languages/">Languages</a><a href="../data/" aria-current=page>Data</a><a href="../try/">Try it</a><a href="../code/">Code</a></nav></header>
+<main id="main">
+<section class="lead"><h1>Everything we tested on.</h1><p id="dsum"></p></section>
+<section id="sets">
+  <div class="filter" id="filter" role="group" aria-label="Show"></div>
+  <ul class="sets" id="setlist"></ul>
+  <p class="more">Practice pages teach the checker. Test pages never do. Sealed pages were drawn on 28 December, closed until the checker was locked, and scored once. Every page we made ourselves is invented: no real person, phone number or ID.</p>
+</section>
+<section id="path"><div class="head"><h2>Six versions in three days.</h2><p>Each one started from a mistake we could see.</p></div><ol class="path" id="pathlist"></ol></section>
+<section id="bin"><div class="head"><h2>What we tried and threw away.</h2></div>
+  <ul class="cases"><li><b>Asking the AI if it is sure</b><span>Shown its own mistake, Patram says yes, that is right.</span></li><li><b>Guessing the digit it may have misread</b><span>It caught 3 mistakes and raised 59 false alarms.</span></li><li><b>One accuracy number for everything</b><span>It hides the weak spots. So we print every kind of paper and every language.</span></li></ul></section>
+<section class="own"><h2>Even the official answers are not always right.</h2><p>We looked at the pictures behind the mistakes our checker was most sure about. One receipt prints a total of 10,44 and the public answer sheet says 31,26. We corrected <span id="ecount"></span> such answers, on practice pages only. On test pages every official answer counts, also when it is wrong.</p><a class="link" href="../code/">Repeat every number</a></section>
+<a class="next" href="../try/"><span>Drop in your own paper</span><b>Try it</b></a>
+</main>
+<footer><p>100X Check by 100X Prompt. Built on Patram 1.5, the document model by BharatGen. <a href="../report.pdf">Report</a></p><p>Every paper shown here is invented. The people do not exist.</p></footer>
+<script src="../data.js"></script><script src="../app.js"></script></body></html>

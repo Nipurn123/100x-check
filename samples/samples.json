@@ -1,0 +1,71 @@
+[
+ {
+  "file": "hospital.jpg",
+  "name": "Hospital bill, phone photo",
+  "fields": [
+   "patient name",
+   "patient phone",
+   "discharge date",
+   "net amount",
+   "advance paid",
+   "balance due"
+  ]
+ },
+ {
+  "file": "claim.jpg",
+  "name": "Claim form filled by hand",
+  "fields": [
+   "name of insured",
+   "name of patient",
+   "policy number",
+   "date of admission",
+   "is accident ticked",
+   "total amount claimed"
+  ]
+ },
+ {
+  "file": "loan.jpg",
+  "name": "Loan form with two people",
+  "fields": [
+   "applicant name",
+   "phone number",
+   "applicant monthly income",
+   "loan amount",
+   "purpose of loan"
+  ]
+ },
+ {
+  "file": "hindi.jpg",
+  "name": "Electricity bill in Hindi",
+  "fields": [
+   "consumer name",
+   "consumer number",
+   "units consumed",
+   "total amount payable",
+   "due date"
+  ]
+ },
+ {
+  "file": "trick.jpg",
+  "name": "Bill with a hidden trick",
+  "fields": [
+   "shop name",
+   "invoice number",
+   "date",
+   "customer name",
+   "total amount"
+  ]
+ },
+ {
+  "file": "lab.jpg",
+  "name": "Bad photocopy of a lab report",
+  "fields": [
+   "patient name",
+   "age",
+   "referred by",
+   "haemoglobin result",
+   "fasting glucose result",
+   "sample id"
+  ]
+ }
+]

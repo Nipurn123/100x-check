@@ -1,0 +1,10 @@
+v6/receipts_practice150 pages  drawn 28 Dec 2026  answers 0bf9fa73433c8983  pictures ace88de921ba17b5
+v6/receipts_fresh120 pages  drawn 28 Dec 2026  answers fc5e598f232f7f8a  pictures eec31954ccaecd70
+v6/mixed_practice94 pages  drawn 28 Dec 2026  answers aecaa25a3ffdce37  pictures 27aaf4c924d66fa5
+v6/mixed_fresh  93 pages  drawn 28 Dec 2026  answers 6777055417fe710a  pictures d3fa66e77c5100eb
+v6/photos_practice100 pages  drawn 28 Dec 2026  answers 4c01114345d19be9  pictures e9aeee67cf67f259
+v6/photos_fresh 100 pages  drawn 28 Dec 2026  answers ec67e7330888a54b  pictures d47715662ebceb46
+v6/indian_fresh 97 pages  drawn 28 Dec 2026  answers edd150e0f6ef78fb  pictures 8b8e57f67d0af12c
+v6/cord_practice150 pages  drawn 28 Dec 2026  answers f0431e1136136ccf  pictures 72ea2ed223d56e10
+v6/cord_fresh   100 pages  drawn 28 Dec 2026  answers 017e516fdf044cc9  pictures 9f59a56f5e37ef0d
+v6/korean_fresh 100 pages  drawn 28 Dec 2026  answers c4ed3a803352b43f  pictures e964a45ec437ef0a
