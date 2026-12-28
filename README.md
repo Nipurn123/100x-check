@@ -24,6 +24,17 @@ You type what you want in your own words ("patient phone, balance due, is accide
 
 ![the screen](docs/screen.jpg)
 
+## Who it is for
+
+**Small accounting offices in India** that check hundreds of bills, hospital papers and loan forms by hand.
+
+Patram can read these papers, but it does not say when it is wrong. So a person checks everything again, and the time saved is gone. With 100X Check they look only at the values it marks, and each one comes with the reason.
+
+| their papers | pages | accepted by itself | wrong values let in |
+|---|---|---|---|
+| Indian bills, invoices, land and tax papers | 321 | 90% | 3 of 2,277 |
+| Hospital, insurance and loan papers | 120 | 97% | 3 of 1,100 |
+
 ## Results
 
 We tested 2,166 papers of 73 kinds.
