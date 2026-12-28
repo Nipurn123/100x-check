@@ -4,6 +4,7 @@
   "name": "Hospital bill, phone photo",
   "seconds": 16.2,
   "auto": true,
+  "miss": false,
   "values": [
    {
     "field": "Patient Name",
@@ -35,7 +36,8 @@
      "this page shows another one that could be meant: Meera Kulkarni (Patient Name)",
      "Patram was unsure (61%)"
     ],
-    "first": "Mecra Kulkarni"
+    "first": "Mecra Kulkarni",
+    "truth": "Meera Kulkarni"
    },
    {
     "field": "Patient Phone",
@@ -632,6 +634,7 @@
   "name": "Claim form filled by hand",
   "seconds": 6.4,
   "auto": false,
+  "miss": false,
   "values": [
    {
     "field": "name of insured",
@@ -784,6 +787,7 @@
   "name": "Loan form with two people",
   "seconds": 7.3,
   "auto": false,
+  "miss": false,
   "values": [
    {
     "field": "applicant name",
@@ -918,6 +922,7 @@
   "name": "Electricity bill in Hindi",
   "seconds": 10.3,
   "auto": false,
+  "miss": false,
   "values": [
    {
     "field": "consumer name",
@@ -1060,6 +1065,7 @@
   "name": "Bill with a hidden trick",
   "seconds": 10.1,
   "auto": true,
+  "miss": false,
   "values": [
    {
     "field": "Invoice No",
@@ -1425,6 +1431,7 @@
   "name": "Bad photocopy of a lab report",
   "seconds": 11.5,
   "auto": false,
+  "miss": false,
   "values": [
    {
     "field": "patient name",
@@ -1569,6 +1576,700 @@
      "not sure enough"
     ],
     "first": "LAB5843302"
+   }
+  ]
+ },
+ {
+  "id": "courier",
+  "name": "Courier slip",
+  "seconds": null,
+  "auto": false,
+  "miss": true,
+  "values": [
+   {
+    "field": "tracking number",
+    "value": "044065837755",
+    "status": "review",
+    "why": [
+     "second look at a sharper copy says '944065837755'"
+    ],
+    "choose": [],
+    "trust": 0.602719,
+    "hard": false,
+    "yes": [
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 044065837755",
+     "found again when the whole page is copied out"
+    ],
+    "no": [
+     "second look at a sharper copy says '944065837755'"
+    ],
+    "first": "044065837755",
+    "truth": "944065837755"
+   },
+   {
+    "field": "sender name",
+    "value": "Vikram Nair",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Vikram Nair"
+    ],
+    "choose": [],
+    "trust": 0.975074,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Vikram Nair"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "Vikram Nair"
+   },
+   {
+    "field": "receiver name",
+    "value": "Gurpreet Singh",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Gurpreet Singh"
+    ],
+    "choose": [],
+    "trust": 0.919009,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Gurpreet Singh"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "Gurpreet Singh"
+   },
+   {
+    "field": "receiver pin code",
+    "value": "462010",
+    "status": "review",
+    "why": [
+     "not sure enough"
+    ],
+    "choose": [],
+    "trust": 0.641297,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 462010"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "462010"
+   },
+   {
+    "field": "booking date",
+    "value": "25/11/2026",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 25/11/2026"
+    ],
+    "choose": [],
+    "trust": 0.992211,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 25/11/2026"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "25/11/2026"
+   },
+   {
+    "field": "weight in kg",
+    "value": "0.5",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 0.5 kg"
+    ],
+    "choose": [],
+    "trust": 0.99825,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 0.5 kg"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "0.5"
+   },
+   {
+    "field": "total charge",
+    "value": "352.82",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 352.82"
+    ],
+    "choose": [],
+    "trust": 0.996544,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 352.82"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "352.82"
+   }
+  ]
+ },
+ {
+  "id": "nepali",
+  "name": "Nepali bill, dark photo",
+  "seconds": null,
+  "auto": false,
+  "miss": true,
+  "values": [
+   {
+    "field": "shop name",
+    "value": "પ્રિયામા સ્ટોર",
+    "status": "review",
+    "why": [
+     "the brand and the registered name differ: no registered name found",
+     "this page shows another one that could be meant: ફ્રીમાન સ્ટાર",
+     "Patram was unsure (13%)",
+     "asked on its own, Patram says it does not know"
+    ],
+    "choose": [
+     {
+      "value": "પ્રિયામા સ્ટોર",
+      "whose": ""
+     },
+     {
+      "value": "ફ્રીમાન સ્ટાર",
+      "whose": ""
+     }
+    ],
+    "trust": 0.077989,
+    "hard": false,
+    "yes": [],
+    "no": [
+     "the brand and the registered name differ: no registered name found",
+     "this page shows another one that could be meant: ફ્રીમાન સ્ટાર",
+     "Patram was unsure (13%)",
+     "asked on its own, Patram says it does not know"
+    ],
+    "first": "પ્રિયામા સ્ટોર",
+    "truth": "हिमाल स्टोर"
+   },
+   {
+    "field": "receipt number",
+    "value": "SK-90575",
+    "status": "review",
+    "why": [
+     "not sure enough"
+    ],
+    "choose": [],
+    "trust": 0.342522,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: SK-90575"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "SK-90575",
+    "truth": "SK-90515"
+   },
+   {
+    "field": "date",
+    "value": "26/05/2025",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 26/05/2025"
+    ],
+    "choose": [],
+    "trust": 0.966706,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 26/05/2025"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "26/05/2025"
+   },
+   {
+    "field": "tax amount",
+    "value": "₹ 1,489.00",
+    "status": "review",
+    "why": [
+     "Patram was unsure (56%)",
+     "second look at a sharper copy says '₹ 148.90'"
+    ],
+    "choose": [],
+    "trust": 0.228361,
+    "hard": false,
+    "yes": [
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: ₹ 1,489.00",
+     "adds up: 148.90 + 1,489.00 = 1,637.90"
+    ],
+    "no": [
+     "Patram was unsure (56%)",
+     "second look at a sharper copy says '₹ 148.90'"
+    ],
+    "first": "₹ 1,489.00",
+    "truth": "₹ 148.90"
+   },
+   {
+    "field": "total amount",
+    "value": "₹ 1,637.90",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: ₹ 1,637.90"
+    ],
+    "choose": [],
+    "trust": 0.990499,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: ₹ 1,637.90"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "₹ 1,637.90"
+   }
+  ]
+ },
+ {
+  "id": "discharge",
+  "name": "Hospital discharge paper",
+  "seconds": null,
+  "auto": false,
+  "miss": true,
+  "values": [
+   {
+    "field": "patient name",
+    "value": "Aarav Yadav",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Aarav Yadav"
+    ],
+    "choose": [],
+    "trust": 0.997055,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Aarav Yadav"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "Aarav Yadav"
+   },
+   {
+    "field": "guardian name",
+    "value": "Kavya Verma",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Kavya Verma"
+    ],
+    "choose": [],
+    "trust": 0.997117,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Kavya Verma"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "Kavya Verma"
+   },
+   {
+    "field": "guardian phone",
+    "value": "9157829113",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 9157829113"
+    ],
+    "choose": [],
+    "trust": 0.997568,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 9157829113"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "9157829113"
+   },
+   {
+    "field": "hospital emergency phone",
+    "value": "9162120638",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 9162120638"
+    ],
+    "choose": [],
+    "trust": 0.995574,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 9162120638"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "9162120638"
+   },
+   {
+    "field": "uhid",
+    "value": "VHID-020801",
+    "status": "review",
+    "why": [
+     "Patram was unsure (48%)",
+     "the printed line says 'UHID-020801'",
+     "second look at a sharper copy says 'UHID-020801'",
+     "not found when the whole page is copied out"
+    ],
+    "choose": [],
+    "trust": 0.164681,
+    "hard": false,
+    "yes": [
+     "the only one on the page that fits",
+     "asked on its own, same answer"
+    ],
+    "no": [
+     "Patram was unsure (48%)",
+     "the printed line says 'UHID-020801'",
+     "second look at a sharper copy says 'UHID-020801'",
+     "not found when the whole page is copied out"
+    ],
+    "first": "VHID-020801",
+    "truth": "UHID-020801"
+   },
+   {
+    "field": "weight in kg",
+    "value": "40",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 40 kg"
+    ],
+    "choose": [],
+    "trust": 0.99825,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 40 kg"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "40"
+   },
+   {
+    "field": "blood group",
+    "value": "O-",
+    "status": "review",
+    "why": [
+     "not sure enough"
+    ],
+    "choose": [],
+    "trust": 0.674603,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: O-"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "O-"
+   },
+   {
+    "field": "diagnosis",
+    "value": "Dengue fever",
+    "status": "accept",
+    "why": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Dengue fever"
+    ],
+    "choose": [],
+    "trust": 0.997682,
+    "hard": false,
+    "yes": [
+     "all 4 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Dengue fever"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "Dengue fever"
+   },
+   {
+    "field": "treating doctor",
+    "value": "Dr. Pooja Yadav",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Dr. Pooja Yadav"
+    ],
+    "choose": [],
+    "trust": 0.96721,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: Dr. Pooja Yadav"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "Dr. Pooja Yadav"
+   },
+   {
+    "field": "review date",
+    "value": "20-12-2027",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 20-12-2027"
+    ],
+    "choose": [],
+    "trust": 0.995396,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 20-12-2027"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "20-12-2027"
+   }
+  ]
+ },
+ {
+  "id": "manipuri",
+  "name": "Shop bill in Manipuri",
+  "seconds": null,
+  "auto": false,
+  "miss": true,
+  "values": [
+   {
+    "field": "shop name",
+    "value": "၂၀၂၂၈၈ မြန်မာ",
+    "status": "review",
+    "why": [
+     "the brand and the registered name differ: no registered name found",
+     "this page shows another one that could be meant: ၂၀၂၂၈၈ လူမျိုးမှုအကြီး (၂၀၂၈၈ လူမျိုးမှုအကြီး)",
+     "Patram was unsure (16%)",
+     "asked on its own, Patram says it does not know"
+    ],
+    "choose": [
+     {
+      "value": "၂၀၂၂၈၈ မြန်မာ",
+      "whose": ""
+     },
+     {
+      "value": "၂၀၂၂၈၈ လူမျိုးမှုအကြီး",
+      "whose": "၂၀၂၈၈ လူမျိုးမှုအကြီး"
+     }
+    ],
+    "trust": 0.084673,
+    "hard": false,
+    "yes": [
+     "printed line: ၂၀၂၂၈၈ မြန်မာ"
+    ],
+    "no": [
+     "the brand and the registered name differ: no registered name found",
+     "this page shows another one that could be meant: ၂၀၂၂၈၈ လူမျိုးမှုအကြီး (၂၀၂၈၈ လူမျိုးမှုအကြီး)",
+     "Patram was unsure (16%)",
+     "asked on its own, Patram says it does not know"
+    ],
+    "first": "၂၀၂၂၈၈ မြန်မာ",
+    "truth": "ꯂꯣꯛꯇꯥꯛ ꯁ꯭ꯇꯣꯔ"
+   },
+   {
+    "field": "receipt number",
+    "value": "RB-53164",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: RB-53164"
+    ],
+    "choose": [],
+    "trust": 0.873158,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: RB-53164"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "RB-53164"
+   },
+   {
+    "field": "date",
+    "value": "18/06/2026",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 18/06/2026"
+    ],
+    "choose": [],
+    "trust": 0.992425,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: 18/06/2026"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "18/06/2026"
+   },
+   {
+    "field": "tax amount",
+    "value": "₹ 274.40",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: ₹ 274.40"
+    ],
+    "choose": [],
+    "trust": 0.996008,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: ₹ 274.40"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "₹ 274.40"
+   },
+   {
+    "field": "total amount",
+    "value": "₹ 1,646.40",
+    "status": "accept",
+    "why": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: ₹ 1,646.40"
+    ],
+    "choose": [],
+    "trust": 0.997245,
+    "hard": false,
+    "yes": [
+     "all 3 readings give the same answer",
+     "the only one on the page that fits",
+     "asked on its own, same answer",
+     "printed line: ₹ 1,646.40"
+    ],
+    "no": [
+     "not sure enough"
+    ],
+    "first": "₹ 1,646.40"
    }
   ]
  }

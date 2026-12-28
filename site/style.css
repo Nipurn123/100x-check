@@ -143,3 +143,4 @@ body.over::after{content:"Drop it anywhere";position:fixed;left:50%;bottom:6vh;t
 .who{margin:22px 0 0}.who button:nth-of-type(2){border-radius:0 4px 4px 0}.who button[data-w=ours][aria-checked=true]{background:var(--ok);border-color:var(--ok)}.rows .was{color:var(--no)}.grid9 td.review span{color:var(--no);text-decoration:line-through}
 .fix{grid-column:1/-1;display:flex;gap:8px;margin-top:10px}.fix input{flex:1;min-width:0;font:inherit;font-size:17px;padding:7px 12px;border:1.5px solid var(--line);border-radius:3px;background:#fff;color:var(--ink)}.fix input:focus{border-color:var(--ink)}.fix .right{margin:0}
 .rows .plain b{grid-column:1/-1}.who+.tally{margin-top:16px}
+.or.miss{margin-top:22px}.tabs.miss button{border-color:var(--no);color:var(--no)}.tabs.miss button[aria-pressed=true]{background:var(--no);color:#fff}
